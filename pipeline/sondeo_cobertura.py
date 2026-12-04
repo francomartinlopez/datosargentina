@@ -34,8 +34,28 @@ def volcar_xlsx(contenido: bytes, filtro=None, filas=60) -> str:
     return "\n".join(out)
 
 
+def etiquetas(contenido: bytes) -> str:
+    out = []
+    xl = pd.ExcelFile(io.BytesIO(contenido))
+    for h in xl.sheet_names[1:]:
+        df = xl.parse(h, header=None)
+        out.append(f"--- hoja {h} {df.shape}")
+        out.append(df.iloc[:12, :6].to_string(max_colwidth=70))
+        out.append(df.iloc[:12, -4:].to_string(max_colwidth=30))
+        col = df.iloc[:, 1].astype(str)
+        out.append("\n".join(f"{i}: {v[:110]} | ult={df.iloc[i, -1]}" for i, v in col.items() if v != "nan"))
+    return "\n".join(out)
+
+
 def main() -> None:
     out = []
+    try:
+        x = requests.get("https://www.argentina.gob.ar/sites/default/files/boletin_mensual_31_10_2026.xlsx", headers=UA, timeout=(30, 120))
+        out.append(etiquetas(x.content))
+    except Exception as e:
+        out.append(f"deuda ERROR {e}")
+    Path(__file__).resolve().parents[1].joinpath("data", "sondeo_cobertura.txt").write_text("\n\n".join(out), encoding="utf-8")
+    return
     for a, m in [(2026, 11), (2026, 10)]:
         u = REM.format(a=a, m=m)
         try:
