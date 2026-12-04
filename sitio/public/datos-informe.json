@@ -1,7 +1,7 @@
 {
  "web": "Datos Argentina",
  "version": "1.3",
- "generado": "2026-12-04T13:42:05-03:00",
+ "generado": "2026-11-25T14:05:56-03:00",
  "indicadores": [
   {
    "id": "inflacion-mensual",
@@ -411,12 +411,12 @@
    "nombre": "Dólar contado con liquidación (paralelo financiero)",
    "unidad": "pesos por dólar",
    "variacion": {
-    "valor": 2.3,
+    "valor": 10.3,
     "unidad": "%",
     "contra": "promedio del mes anterior"
    },
-   "valor": 1750.6,
-   "fecha_dato": "2026-12-04",
+   "valor": 1797.1,
+   "fecha_dato": "2026-11-25",
    "tipo_valor": "nivel",
    "frecuencia": "diaria",
    "comparar": [
@@ -424,6 +424,10 @@
     "interanual"
    ],
    "serie": [
+    {
+     "fecha": "2024-11-30",
+     "valor": 1098.2
+    },
     {
      "fecha": "2024-12-31",
      "valor": 1191.8
@@ -517,15 +521,11 @@
      "valor": 1658.5
     },
     {
-     "fecha": "2026-11-30",
-     "valor": 1751.3
-    },
-    {
-     "fecha": "2026-12-04",
-     "valor": 1750.6
+     "fecha": "2026-11-25",
+     "valor": 1797.1
     }
    ],
-   "periodo": "2026-12",
+   "periodo": "2026-11",
    "fuente_original": "Mercado (vía ArgentinaDatos)",
    "eje": "Economía nacional",
    "alcance": {
@@ -13383,6 +13383,21 @@
  ],
  "novedades": [],
  "agenda": [
+  {
+   "fecha": "2026-11-25",
+   "evento": "Ventas en supermercados: dato de septiembre de 2026 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Comercio y servicios"
+   ],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
   {
    "fecha": "2026-12-09",
    "evento": "Actividad de la construcción (ISAC): dato de octubre de 2026 (INDEC)",
