@@ -1,7 +1,7 @@
 {
  "web": "Datos Argentina",
  "version": "1.3",
- "generado": "2026-11-25T14:05:56-03:00",
+ "generado": "2026-12-04T14:03:59-03:00",
  "indicadores": [
   {
    "id": "inflacion-mensual",
@@ -274,12 +274,12 @@
    "nombre": "Dólar oficial mayorista",
    "unidad": "pesos por dólar",
    "variacion": {
-    "valor": 4.4,
+    "valor": 3.2,
     "unidad": "%",
     "contra": "promedio del mes anterior"
    },
-   "valor": 1592.02,
-   "fecha_dato": "2026-11-24",
+   "valor": 1617.59,
+   "fecha_dato": "2026-12-02",
    "tipo_valor": "nivel",
    "frecuencia": "diaria",
    "comparar": [
@@ -287,10 +287,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-11-29",
-     "valor": 1011.75
-    },
     {
      "fecha": "2024-12-30",
      "valor": 1032.5
@@ -384,11 +380,15 @@
      "valor": 1537.35
     },
     {
-     "fecha": "2026-11-24",
-     "valor": 1592.02
+     "fecha": "2026-11-30",
+     "valor": 1608.47
+    },
+    {
+     "fecha": "2026-12-02",
+     "valor": 1617.59
     }
    ],
-   "periodo": "2026-11",
+   "periodo": "2026-12",
    "fuente_original": "BCRA (Comunicación A 3500)",
    "eje": "Economía nacional",
    "alcance": {
@@ -411,12 +411,12 @@
    "nombre": "Dólar contado con liquidación (paralelo financiero)",
    "unidad": "pesos por dólar",
    "variacion": {
-    "valor": 10.3,
+    "valor": 2.3,
     "unidad": "%",
     "contra": "promedio del mes anterior"
    },
-   "valor": 1797.1,
-   "fecha_dato": "2026-11-25",
+   "valor": 1750.6,
+   "fecha_dato": "2026-12-04",
    "tipo_valor": "nivel",
    "frecuencia": "diaria",
    "comparar": [
@@ -424,10 +424,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-11-30",
-     "valor": 1098.2
-    },
     {
      "fecha": "2024-12-31",
      "valor": 1191.8
@@ -521,11 +517,15 @@
      "valor": 1658.5
     },
     {
-     "fecha": "2026-11-25",
-     "valor": 1797.1
+     "fecha": "2026-11-30",
+     "valor": 1751.3
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 1750.6
     }
    ],
-   "periodo": "2026-11",
+   "periodo": "2026-12",
    "fuente_original": "Mercado (vía ArgentinaDatos)",
    "eje": "Economía nacional",
    "alcance": {
@@ -10001,12 +10001,12 @@
    "nombre": "Ventas en supermercados: CABA",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -0.1,
+    "valor": -1.7,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 461.39,
-   "fecha_dato": "2026-08-31",
+   "valor": 442.55,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -10015,107 +10015,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 466.16
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 440.41
+     "valor": 447.97
     },
     {
      "fecha": "2024-10-31",
-     "valor": 452.83
+     "valor": 460.61
     },
     {
      "fecha": "2024-11-30",
-     "valor": 466.86
+     "valor": 474.88
     },
     {
      "fecha": "2024-12-31",
-     "valor": 518.23
+     "valor": 527.13
     },
     {
      "fecha": "2025-01-31",
-     "valor": 414.65
+     "valor": 421.77
     },
     {
      "fecha": "2025-02-28",
-     "valor": 411.2
+     "valor": 418.26
     },
     {
      "fecha": "2025-03-31",
-     "valor": 483.01
+     "valor": 491.3
     },
     {
      "fecha": "2025-04-30",
-     "valor": 460.11
+     "valor": 468.02
     },
     {
      "fecha": "2025-05-31",
-     "valor": 461.87
+     "valor": 469.81
     },
     {
      "fecha": "2025-06-30",
-     "valor": 460.79
+     "valor": 468.7
     },
     {
      "fecha": "2025-07-31",
-     "valor": 460.3
+     "valor": 468.21
     },
     {
      "fecha": "2025-08-31",
-     "valor": 462.06
+     "valor": 470.0
     },
     {
      "fecha": "2025-09-30",
-     "valor": 442.45
+     "valor": 450.05
     },
     {
      "fecha": "2025-10-31",
-     "valor": 470.02
+     "valor": 478.09
     },
     {
      "fecha": "2025-11-30",
-     "valor": 464.47
+     "valor": 472.45
     },
     {
      "fecha": "2025-12-31",
-     "valor": 529.31
+     "valor": 538.4
     },
     {
      "fecha": "2026-01-31",
-     "valor": 416.99
+     "valor": 424.15
     },
     {
      "fecha": "2026-02-28",
-     "valor": 410.69
+     "valor": 417.75
     },
     {
      "fecha": "2026-03-31",
-     "valor": 475.97
+     "valor": 484.14
     },
     {
      "fecha": "2026-04-30",
-     "valor": 456.58
+     "valor": 464.42
     },
     {
      "fecha": "2026-05-31",
-     "valor": 467.17
+     "valor": 475.19
     },
     {
      "fecha": "2026-06-30",
-     "valor": 453.69
+     "valor": 461.48
     },
     {
      "fecha": "2026-07-31",
-     "valor": 463.65
+     "valor": 471.61
     },
     {
      "fecha": "2026-08-31",
-     "valor": 461.39
+     "valor": 469.31
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 442.55
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -10142,12 +10142,12 @@
    "nombre": "Ventas en supermercados: Catamarca",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -9.7,
+    "valor": -8.1,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 14.42,
-   "fecha_dato": "2026-08-31",
+   "valor": 13.94,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -10156,107 +10156,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 14.7
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 13.77
+     "valor": 14.0
     },
     {
      "fecha": "2024-10-31",
-     "valor": 15.11
+     "valor": 15.37
     },
     {
      "fecha": "2024-11-30",
-     "valor": 15.89
+     "valor": 16.17
     },
     {
      "fecha": "2024-12-31",
-     "valor": 19.39
+     "valor": 19.72
     },
     {
      "fecha": "2025-01-31",
-     "valor": 15.07
+     "valor": 15.33
     },
     {
      "fecha": "2025-02-28",
-     "valor": 14.15
+     "valor": 14.39
     },
     {
      "fecha": "2025-03-31",
-     "valor": 15.46
+     "valor": 15.72
     },
     {
      "fecha": "2025-04-30",
-     "valor": 16.66
+     "valor": 16.94
     },
     {
      "fecha": "2025-05-31",
-     "valor": 16.33
+     "valor": 16.61
     },
     {
      "fecha": "2025-06-30",
-     "valor": 15.98
+     "valor": 16.25
     },
     {
      "fecha": "2025-07-31",
-     "valor": 16.39
-    },
-    {
-     "fecha": "2025-08-31",
-     "valor": 15.97
-    },
-    {
-     "fecha": "2025-09-30",
-     "valor": 14.92
-    },
-    {
-     "fecha": "2025-10-31",
      "valor": 16.67
     },
     {
+     "fecha": "2025-08-31",
+     "valor": 16.24
+    },
+    {
+     "fecha": "2025-09-30",
+     "valor": 15.18
+    },
+    {
+     "fecha": "2025-10-31",
+     "valor": 16.95
+    },
+    {
      "fecha": "2025-11-30",
-     "valor": 16.51
+     "valor": 16.79
     },
     {
      "fecha": "2025-12-31",
-     "valor": 20.6
+     "valor": 20.95
     },
     {
      "fecha": "2026-01-31",
-     "valor": 15.22
+     "valor": 15.48
     },
     {
      "fecha": "2026-02-28",
-     "valor": 13.78
+     "valor": 14.02
     },
     {
      "fecha": "2026-03-31",
-     "valor": 15.1
+     "valor": 15.36
     },
     {
      "fecha": "2026-04-30",
-     "valor": 14.83
+     "valor": 15.08
     },
     {
      "fecha": "2026-05-31",
-     "valor": 14.88
+     "valor": 15.13
     },
     {
      "fecha": "2026-06-30",
-     "valor": 14.61
-    },
-    {
-     "fecha": "2026-07-31",
      "valor": 14.86
     },
     {
+     "fecha": "2026-07-31",
+     "valor": 15.12
+    },
+    {
      "fecha": "2026-08-31",
-     "valor": 14.42
+     "valor": 14.66
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 13.94
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -10283,12 +10283,12 @@
    "nombre": "Ventas en supermercados: Chaco",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -11.4,
+    "valor": -10.6,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 20.32,
-   "fecha_dato": "2026-08-31",
+   "valor": 19.05,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -10297,107 +10297,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 23.74
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 21.1
+     "valor": 21.46
     },
     {
      "fecha": "2024-10-31",
-     "valor": 22.51
-    },
-    {
-     "fecha": "2024-11-30",
-     "valor": 23.98
-    },
-    {
-     "fecha": "2024-12-31",
-     "valor": 28.78
-    },
-    {
-     "fecha": "2025-01-31",
-     "valor": 22.91
-    },
-    {
-     "fecha": "2025-02-28",
-     "valor": 22.12
-    },
-    {
-     "fecha": "2025-03-31",
-     "valor": 23.51
-    },
-    {
-     "fecha": "2025-04-30",
-     "valor": 23.55
-    },
-    {
-     "fecha": "2025-05-31",
-     "valor": 22.79
-    },
-    {
-     "fecha": "2025-06-30",
-     "valor": 22.27
-    },
-    {
-     "fecha": "2025-07-31",
-     "valor": 22.57
-    },
-    {
-     "fecha": "2025-08-31",
-     "valor": 22.94
-    },
-    {
-     "fecha": "2025-09-30",
-     "valor": 20.96
-    },
-    {
-     "fecha": "2025-10-31",
-     "valor": 22.3
-    },
-    {
-     "fecha": "2025-11-30",
-     "valor": 21.74
-    },
-    {
-     "fecha": "2025-12-31",
-     "valor": 28.88
-    },
-    {
-     "fecha": "2026-01-31",
-     "valor": 22.66
-    },
-    {
-     "fecha": "2026-02-28",
-     "valor": 20.88
-    },
-    {
-     "fecha": "2026-03-31",
      "valor": 22.9
     },
     {
+     "fecha": "2024-11-30",
+     "valor": 24.4
+    },
+    {
+     "fecha": "2024-12-31",
+     "valor": 29.28
+    },
+    {
+     "fecha": "2025-01-31",
+     "valor": 23.31
+    },
+    {
+     "fecha": "2025-02-28",
+     "valor": 22.5
+    },
+    {
+     "fecha": "2025-03-31",
+     "valor": 23.92
+    },
+    {
+     "fecha": "2025-04-30",
+     "valor": 23.95
+    },
+    {
+     "fecha": "2025-05-31",
+     "valor": 23.18
+    },
+    {
+     "fecha": "2025-06-30",
+     "valor": 22.65
+    },
+    {
+     "fecha": "2025-07-31",
+     "valor": 22.96
+    },
+    {
+     "fecha": "2025-08-31",
+     "valor": 23.33
+    },
+    {
+     "fecha": "2025-09-30",
+     "valor": 21.32
+    },
+    {
+     "fecha": "2025-10-31",
+     "valor": 22.68
+    },
+    {
+     "fecha": "2025-11-30",
+     "valor": 22.12
+    },
+    {
+     "fecha": "2025-12-31",
+     "valor": 29.37
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 23.05
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 21.24
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 23.3
+    },
+    {
      "fecha": "2026-04-30",
-     "valor": 21.97
+     "valor": 22.35
     },
     {
      "fecha": "2026-05-31",
-     "valor": 21.54
+     "valor": 21.91
     },
     {
      "fecha": "2026-06-30",
-     "valor": 20.44
+     "valor": 20.79
     },
     {
      "fecha": "2026-07-31",
-     "valor": 20.43
+     "valor": 20.78
     },
     {
      "fecha": "2026-08-31",
-     "valor": 20.32
+     "valor": 20.66
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 19.05
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -10424,12 +10424,12 @@
    "nombre": "Ventas en supermercados: Chubut",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -4.3,
+    "valor": -1.5,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 77.38,
-   "fecha_dato": "2026-08-31",
+   "valor": 74.88,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -10438,107 +10438,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 81.44
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 75.67
+     "valor": 76.96
     },
     {
      "fecha": "2024-10-31",
-     "valor": 80.53
+     "valor": 81.91
     },
     {
      "fecha": "2024-11-30",
-     "valor": 83.74
+     "valor": 85.17
     },
     {
      "fecha": "2024-12-31",
-     "valor": 105.72
+     "valor": 107.54
     },
     {
      "fecha": "2025-01-31",
-     "valor": 87.01
+     "valor": 88.51
     },
     {
      "fecha": "2025-02-28",
-     "valor": 77.98
+     "valor": 79.32
     },
     {
      "fecha": "2025-03-31",
-     "valor": 82.99
+     "valor": 84.42
     },
     {
      "fecha": "2025-04-30",
-     "valor": 79.31
+     "valor": 80.67
     },
     {
      "fecha": "2025-05-31",
-     "valor": 78.1
+     "valor": 79.44
     },
     {
      "fecha": "2025-06-30",
-     "valor": 79.09
+     "valor": 80.45
     },
     {
      "fecha": "2025-07-31",
-     "valor": 81.26
+     "valor": 82.65
     },
     {
      "fecha": "2025-08-31",
-     "valor": 80.89
+     "valor": 82.28
     },
     {
      "fecha": "2025-09-30",
-     "valor": 74.75
+     "valor": 76.03
     },
     {
      "fecha": "2025-10-31",
-     "valor": 80.47
+     "valor": 81.85
     },
     {
      "fecha": "2025-11-30",
-     "valor": 78.77
+     "valor": 80.12
     },
     {
      "fecha": "2025-12-31",
-     "valor": 101.19
+     "valor": 102.93
     },
     {
      "fecha": "2026-01-31",
-     "valor": 84.0
+     "valor": 85.44
     },
     {
      "fecha": "2026-02-28",
-     "valor": 72.98
+     "valor": 74.24
     },
     {
      "fecha": "2026-03-31",
-     "valor": 76.26
+     "valor": 77.57
     },
     {
      "fecha": "2026-04-30",
-     "valor": 73.26
+     "valor": 74.52
     },
     {
      "fecha": "2026-05-31",
-     "valor": 75.0
+     "valor": 76.29
     },
     {
      "fecha": "2026-06-30",
-     "valor": 77.0
+     "valor": 78.32
     },
     {
      "fecha": "2026-07-31",
-     "valor": 78.18
+     "valor": 79.53
     },
     {
      "fecha": "2026-08-31",
-     "valor": 77.38
+     "valor": 78.7
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 74.88
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -10565,12 +10565,12 @@
    "nombre": "Ventas en supermercados: Córdoba",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -1.1,
+    "valor": -0.9,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 259.0,
-   "fecha_dato": "2026-08-31",
+   "valor": 242.19,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -10579,107 +10579,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 253.47
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 236.84
+     "valor": 240.91
     },
     {
      "fecha": "2024-10-31",
-     "valor": 249.15
+     "valor": 253.43
     },
     {
      "fecha": "2024-11-30",
-     "valor": 265.81
+     "valor": 270.38
     },
     {
      "fecha": "2024-12-31",
-     "valor": 309.42
+     "valor": 314.73
     },
     {
      "fecha": "2025-01-31",
-     "valor": 268.96
+     "valor": 273.58
     },
     {
      "fecha": "2025-02-28",
-     "valor": 250.33
+     "valor": 254.63
     },
     {
      "fecha": "2025-03-31",
-     "valor": 271.57
+     "valor": 276.23
     },
     {
      "fecha": "2025-04-30",
-     "valor": 253.32
+     "valor": 257.67
     },
     {
      "fecha": "2025-05-31",
-     "valor": 258.32
+     "valor": 262.76
     },
     {
      "fecha": "2025-06-30",
-     "valor": 258.77
+     "valor": 263.22
     },
     {
      "fecha": "2025-07-31",
-     "valor": 258.7
+     "valor": 263.15
     },
     {
      "fecha": "2025-08-31",
-     "valor": 261.83
+     "valor": 266.32
     },
     {
      "fecha": "2025-09-30",
-     "valor": 240.14
+     "valor": 244.26
     },
     {
      "fecha": "2025-10-31",
-     "valor": 262.28
+     "valor": 266.79
     },
     {
      "fecha": "2025-11-30",
-     "valor": 265.62
+     "valor": 270.19
     },
     {
      "fecha": "2025-12-31",
-     "valor": 323.38
+     "valor": 328.93
     },
     {
      "fecha": "2026-01-31",
-     "valor": 271.59
+     "valor": 276.25
     },
     {
      "fecha": "2026-02-28",
-     "valor": 249.68
+     "valor": 253.97
     },
     {
      "fecha": "2026-03-31",
-     "valor": 262.91
+     "valor": 267.43
     },
     {
      "fecha": "2026-04-30",
-     "valor": 253.85
+     "valor": 258.21
     },
     {
      "fecha": "2026-05-31",
-     "valor": 258.61
+     "valor": 263.05
     },
     {
      "fecha": "2026-06-30",
-     "valor": 252.32
+     "valor": 256.65
     },
     {
      "fecha": "2026-07-31",
-     "valor": 257.78
+     "valor": 262.2
     },
     {
      "fecha": "2026-08-31",
-     "valor": 259.0
+     "valor": 263.45
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 242.19
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -10706,12 +10706,12 @@
    "nombre": "Ventas en supermercados: Corrientes",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -9.9,
+    "valor": -18.0,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 25.52,
-   "fecha_dato": "2026-08-31",
+   "valor": 21.34,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -10720,107 +10720,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 27.63
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 26.87
+     "valor": 27.33
     },
     {
      "fecha": "2024-10-31",
-     "valor": 28.29
+     "valor": 28.78
     },
     {
      "fecha": "2024-11-30",
-     "valor": 32.6
+     "valor": 33.16
     },
     {
      "fecha": "2024-12-31",
-     "valor": 38.88
+     "valor": 39.55
     },
     {
      "fecha": "2025-01-31",
-     "valor": 28.67
+     "valor": 29.16
     },
     {
      "fecha": "2025-02-28",
-     "valor": 29.1
+     "valor": 29.6
     },
     {
      "fecha": "2025-03-31",
-     "valor": 31.39
+     "valor": 31.93
     },
     {
      "fecha": "2025-04-30",
-     "valor": 31.3
+     "valor": 31.83
     },
     {
      "fecha": "2025-05-31",
-     "valor": 31.2
+     "valor": 31.73
     },
     {
      "fecha": "2025-06-30",
-     "valor": 26.11
+     "valor": 26.55
     },
     {
      "fecha": "2025-07-31",
-     "valor": 30.23
+     "valor": 30.75
     },
     {
      "fecha": "2025-08-31",
-     "valor": 28.31
+     "valor": 28.8
     },
     {
      "fecha": "2025-09-30",
-     "valor": 25.57
+     "valor": 26.01
     },
     {
      "fecha": "2025-10-31",
-     "valor": 27.94
+     "valor": 28.42
     },
     {
      "fecha": "2025-11-30",
-     "valor": 29.32
+     "valor": 29.83
     },
     {
      "fecha": "2025-12-31",
-     "valor": 36.18
+     "valor": 36.8
     },
     {
      "fecha": "2026-01-31",
-     "valor": 27.83
+     "valor": 28.31
     },
     {
      "fecha": "2026-02-28",
-     "valor": 25.61
+     "valor": 26.05
     },
     {
      "fecha": "2026-03-31",
-     "valor": 26.14
+     "valor": 26.59
     },
     {
      "fecha": "2026-04-30",
-     "valor": 26.94
+     "valor": 27.4
     },
     {
      "fecha": "2026-05-31",
-     "valor": 24.11
+     "valor": 24.53
     },
     {
      "fecha": "2026-06-30",
-     "valor": 23.55
+     "valor": 23.96
     },
     {
      "fecha": "2026-07-31",
-     "valor": 23.23
+     "valor": 23.62
     },
     {
      "fecha": "2026-08-31",
-     "valor": 25.52
+     "valor": 25.96
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 21.34
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -10847,12 +10847,12 @@
    "nombre": "Ventas en supermercados: Entre Ríos",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -6.1,
+    "valor": -7.4,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 54.21,
-   "fecha_dato": "2026-08-31",
+   "valor": 50.62,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -10861,107 +10861,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 63.53
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 58.5
+     "valor": 59.51
     },
     {
      "fecha": "2024-10-31",
-     "valor": 59.53
+     "valor": 60.55
     },
     {
      "fecha": "2024-11-30",
-     "valor": 63.08
+     "valor": 64.16
     },
     {
      "fecha": "2024-12-31",
-     "valor": 75.11
+     "valor": 76.4
     },
     {
      "fecha": "2025-01-31",
-     "valor": 62.34
+     "valor": 63.41
     },
     {
      "fecha": "2025-02-28",
-     "valor": 57.46
-    },
-    {
-     "fecha": "2025-03-31",
-     "valor": 62.26
-    },
-    {
-     "fecha": "2025-04-30",
-     "valor": 58.6
-    },
-    {
-     "fecha": "2025-05-31",
-     "valor": 56.79
-    },
-    {
-     "fecha": "2025-06-30",
-     "valor": 56.72
-    },
-    {
-     "fecha": "2025-07-31",
-     "valor": 58.59
-    },
-    {
-     "fecha": "2025-08-31",
-     "valor": 57.74
-    },
-    {
-     "fecha": "2025-09-30",
-     "valor": 53.72
-    },
-    {
-     "fecha": "2025-10-31",
-     "valor": 58.94
-    },
-    {
-     "fecha": "2025-11-30",
      "valor": 58.44
     },
     {
+     "fecha": "2025-03-31",
+     "valor": 63.33
+    },
+    {
+     "fecha": "2025-04-30",
+     "valor": 59.6
+    },
+    {
+     "fecha": "2025-05-31",
+     "valor": 57.76
+    },
+    {
+     "fecha": "2025-06-30",
+     "valor": 57.7
+    },
+    {
+     "fecha": "2025-07-31",
+     "valor": 59.6
+    },
+    {
+     "fecha": "2025-08-31",
+     "valor": 58.74
+    },
+    {
+     "fecha": "2025-09-30",
+     "valor": 54.64
+    },
+    {
+     "fecha": "2025-10-31",
+     "valor": 59.96
+    },
+    {
+     "fecha": "2025-11-30",
+     "valor": 59.45
+    },
+    {
      "fecha": "2025-12-31",
-     "valor": 71.74
+     "valor": 72.97
     },
     {
      "fecha": "2026-01-31",
-     "valor": 58.68
+     "valor": 59.69
     },
     {
      "fecha": "2026-02-28",
-     "valor": 54.22
+     "valor": 55.15
     },
     {
      "fecha": "2026-03-31",
-     "valor": 56.86
+     "valor": 57.84
     },
     {
      "fecha": "2026-04-30",
-     "valor": 54.46
+     "valor": 55.4
     },
     {
      "fecha": "2026-05-31",
-     "valor": 54.69
+     "valor": 55.63
     },
     {
      "fecha": "2026-06-30",
-     "valor": 53.24
+     "valor": 54.15
     },
     {
      "fecha": "2026-07-31",
-     "valor": 54.81
+     "valor": 55.75
     },
     {
      "fecha": "2026-08-31",
-     "valor": 54.21
+     "valor": 55.14
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 50.62
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -10988,12 +10988,12 @@
    "nombre": "Ventas en supermercados: Formosa",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -0.4,
+    "valor": -3.4,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 12.73,
-   "fecha_dato": "2026-08-31",
+   "valor": 12.03,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11002,107 +11002,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 13.36
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 12.54
+     "valor": 12.76
     },
     {
      "fecha": "2024-10-31",
-     "valor": 13.0
+     "valor": 13.22
     },
     {
      "fecha": "2024-11-30",
-     "valor": 13.81
+     "valor": 14.05
     },
     {
      "fecha": "2024-12-31",
-     "valor": 16.12
+     "valor": 16.4
     },
     {
      "fecha": "2025-01-31",
-     "valor": 13.74
+     "valor": 13.98
     },
     {
      "fecha": "2025-02-28",
-     "valor": 12.17
+     "valor": 12.38
     },
     {
      "fecha": "2025-03-31",
-     "valor": 13.44
+     "valor": 13.67
     },
     {
      "fecha": "2025-04-30",
-     "valor": 12.96
+     "valor": 13.18
     },
     {
      "fecha": "2025-05-31",
-     "valor": 12.77
+     "valor": 12.99
     },
     {
      "fecha": "2025-06-30",
-     "valor": 13.25
+     "valor": 13.48
     },
     {
      "fecha": "2025-07-31",
-     "valor": 13.5
+     "valor": 13.73
     },
     {
      "fecha": "2025-08-31",
-     "valor": 12.78
+     "valor": 13.0
     },
     {
      "fecha": "2025-09-30",
-     "valor": 12.25
+     "valor": 12.46
     },
     {
      "fecha": "2025-10-31",
-     "valor": 13.63
+     "valor": 13.86
     },
     {
      "fecha": "2025-11-30",
-     "valor": 13.42
+     "valor": 13.65
     },
     {
      "fecha": "2025-12-31",
-     "valor": 16.17
+     "valor": 16.45
     },
     {
      "fecha": "2026-01-31",
-     "valor": 12.91
+     "valor": 13.13
     },
     {
      "fecha": "2026-02-28",
-     "valor": 12.25
+     "valor": 12.46
     },
     {
      "fecha": "2026-03-31",
-     "valor": 12.83
+     "valor": 13.05
     },
     {
      "fecha": "2026-04-30",
-     "valor": 12.35
+     "valor": 12.56
     },
     {
      "fecha": "2026-05-31",
-     "valor": 12.66
+     "valor": 12.88
     },
     {
      "fecha": "2026-06-30",
-     "valor": 13.53
+     "valor": 13.77
     },
     {
      "fecha": "2026-07-31",
-     "valor": 13.07
+     "valor": 13.3
     },
     {
      "fecha": "2026-08-31",
-     "valor": 12.73
+     "valor": 12.95
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 12.03
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -11129,12 +11129,12 @@
    "nombre": "Ventas en supermercados: Jujuy",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -2.1,
+    "valor": -1.2,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 31.61,
-   "fecha_dato": "2026-08-31",
+   "valor": 30.44,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11143,107 +11143,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 33.94
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 32.64
+     "valor": 33.2
     },
     {
      "fecha": "2024-10-31",
-     "valor": 35.95
+     "valor": 36.57
     },
     {
      "fecha": "2024-11-30",
-     "valor": 35.7
+     "valor": 36.31
     },
     {
      "fecha": "2024-12-31",
-     "valor": 41.83
+     "valor": 42.55
     },
     {
      "fecha": "2025-01-31",
-     "valor": 37.12
+     "valor": 37.76
     },
     {
      "fecha": "2025-02-28",
-     "valor": 32.77
+     "valor": 33.33
     },
     {
      "fecha": "2025-03-31",
-     "valor": 34.31
+     "valor": 34.9
     },
     {
      "fecha": "2025-04-30",
-     "valor": 32.22
+     "valor": 32.77
     },
     {
      "fecha": "2025-05-31",
-     "valor": 31.34
+     "valor": 31.87
     },
     {
      "fecha": "2025-06-30",
-     "valor": 31.09
+     "valor": 31.63
     },
     {
      "fecha": "2025-07-31",
-     "valor": 33.4
+     "valor": 33.97
     },
     {
      "fecha": "2025-08-31",
-     "valor": 32.3
+     "valor": 32.86
     },
     {
      "fecha": "2025-09-30",
-     "valor": 30.3
+     "valor": 30.82
     },
     {
      "fecha": "2025-10-31",
-     "valor": 33.16
+     "valor": 33.73
     },
     {
      "fecha": "2025-11-30",
-     "valor": 32.42
+     "valor": 32.98
     },
     {
      "fecha": "2025-12-31",
-     "valor": 40.52
+     "valor": 41.21
     },
     {
      "fecha": "2026-01-31",
-     "valor": 32.64
+     "valor": 33.2
     },
     {
      "fecha": "2026-02-28",
-     "valor": 30.53
+     "valor": 31.05
     },
     {
      "fecha": "2026-03-31",
-     "valor": 32.79
+     "valor": 33.35
     },
     {
      "fecha": "2026-04-30",
-     "valor": 31.22
-    },
-    {
-     "fecha": "2026-05-31",
-     "valor": 30.53
-    },
-    {
-     "fecha": "2026-06-30",
      "valor": 31.76
     },
     {
+     "fecha": "2026-05-31",
+     "valor": 31.05
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 32.3
+    },
+    {
      "fecha": "2026-07-31",
-     "valor": 33.0
+     "valor": 33.57
     },
     {
      "fecha": "2026-08-31",
-     "valor": 31.61
+     "valor": 32.16
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 30.44
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -11270,12 +11270,12 @@
    "nombre": "Ventas en supermercados: La Pampa",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": 1.5,
+    "valor": 2.5,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 26.93,
-   "fecha_dato": "2026-08-31",
+   "valor": 25.6,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11284,107 +11284,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 27.54
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 24.28
+     "valor": 24.69
     },
     {
      "fecha": "2024-10-31",
-     "valor": 25.88
+     "valor": 26.32
     },
     {
      "fecha": "2024-11-30",
-     "valor": 28.44
+     "valor": 28.93
     },
     {
      "fecha": "2024-12-31",
-     "valor": 33.39
+     "valor": 33.97
     },
     {
      "fecha": "2025-01-31",
-     "valor": 27.16
+     "valor": 27.63
     },
     {
      "fecha": "2025-02-28",
-     "valor": 25.01
+     "valor": 25.44
     },
     {
      "fecha": "2025-03-31",
-     "valor": 27.4
+     "valor": 27.87
     },
     {
      "fecha": "2025-04-30",
-     "valor": 26.62
+     "valor": 27.08
     },
     {
      "fecha": "2025-05-31",
-     "valor": 26.57
+     "valor": 27.02
     },
     {
      "fecha": "2025-06-30",
-     "valor": 25.63
+     "valor": 26.07
     },
     {
      "fecha": "2025-07-31",
-     "valor": 26.81
+     "valor": 27.27
     },
     {
      "fecha": "2025-08-31",
-     "valor": 26.54
+     "valor": 27.0
     },
     {
      "fecha": "2025-09-30",
-     "valor": 24.56
+     "valor": 24.98
     },
     {
      "fecha": "2025-10-31",
-     "valor": 27.1
+     "valor": 27.57
     },
     {
      "fecha": "2025-11-30",
-     "valor": 26.54
+     "valor": 27.0
     },
     {
      "fecha": "2025-12-31",
-     "valor": 34.84
+     "valor": 35.44
     },
     {
      "fecha": "2026-01-31",
-     "valor": 28.05
+     "valor": 28.53
     },
     {
      "fecha": "2026-02-28",
-     "valor": 24.89
+     "valor": 25.32
     },
     {
      "fecha": "2026-03-31",
-     "valor": 26.1
+     "valor": 26.55
     },
     {
      "fecha": "2026-04-30",
-     "valor": 26.5
+     "valor": 26.96
     },
     {
      "fecha": "2026-05-31",
-     "valor": 27.11
+     "valor": 27.57
     },
     {
      "fecha": "2026-06-30",
-     "valor": 26.9
+     "valor": 27.36
     },
     {
      "fecha": "2026-07-31",
-     "valor": 27.77
+     "valor": 28.24
     },
     {
      "fecha": "2026-08-31",
-     "valor": 26.93
+     "valor": 27.39
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 25.6
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -11411,12 +11411,12 @@
    "nombre": "Ventas en supermercados: La Rioja",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -7.1,
+    "valor": -6.6,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 11.02,
-   "fecha_dato": "2026-08-31",
+   "valor": 10.79,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11425,107 +11425,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 13.33
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 11.82
+     "valor": 12.03
     },
     {
      "fecha": "2024-10-31",
-     "valor": 13.88
+     "valor": 14.12
     },
     {
      "fecha": "2024-11-30",
-     "valor": 14.43
+     "valor": 14.68
     },
     {
      "fecha": "2024-12-31",
-     "valor": 15.2
+     "valor": 15.46
     },
     {
      "fecha": "2025-01-31",
-     "valor": 12.07
+     "valor": 12.28
     },
     {
      "fecha": "2025-02-28",
-     "valor": 11.84
+     "valor": 12.04
     },
     {
      "fecha": "2025-03-31",
-     "valor": 13.55
+     "valor": 13.78
     },
     {
      "fecha": "2025-04-30",
-     "valor": 12.77
+     "valor": 12.99
     },
     {
      "fecha": "2025-05-31",
-     "valor": 12.46
-    },
-    {
-     "fecha": "2025-06-30",
-     "valor": 12.16
-    },
-    {
-     "fecha": "2025-07-31",
      "valor": 12.67
     },
     {
+     "fecha": "2025-06-30",
+     "valor": 12.37
+    },
+    {
+     "fecha": "2025-07-31",
+     "valor": 12.89
+    },
+    {
      "fecha": "2025-08-31",
-     "valor": 11.87
+     "valor": 12.07
     },
     {
      "fecha": "2025-09-30",
-     "valor": 11.36
+     "valor": 11.55
     },
     {
      "fecha": "2025-10-31",
-     "valor": 12.88
+     "valor": 13.1
     },
     {
      "fecha": "2025-11-30",
-     "valor": 11.94
+     "valor": 12.15
     },
     {
      "fecha": "2025-12-31",
-     "valor": 14.82
+     "valor": 15.08
     },
     {
      "fecha": "2026-01-31",
-     "valor": 11.47
+     "valor": 11.66
     },
     {
      "fecha": "2026-02-28",
-     "valor": 10.9
+     "valor": 11.09
     },
     {
      "fecha": "2026-03-31",
-     "valor": 11.89
+     "valor": 12.1
     },
     {
      "fecha": "2026-04-30",
-     "valor": 11.56
+     "valor": 11.76
     },
     {
      "fecha": "2026-05-31",
-     "valor": 10.93
+     "valor": 11.12
     },
     {
      "fecha": "2026-06-30",
-     "valor": 11.26
+     "valor": 11.45
     },
     {
      "fecha": "2026-07-31",
-     "valor": 11.41
+     "valor": 11.61
     },
     {
      "fecha": "2026-08-31",
-     "valor": 11.02
+     "valor": 11.21
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 10.79
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -11552,12 +11552,12 @@
    "nombre": "Ventas en supermercados: Mendoza",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -6.1,
+    "valor": -6.6,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 121.63,
-   "fecha_dato": "2026-08-31",
+   "valor": 112.9,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11566,107 +11566,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 129.98
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 119.87
+     "valor": 121.93
     },
     {
      "fecha": "2024-10-31",
-     "valor": 123.58
+     "valor": 125.7
     },
     {
      "fecha": "2024-11-30",
-     "valor": 133.78
+     "valor": 136.08
     },
     {
      "fecha": "2024-12-31",
-     "valor": 163.08
+     "valor": 165.88
     },
     {
      "fecha": "2025-01-31",
-     "valor": 131.3
+     "valor": 133.55
     },
     {
      "fecha": "2025-02-28",
-     "valor": 125.75
+     "valor": 127.91
     },
     {
      "fecha": "2025-03-31",
-     "valor": 133.38
+     "valor": 135.67
     },
     {
      "fecha": "2025-04-30",
-     "valor": 128.62
+     "valor": 130.83
     },
     {
      "fecha": "2025-05-31",
-     "valor": 125.39
+     "valor": 127.54
     },
     {
      "fecha": "2025-06-30",
-     "valor": 130.96
+     "valor": 133.21
     },
     {
      "fecha": "2025-07-31",
-     "valor": 132.52
+     "valor": 134.8
     },
     {
      "fecha": "2025-08-31",
-     "valor": 129.5
+     "valor": 131.72
     },
     {
      "fecha": "2025-09-30",
-     "valor": 118.87
+     "valor": 120.91
     },
     {
      "fecha": "2025-10-31",
-     "valor": 131.58
+     "valor": 133.84
     },
     {
      "fecha": "2025-11-30",
-     "valor": 131.35
+     "valor": 133.6
     },
     {
      "fecha": "2025-12-31",
-     "valor": 165.46
+     "valor": 168.3
     },
     {
      "fecha": "2026-01-31",
-     "valor": 132.86
+     "valor": 135.14
     },
     {
      "fecha": "2026-02-28",
-     "valor": 122.45
+     "valor": 124.56
     },
     {
      "fecha": "2026-03-31",
-     "valor": 131.98
+     "valor": 134.25
     },
     {
      "fecha": "2026-04-30",
-     "valor": 125.99
+     "valor": 128.16
     },
     {
      "fecha": "2026-05-31",
-     "valor": 125.91
+     "valor": 128.07
     },
     {
      "fecha": "2026-06-30",
-     "valor": 124.07
+     "valor": 126.2
     },
     {
      "fecha": "2026-07-31",
-     "valor": 125.34
+     "valor": 127.49
     },
     {
      "fecha": "2026-08-31",
-     "valor": 121.63
+     "valor": 123.72
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 112.9
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -11693,12 +11693,12 @@
    "nombre": "Ventas en supermercados: Misiones",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -16.5,
+    "valor": -8.3,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 26.51,
-   "fecha_dato": "2026-08-31",
+   "valor": 26.7,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11707,107 +11707,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 34.41
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 31.55
+     "valor": 32.09
     },
     {
      "fecha": "2024-10-31",
-     "valor": 33.18
-    },
-    {
-     "fecha": "2024-11-30",
-     "valor": 33.78
-    },
-    {
-     "fecha": "2024-12-31",
-     "valor": 38.16
-    },
-    {
-     "fecha": "2025-01-31",
-     "valor": 31.9
-    },
-    {
-     "fecha": "2025-02-28",
-     "valor": 30.76
-    },
-    {
-     "fecha": "2025-03-31",
      "valor": 33.75
     },
     {
+     "fecha": "2024-11-30",
+     "valor": 34.36
+    },
+    {
+     "fecha": "2024-12-31",
+     "valor": 38.82
+    },
+    {
+     "fecha": "2025-01-31",
+     "valor": 32.45
+    },
+    {
+     "fecha": "2025-02-28",
+     "valor": 31.29
+    },
+    {
+     "fecha": "2025-03-31",
+     "valor": 34.33
+    },
+    {
      "fecha": "2025-04-30",
-     "valor": 31.98
+     "valor": 32.53
     },
     {
      "fecha": "2025-05-31",
-     "valor": 31.42
+     "valor": 31.96
     },
     {
      "fecha": "2025-06-30",
-     "valor": 30.68
+     "valor": 31.21
     },
     {
      "fecha": "2025-07-31",
-     "valor": 31.86
+     "valor": 32.4
     },
     {
      "fecha": "2025-08-31",
-     "valor": 31.75
+     "valor": 32.29
     },
     {
      "fecha": "2025-09-30",
-     "valor": 28.63
+     "valor": 29.12
     },
     {
      "fecha": "2025-10-31",
-     "valor": 31.62
+     "valor": 32.16
     },
     {
      "fecha": "2025-11-30",
-     "valor": 30.47
+     "valor": 30.99
     },
     {
      "fecha": "2025-12-31",
-     "valor": 35.87
+     "valor": 36.49
     },
     {
      "fecha": "2026-01-31",
-     "valor": 29.49
+     "valor": 29.99
     },
     {
      "fecha": "2026-02-28",
-     "valor": 26.5
+     "valor": 26.95
     },
     {
      "fecha": "2026-03-31",
-     "valor": 32.28
+     "valor": 32.84
     },
     {
      "fecha": "2026-04-30",
-     "valor": 26.99
+     "valor": 27.45
     },
     {
      "fecha": "2026-05-31",
-     "valor": 26.93
+     "valor": 27.4
     },
     {
      "fecha": "2026-06-30",
-     "valor": 28.44
+     "valor": 28.93
     },
     {
      "fecha": "2026-07-31",
-     "valor": 28.55
+     "valor": 29.04
     },
     {
      "fecha": "2026-08-31",
-     "valor": 26.51
+     "valor": 26.96
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 26.7
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -11834,12 +11834,12 @@
    "nombre": "Ventas en supermercados: Neuquén",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": 3.6,
+    "valor": 6.7,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 131.36,
-   "fecha_dato": "2026-08-31",
+   "valor": 122.6,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11848,107 +11848,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 118.44
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 108.2
+     "valor": 110.06
     },
     {
      "fecha": "2024-10-31",
-     "valor": 116.19
+     "valor": 118.18
     },
     {
      "fecha": "2024-11-30",
-     "valor": 121.43
+     "valor": 123.51
     },
     {
      "fecha": "2024-12-31",
-     "valor": 152.06
+     "valor": 154.67
     },
     {
      "fecha": "2025-01-31",
-     "valor": 131.57
+     "valor": 133.83
     },
     {
      "fecha": "2025-02-28",
-     "valor": 119.61
+     "valor": 121.67
     },
     {
      "fecha": "2025-03-31",
-     "valor": 126.63
+     "valor": 128.81
     },
     {
      "fecha": "2025-04-30",
-     "valor": 119.85
+     "valor": 121.91
     },
     {
      "fecha": "2025-05-31",
-     "valor": 119.61
+     "valor": 121.67
     },
     {
      "fecha": "2025-06-30",
-     "valor": 121.24
+     "valor": 123.33
     },
     {
      "fecha": "2025-07-31",
-     "valor": 126.86
+     "valor": 129.04
     },
     {
      "fecha": "2025-08-31",
-     "valor": 126.86
+     "valor": 129.03
     },
     {
      "fecha": "2025-09-30",
-     "valor": 113.01
+     "valor": 114.95
     },
     {
      "fecha": "2025-10-31",
-     "valor": 146.93
+     "valor": 149.45
     },
     {
      "fecha": "2025-11-30",
-     "valor": 127.36
+     "valor": 129.55
     },
     {
      "fecha": "2025-12-31",
-     "valor": 159.37
+     "valor": 162.11
     },
     {
      "fecha": "2026-01-31",
-     "valor": 137.91
+     "valor": 140.28
     },
     {
      "fecha": "2026-02-28",
-     "valor": 121.64
+     "valor": 123.73
     },
     {
      "fecha": "2026-03-31",
-     "valor": 126.13
+     "valor": 128.3
     },
     {
      "fecha": "2026-04-30",
-     "valor": 122.64
+     "valor": 124.74
     },
     {
      "fecha": "2026-05-31",
-     "valor": 128.74
+     "valor": 130.95
     },
     {
      "fecha": "2026-06-30",
-     "valor": 127.62
+     "valor": 129.81
     },
     {
      "fecha": "2026-07-31",
-     "valor": 131.93
+     "valor": 134.19
     },
     {
      "fecha": "2026-08-31",
-     "valor": 131.36
+     "valor": 133.62
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 122.6
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -11975,12 +11975,12 @@
    "nombre": "Ventas en supermercados: Río Negro",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": 1.3,
+    "valor": 4.0,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 108.78,
-   "fecha_dato": "2026-08-31",
+   "valor": 102.48,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -11989,107 +11989,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 102.08
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 93.2
+     "valor": 94.8
     },
     {
      "fecha": "2024-10-31",
-     "valor": 100.84
+     "valor": 102.57
     },
     {
      "fecha": "2024-11-30",
-     "valor": 104.13
+     "valor": 105.92
     },
     {
      "fecha": "2024-12-31",
-     "valor": 134.39
+     "valor": 136.69
     },
     {
      "fecha": "2025-01-31",
-     "valor": 123.85
+     "valor": 125.98
     },
     {
      "fecha": "2025-02-28",
-     "valor": 108.08
+     "valor": 109.93
     },
     {
      "fecha": "2025-03-31",
-     "valor": 109.41
+     "valor": 111.29
     },
     {
      "fecha": "2025-04-30",
-     "valor": 102.66
+     "valor": 104.42
     },
     {
      "fecha": "2025-05-31",
-     "valor": 99.99
+     "valor": 101.7
     },
     {
      "fecha": "2025-06-30",
-     "valor": 102.07
+     "valor": 103.82
     },
     {
      "fecha": "2025-07-31",
-     "valor": 110.52
+     "valor": 112.42
     },
     {
      "fecha": "2025-08-31",
-     "valor": 107.36
+     "valor": 109.21
     },
     {
      "fecha": "2025-09-30",
-     "valor": 96.92
+     "valor": 98.58
     },
     {
      "fecha": "2025-10-31",
-     "valor": 105.4
+     "valor": 107.21
     },
     {
      "fecha": "2025-11-30",
-     "valor": 106.77
+     "valor": 108.61
     },
     {
      "fecha": "2025-12-31",
-     "valor": 138.19
+     "valor": 140.56
     },
     {
      "fecha": "2026-01-31",
-     "valor": 125.48
+     "valor": 127.64
     },
     {
      "fecha": "2026-02-28",
-     "valor": 108.36
+     "valor": 110.22
     },
     {
      "fecha": "2026-03-31",
-     "valor": 107.16
+     "valor": 109.0
     },
     {
      "fecha": "2026-04-30",
-     "valor": 102.43
+     "valor": 104.19
     },
     {
      "fecha": "2026-05-31",
-     "valor": 104.74
+     "valor": 106.54
     },
     {
      "fecha": "2026-06-30",
-     "valor": 104.6
+     "valor": 106.4
     },
     {
      "fecha": "2026-07-31",
-     "valor": 112.28
+     "valor": 114.2
     },
     {
      "fecha": "2026-08-31",
-     "valor": 108.78
+     "valor": 110.65
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 102.48
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -12116,12 +12116,12 @@
    "nombre": "Ventas en supermercados: Salta",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -3.7,
+    "valor": -3.3,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 45.37,
-   "fecha_dato": "2026-08-31",
+   "valor": 43.75,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -12130,107 +12130,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 47.6
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 45.69
+     "valor": 46.47
     },
     {
      "fecha": "2024-10-31",
-     "valor": 48.93
+     "valor": 49.77
     },
     {
      "fecha": "2024-11-30",
-     "valor": 49.88
+     "valor": 50.74
     },
     {
      "fecha": "2024-12-31",
-     "valor": 63.47
+     "valor": 64.56
     },
     {
      "fecha": "2025-01-31",
-     "valor": 45.26
+     "valor": 46.03
     },
     {
      "fecha": "2025-02-28",
-     "valor": 46.12
+     "valor": 46.91
     },
     {
      "fecha": "2025-03-31",
-     "valor": 50.89
+     "valor": 51.77
     },
     {
      "fecha": "2025-04-30",
-     "valor": 48.24
+     "valor": 49.07
     },
     {
      "fecha": "2025-05-31",
-     "valor": 45.8
+     "valor": 46.59
     },
     {
      "fecha": "2025-06-30",
-     "valor": 47.14
+     "valor": 47.95
     },
     {
      "fecha": "2025-07-31",
-     "valor": 47.84
+     "valor": 48.66
     },
     {
      "fecha": "2025-08-31",
-     "valor": 47.1
+     "valor": 47.91
     },
     {
      "fecha": "2025-09-30",
-     "valor": 44.46
+     "valor": 45.23
     },
     {
      "fecha": "2025-10-31",
-     "valor": 46.17
+     "valor": 46.96
     },
     {
      "fecha": "2025-11-30",
-     "valor": 46.83
+     "valor": 47.63
     },
     {
      "fecha": "2025-12-31",
-     "valor": 61.42
+     "valor": 62.48
     },
     {
      "fecha": "2026-01-31",
-     "valor": 46.4
+     "valor": 47.2
     },
     {
      "fecha": "2026-02-28",
-     "valor": 42.74
+     "valor": 43.47
     },
     {
      "fecha": "2026-03-31",
-     "valor": 47.05
+     "valor": 47.85
     },
     {
      "fecha": "2026-04-30",
-     "valor": 44.08
+     "valor": 44.84
     },
     {
      "fecha": "2026-05-31",
-     "valor": 44.41
+     "valor": 45.18
     },
     {
      "fecha": "2026-06-30",
-     "valor": 46.49
+     "valor": 47.28
     },
     {
      "fecha": "2026-07-31",
-     "valor": 47.08
+     "valor": 47.89
     },
     {
      "fecha": "2026-08-31",
-     "valor": 45.37
+     "valor": 46.15
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 43.75
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -12257,12 +12257,12 @@
    "nombre": "Ventas en supermercados: San Juan",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -4.3,
+    "valor": -5.8,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 22.65,
-   "fecha_dato": "2026-08-31",
+   "valor": 20.57,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -12271,107 +12271,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 23.52
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 21.73
+     "valor": 22.11
     },
     {
      "fecha": "2024-10-31",
-     "valor": 22.09
-    },
-    {
-     "fecha": "2024-11-30",
-     "valor": 25.69
-    },
-    {
-     "fecha": "2024-12-31",
-     "valor": 30.6
-    },
-    {
-     "fecha": "2025-01-31",
-     "valor": 23.67
-    },
-    {
-     "fecha": "2025-02-28",
-     "valor": 22.79
-    },
-    {
-     "fecha": "2025-03-31",
-     "valor": 24.8
-    },
-    {
-     "fecha": "2025-04-30",
-     "valor": 23.51
-    },
-    {
-     "fecha": "2025-05-31",
-     "valor": 22.89
-    },
-    {
-     "fecha": "2025-06-30",
-     "valor": 23.7
-    },
-    {
-     "fecha": "2025-07-31",
-     "valor": 23.95
-    },
-    {
-     "fecha": "2025-08-31",
-     "valor": 23.66
-    },
-    {
-     "fecha": "2025-09-30",
-     "valor": 21.47
-    },
-    {
-     "fecha": "2025-10-31",
-     "valor": 22.9
-    },
-    {
-     "fecha": "2025-11-30",
-     "valor": 23.8
-    },
-    {
-     "fecha": "2025-12-31",
-     "valor": 30.42
-    },
-    {
-     "fecha": "2026-01-31",
-     "valor": 23.81
-    },
-    {
-     "fecha": "2026-02-28",
-     "valor": 21.82
-    },
-    {
-     "fecha": "2026-03-31",
-     "valor": 23.47
-    },
-    {
-     "fecha": "2026-04-30",
-     "valor": 22.27
-    },
-    {
-     "fecha": "2026-05-31",
-     "valor": 22.79
-    },
-    {
-     "fecha": "2026-06-30",
-     "valor": 23.15
-    },
-    {
-     "fecha": "2026-07-31",
      "valor": 22.47
     },
     {
+     "fecha": "2024-11-30",
+     "valor": 26.13
+    },
+    {
+     "fecha": "2024-12-31",
+     "valor": 31.13
+    },
+    {
+     "fecha": "2025-01-31",
+     "valor": 24.07
+    },
+    {
+     "fecha": "2025-02-28",
+     "valor": 23.18
+    },
+    {
+     "fecha": "2025-03-31",
+     "valor": 25.23
+    },
+    {
+     "fecha": "2025-04-30",
+     "valor": 23.91
+    },
+    {
+     "fecha": "2025-05-31",
+     "valor": 23.28
+    },
+    {
+     "fecha": "2025-06-30",
+     "valor": 24.1
+    },
+    {
+     "fecha": "2025-07-31",
+     "valor": 24.36
+    },
+    {
+     "fecha": "2025-08-31",
+     "valor": 24.07
+    },
+    {
+     "fecha": "2025-09-30",
+     "valor": 21.84
+    },
+    {
+     "fecha": "2025-10-31",
+     "valor": 23.29
+    },
+    {
+     "fecha": "2025-11-30",
+     "valor": 24.2
+    },
+    {
+     "fecha": "2025-12-31",
+     "valor": 30.94
+    },
+    {
+     "fecha": "2026-01-31",
+     "valor": 24.22
+    },
+    {
+     "fecha": "2026-02-28",
+     "valor": 22.2
+    },
+    {
+     "fecha": "2026-03-31",
+     "valor": 23.88
+    },
+    {
+     "fecha": "2026-04-30",
+     "valor": 22.66
+    },
+    {
+     "fecha": "2026-05-31",
+     "valor": 23.18
+    },
+    {
+     "fecha": "2026-06-30",
+     "valor": 23.55
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 22.86
+    },
+    {
      "fecha": "2026-08-31",
-     "valor": 22.65
+     "valor": 23.04
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 20.57
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -12398,12 +12398,12 @@
    "nombre": "Ventas en supermercados: San Luis",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -1.5,
+    "valor": -0.6,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 21.22,
-   "fecha_dato": "2026-08-31",
+   "valor": 19.72,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -12412,107 +12412,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 21.76
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 19.69
+     "valor": 20.03
     },
     {
      "fecha": "2024-10-31",
-     "valor": 21.29
+     "valor": 21.65
     },
     {
      "fecha": "2024-11-30",
-     "valor": 23.21
+     "valor": 23.61
     },
     {
      "fecha": "2024-12-31",
-     "valor": 26.83
+     "valor": 27.29
     },
     {
      "fecha": "2025-01-31",
-     "valor": 22.61
+     "valor": 23.0
     },
     {
      "fecha": "2025-02-28",
-     "valor": 21.69
+     "valor": 22.06
     },
     {
      "fecha": "2025-03-31",
-     "valor": 22.36
+     "valor": 22.75
     },
     {
      "fecha": "2025-04-30",
-     "valor": 21.39
+     "valor": 21.76
     },
     {
      "fecha": "2025-05-31",
-     "valor": 21.24
+     "valor": 21.6
     },
     {
      "fecha": "2025-06-30",
-     "valor": 21.95
+     "valor": 22.33
     },
     {
      "fecha": "2025-07-31",
-     "valor": 22.29
+     "valor": 22.67
     },
     {
      "fecha": "2025-08-31",
-     "valor": 21.56
+     "valor": 21.93
     },
     {
      "fecha": "2025-09-30",
-     "valor": 19.51
+     "valor": 19.85
     },
     {
      "fecha": "2025-10-31",
-     "valor": 22.45
+     "valor": 22.84
     },
     {
      "fecha": "2025-11-30",
-     "valor": 23.04
+     "valor": 23.44
     },
     {
      "fecha": "2025-12-31",
-     "valor": 28.48
+     "valor": 28.97
     },
     {
      "fecha": "2026-01-31",
-     "valor": 23.33
+     "valor": 23.73
     },
     {
      "fecha": "2026-02-28",
-     "valor": 21.51
+     "valor": 21.88
     },
     {
      "fecha": "2026-03-31",
-     "valor": 22.25
+     "valor": 22.63
     },
     {
      "fecha": "2026-04-30",
-     "valor": 21.44
+     "valor": 21.81
     },
     {
      "fecha": "2026-05-31",
-     "valor": 22.1
+     "valor": 22.48
     },
     {
      "fecha": "2026-06-30",
-     "valor": 21.59
+     "valor": 21.96
     },
     {
      "fecha": "2026-07-31",
-     "valor": 21.52
+     "valor": 21.89
     },
     {
      "fecha": "2026-08-31",
-     "valor": 21.22
+     "valor": 21.59
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 19.72
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -12539,12 +12539,12 @@
    "nombre": "Ventas en supermercados: Santa Cruz",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -7.3,
+    "valor": -0.7,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 63.4,
-   "fecha_dato": "2026-08-31",
+   "valor": 62.53,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -12553,107 +12553,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 67.86
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 63.05
+     "valor": 64.13
     },
     {
      "fecha": "2024-10-31",
-     "valor": 66.44
+     "valor": 67.58
     },
     {
      "fecha": "2024-11-30",
-     "valor": 68.86
+     "valor": 70.04
     },
     {
      "fecha": "2024-12-31",
-     "valor": 86.31
+     "valor": 87.79
     },
     {
      "fecha": "2025-01-31",
-     "valor": 63.72
+     "valor": 64.81
     },
     {
      "fecha": "2025-02-28",
-     "valor": 62.07
+     "valor": 63.13
     },
     {
      "fecha": "2025-03-31",
-     "valor": 68.7
+     "valor": 69.88
     },
     {
      "fecha": "2025-04-30",
-     "valor": 66.28
+     "valor": 67.42
     },
     {
      "fecha": "2025-05-31",
-     "valor": 65.71
+     "valor": 66.83
     },
     {
      "fecha": "2025-06-30",
-     "valor": 66.77
+     "valor": 67.92
     },
     {
      "fecha": "2025-07-31",
-     "valor": 67.0
+     "valor": 68.15
     },
     {
      "fecha": "2025-08-31",
-     "valor": 68.37
+     "valor": 69.54
     },
     {
      "fecha": "2025-09-30",
-     "valor": 61.88
+     "valor": 62.94
     },
     {
      "fecha": "2025-10-31",
-     "valor": 67.29
+     "valor": 68.45
     },
     {
      "fecha": "2025-11-30",
-     "valor": 65.7
+     "valor": 66.83
     },
     {
      "fecha": "2025-12-31",
-     "valor": 85.16
+     "valor": 86.62
     },
     {
      "fecha": "2026-01-31",
-     "valor": 62.45
+     "valor": 63.52
     },
     {
      "fecha": "2026-02-28",
-     "valor": 59.32
+     "valor": 60.34
     },
     {
      "fecha": "2026-03-31",
-     "valor": 64.5
+     "valor": 65.6
     },
     {
      "fecha": "2026-04-30",
-     "valor": 62.24
+     "valor": 63.31
     },
     {
      "fecha": "2026-05-31",
-     "valor": 62.97
+     "valor": 64.06
     },
     {
      "fecha": "2026-06-30",
-     "valor": 64.03
+     "valor": 65.13
     },
     {
      "fecha": "2026-07-31",
-     "valor": 63.74
+     "valor": 64.84
     },
     {
      "fecha": "2026-08-31",
-     "valor": 63.4
+     "valor": 64.49
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 62.53
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -12680,12 +12680,12 @@
    "nombre": "Ventas en supermercados: Santa Fe",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -1.3,
+    "valor": -2.7,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 140.36,
-   "fecha_dato": "2026-08-31",
+   "valor": 129.34,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -12694,107 +12694,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 144.09
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 128.66
+     "valor": 130.87
     },
     {
      "fecha": "2024-10-31",
-     "valor": 137.73
+     "valor": 140.1
     },
     {
      "fecha": "2024-11-30",
-     "valor": 142.93
+     "valor": 145.39
     },
     {
      "fecha": "2024-12-31",
-     "valor": 172.31
+     "valor": 175.27
     },
     {
      "fecha": "2025-01-31",
-     "valor": 139.01
+     "valor": 141.4
     },
     {
      "fecha": "2025-02-28",
-     "valor": 129.49
+     "valor": 131.71
     },
     {
      "fecha": "2025-03-31",
-     "valor": 147.5
+     "valor": 150.03
     },
     {
      "fecha": "2025-04-30",
-     "valor": 141.61
+     "valor": 144.04
     },
     {
      "fecha": "2025-05-31",
-     "valor": 139.86
+     "valor": 142.26
     },
     {
      "fecha": "2025-06-30",
-     "valor": 141.82
+     "valor": 144.25
     },
     {
      "fecha": "2025-07-31",
-     "valor": 140.74
+     "valor": 143.16
     },
     {
      "fecha": "2025-08-31",
-     "valor": 142.25
+     "valor": 144.7
     },
     {
      "fecha": "2025-09-30",
-     "valor": 130.73
+     "valor": 132.98
     },
     {
      "fecha": "2025-10-31",
-     "valor": 134.22
+     "valor": 136.52
     },
     {
      "fecha": "2025-11-30",
-     "valor": 139.84
+     "valor": 142.24
     },
     {
      "fecha": "2025-12-31",
-     "valor": 176.04
+     "valor": 179.06
     },
     {
      "fecha": "2026-01-31",
-     "valor": 140.27
+     "valor": 142.68
     },
     {
      "fecha": "2026-02-28",
-     "valor": 129.88
+     "valor": 132.11
     },
     {
      "fecha": "2026-03-31",
-     "valor": 143.09
+     "valor": 145.54
     },
     {
      "fecha": "2026-04-30",
-     "valor": 138.46
+     "valor": 140.84
     },
     {
      "fecha": "2026-05-31",
-     "valor": 141.39
+     "valor": 143.82
     },
     {
      "fecha": "2026-06-30",
-     "valor": 139.73
+     "valor": 142.13
     },
     {
      "fecha": "2026-07-31",
-     "valor": 139.59
+     "valor": 141.99
     },
     {
      "fecha": "2026-08-31",
-     "valor": 140.36
+     "valor": 142.77
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 129.34
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -12821,12 +12821,12 @@
    "nombre": "Ventas en supermercados: Santiago del Estero",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -1.6,
+    "valor": 1.8,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 15.38,
-   "fecha_dato": "2026-08-31",
+   "valor": 14.77,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -12835,107 +12835,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 15.54
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 14.03
-    },
-    {
-     "fecha": "2024-10-31",
-     "valor": 15.14
-    },
-    {
-     "fecha": "2024-11-30",
-     "valor": 17.29
-    },
-    {
-     "fecha": "2024-12-31",
-     "valor": 19.07
-    },
-    {
-     "fecha": "2025-01-31",
-     "valor": 15.01
-    },
-    {
-     "fecha": "2025-02-28",
-     "valor": 14.46
-    },
-    {
-     "fecha": "2025-03-31",
-     "valor": 16.89
-    },
-    {
-     "fecha": "2025-04-30",
-     "valor": 15.75
-    },
-    {
-     "fecha": "2025-05-31",
-     "valor": 14.86
-    },
-    {
-     "fecha": "2025-06-30",
-     "valor": 15.31
-    },
-    {
-     "fecha": "2025-07-31",
-     "valor": 15.47
-    },
-    {
-     "fecha": "2025-08-31",
-     "valor": 15.63
-    },
-    {
-     "fecha": "2025-09-30",
      "valor": 14.27
     },
     {
+     "fecha": "2024-10-31",
+     "valor": 15.4
+    },
+    {
+     "fecha": "2024-11-30",
+     "valor": 17.59
+    },
+    {
+     "fecha": "2024-12-31",
+     "valor": 19.4
+    },
+    {
+     "fecha": "2025-01-31",
+     "valor": 15.26
+    },
+    {
+     "fecha": "2025-02-28",
+     "valor": 14.7
+    },
+    {
+     "fecha": "2025-03-31",
+     "valor": 17.18
+    },
+    {
+     "fecha": "2025-04-30",
+     "valor": 16.02
+    },
+    {
+     "fecha": "2025-05-31",
+     "valor": 15.11
+    },
+    {
+     "fecha": "2025-06-30",
+     "valor": 15.58
+    },
+    {
+     "fecha": "2025-07-31",
+     "valor": 15.74
+    },
+    {
+     "fecha": "2025-08-31",
+     "valor": 15.9
+    },
+    {
+     "fecha": "2025-09-30",
+     "valor": 14.51
+    },
+    {
      "fecha": "2025-10-31",
-     "valor": 15.88
+     "valor": 16.16
     },
     {
      "fecha": "2025-11-30",
-     "valor": 16.23
+     "valor": 16.51
     },
     {
      "fecha": "2025-12-31",
-     "valor": 19.88
+     "valor": 20.22
     },
     {
      "fecha": "2026-01-31",
-     "valor": 14.73
+     "valor": 14.98
     },
     {
      "fecha": "2026-02-28",
-     "valor": 13.6
+     "valor": 13.83
     },
     {
      "fecha": "2026-03-31",
-     "valor": 15.33
+     "valor": 15.59
     },
     {
      "fecha": "2026-04-30",
-     "valor": 15.01
+     "valor": 15.27
     },
     {
      "fecha": "2026-05-31",
-     "valor": 15.0
+     "valor": 15.25
     },
     {
      "fecha": "2026-06-30",
-     "valor": 15.36
+     "valor": 15.63
     },
     {
      "fecha": "2026-07-31",
-     "valor": 15.85
+     "valor": 16.12
     },
     {
      "fecha": "2026-08-31",
-     "valor": 15.38
+     "valor": 15.64
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 14.77
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -12962,12 +12962,12 @@
    "nombre": "Ventas en supermercados: Tierra del Fuego",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -4.1,
+    "valor": -0.2,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 35.94,
-   "fecha_dato": "2026-08-31",
+   "valor": 34.47,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -12976,107 +12976,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 35.88
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 33.35
+     "valor": 33.93
     },
     {
      "fecha": "2024-10-31",
-     "valor": 34.74
+     "valor": 35.34
     },
     {
      "fecha": "2024-11-30",
-     "valor": 36.38
+     "valor": 37.01
     },
     {
      "fecha": "2024-12-31",
-     "valor": 43.98
+     "valor": 44.74
     },
     {
      "fecha": "2025-01-31",
-     "valor": 33.66
+     "valor": 34.23
     },
     {
      "fecha": "2025-02-28",
-     "valor": 32.14
+     "valor": 32.7
     },
     {
      "fecha": "2025-03-31",
-     "valor": 36.94
+     "valor": 37.58
     },
     {
      "fecha": "2025-04-30",
-     "valor": 35.14
+     "valor": 35.74
     },
     {
      "fecha": "2025-05-31",
-     "valor": 34.69
+     "valor": 35.29
     },
     {
      "fecha": "2025-06-30",
-     "valor": 35.52
+     "valor": 36.13
     },
     {
      "fecha": "2025-07-31",
-     "valor": 36.64
+     "valor": 37.27
     },
     {
      "fecha": "2025-08-31",
-     "valor": 37.49
+     "valor": 38.13
     },
     {
      "fecha": "2025-09-30",
-     "valor": 33.97
+     "valor": 34.55
     },
     {
      "fecha": "2025-10-31",
-     "valor": 35.91
+     "valor": 36.53
     },
     {
      "fecha": "2025-11-30",
-     "valor": 36.33
+     "valor": 36.96
     },
     {
      "fecha": "2025-12-31",
-     "valor": 43.74
+     "valor": 44.49
     },
     {
      "fecha": "2026-01-31",
-     "valor": 33.8
+     "valor": 34.38
     },
     {
      "fecha": "2026-02-28",
-     "valor": 31.94
+     "valor": 32.49
     },
     {
      "fecha": "2026-03-31",
-     "valor": 34.87
+     "valor": 35.47
     },
     {
      "fecha": "2026-04-30",
-     "valor": 33.12
+     "valor": 33.69
     },
     {
      "fecha": "2026-05-31",
-     "valor": 33.49
+     "valor": 34.07
     },
     {
      "fecha": "2026-06-30",
-     "valor": 33.86
+     "valor": 34.45
     },
     {
      "fecha": "2026-07-31",
-     "valor": 35.62
+     "valor": 36.24
     },
     {
      "fecha": "2026-08-31",
-     "valor": 35.94
+     "valor": 36.56
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 34.47
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -13103,12 +13103,12 @@
    "nombre": "Ventas en supermercados: Tucumán",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -2.3,
+    "valor": -1.6,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 37.17,
-   "fecha_dato": "2026-08-31",
+   "valor": 35.0,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -13117,107 +13117,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 39.72
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 36.97
+     "valor": 37.61
     },
     {
      "fecha": "2024-10-31",
-     "valor": 39.35
+     "valor": 40.03
     },
     {
      "fecha": "2024-11-30",
-     "valor": 41.46
+     "valor": 42.17
     },
     {
      "fecha": "2024-12-31",
-     "valor": 49.43
+     "valor": 50.28
     },
     {
      "fecha": "2025-01-31",
-     "valor": 36.5
+     "valor": 37.12
     },
     {
      "fecha": "2025-02-28",
-     "valor": 36.31
+     "valor": 36.94
     },
     {
      "fecha": "2025-03-31",
-     "valor": 40.61
+     "valor": 41.31
     },
     {
      "fecha": "2025-04-30",
-     "valor": 38.92
+     "valor": 39.59
     },
     {
      "fecha": "2025-05-31",
-     "valor": 37.57
+     "valor": 38.21
     },
     {
      "fecha": "2025-06-30",
-     "valor": 38.88
+     "valor": 39.55
     },
     {
      "fecha": "2025-07-31",
-     "valor": 38.89
+     "valor": 39.55
     },
     {
      "fecha": "2025-08-31",
-     "valor": 38.03
+     "valor": 38.68
     },
     {
      "fecha": "2025-09-30",
-     "valor": 34.96
+     "valor": 35.56
     },
     {
      "fecha": "2025-10-31",
-     "valor": 36.3
+     "valor": 36.92
     },
     {
      "fecha": "2025-11-30",
-     "valor": 35.49
+     "valor": 36.1
     },
     {
      "fecha": "2025-12-31",
-     "valor": 45.51
+     "valor": 46.29
     },
     {
      "fecha": "2026-01-31",
-     "valor": 33.34
+     "valor": 33.92
     },
     {
      "fecha": "2026-02-28",
-     "valor": 31.52
+     "valor": 32.06
     },
     {
      "fecha": "2026-03-31",
-     "valor": 36.62
+     "valor": 37.24
     },
     {
      "fecha": "2026-04-30",
-     "valor": 34.49
+     "valor": 35.09
     },
     {
      "fecha": "2026-05-31",
-     "valor": 36.82
+     "valor": 37.45
     },
     {
      "fecha": "2026-06-30",
-     "valor": 37.77
+     "valor": 38.42
     },
     {
      "fecha": "2026-07-31",
-     "valor": 37.51
+     "valor": 38.15
     },
     {
      "fecha": "2026-08-31",
-     "valor": 37.17
+     "valor": 37.81
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 35.0
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -13244,12 +13244,12 @@
    "nombre": "Ventas en supermercados: Buenos Aires",
    "unidad": "millones de pesos de hoy por mes",
    "variacion": {
-    "valor": -6.9,
+    "valor": -5.5,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 852.62,
-   "fecha_dato": "2026-08-31",
+   "valor": 785.48,
+   "fecha_dato": "2026-09-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -13258,107 +13258,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-08-31",
-     "valor": 909.93
-    },
-    {
      "fecha": "2024-09-30",
-     "valor": 836.63
+     "valor": 851.0
     },
     {
      "fecha": "2024-10-31",
-     "valor": 879.69
+     "valor": 894.8
     },
     {
      "fecha": "2024-11-30",
-     "valor": 945.08
+     "valor": 961.31
     },
     {
      "fecha": "2024-12-31",
-     "valor": 1169.86
+     "valor": 1189.95
     },
     {
      "fecha": "2025-01-31",
-     "valor": 970.56
+     "valor": 987.23
     },
     {
      "fecha": "2025-02-28",
-     "valor": 890.82
+     "valor": 906.12
     },
     {
      "fecha": "2025-03-31",
-     "valor": 987.46
+     "valor": 1004.42
     },
     {
      "fecha": "2025-04-30",
-     "valor": 903.7
+     "valor": 919.22
     },
     {
      "fecha": "2025-05-31",
-     "valor": 901.94
+     "valor": 917.43
     },
     {
      "fecha": "2025-06-30",
-     "valor": 896.66
+     "valor": 912.06
     },
     {
      "fecha": "2025-07-31",
-     "valor": 890.11
+     "valor": 905.4
     },
     {
      "fecha": "2025-08-31",
-     "valor": 915.88
+     "valor": 931.61
     },
     {
      "fecha": "2025-09-30",
-     "valor": 816.73
+     "valor": 830.76
     },
     {
      "fecha": "2025-10-31",
-     "valor": 885.81
+     "valor": 901.02
     },
     {
      "fecha": "2025-11-30",
-     "valor": 907.71
+     "valor": 923.3
     },
     {
      "fecha": "2025-12-31",
-     "valor": 1162.05
+     "valor": 1182.0
     },
     {
      "fecha": "2026-01-31",
-     "valor": 939.7
+     "valor": 955.84
     },
     {
      "fecha": "2026-02-28",
-     "valor": 846.78
+     "valor": 861.33
     },
     {
      "fecha": "2026-03-31",
-     "valor": 908.36
+     "valor": 923.96
     },
     {
      "fecha": "2026-04-30",
-     "valor": 853.03
+     "valor": 867.68
     },
     {
      "fecha": "2026-05-31",
-     "valor": 888.97
+     "valor": 904.24
     },
     {
      "fecha": "2026-06-30",
-     "valor": 845.95
+     "valor": 860.48
     },
     {
      "fecha": "2026-07-31",
-     "valor": 863.64
+     "valor": 878.48
     },
     {
      "fecha": "2026-08-31",
-     "valor": 852.62
+     "valor": 867.26
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 785.48
     }
    ],
-   "periodo": "2026-08",
+   "periodo": "2026-09",
    "fuente_original": "INDEC, Encuesta de supermercados",
    "eje": "Economía nacional",
    "alcance": {
@@ -13383,21 +13383,6 @@
  ],
  "novedades": [],
  "agenda": [
-  {
-   "fecha": "2026-11-25",
-   "evento": "Ventas en supermercados: dato de septiembre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Comercio y servicios"
-   ],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
   {
    "fecha": "2026-12-09",
    "evento": "Actividad de la construcción (ISAC): dato de octubre de 2026 (INDEC)",
