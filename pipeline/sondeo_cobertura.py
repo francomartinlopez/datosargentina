@@ -35,15 +35,19 @@ def volcar_xlsx(contenido: bytes, filtro=None, filas=60) -> str:
 
 
 def etiquetas(contenido: bytes) -> str:
+    import traceback
     out = []
     xl = pd.ExcelFile(io.BytesIO(contenido))
     for h in xl.sheet_names[1:]:
-        df = xl.parse(h, header=None)
-        out.append(f"--- hoja {h} {df.shape}")
-        out.append(df.iloc[:12, :6].to_string(max_colwidth=70))
-        out.append(df.iloc[:12, -4:].to_string(max_colwidth=30))
-        col = df.iloc[:, 1].astype(str)
-        out.append("\n".join(f"{i}: {v[:110]} | ult={df.iloc[i, -1]}" for i, v in col.items() if v != "nan"))
+        try:
+            df = xl.parse(h, header=None)
+            out.append(f"--- hoja {h} {df.shape}")
+            for i in range(len(df)):
+                fila = [str(x) for x in df.iloc[i, :3].tolist()] + [str(df.iloc[i, -1])]
+                if any(x != "nan" for x in fila):
+                    out.append(f"{i}: " + " | ".join(x[:90] for x in fila))
+        except Exception:
+            out.append(traceback.format_exc())
     return "\n".join(out)
 
 
