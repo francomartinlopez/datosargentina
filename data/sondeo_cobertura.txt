@@ -1,0 +1,341 @@
+== 2011-11 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp1111.pdf HTTP 200 56561
+
+FECHA: ocia 1l )2 3 / Datos Corrientes en millones de USD (final del período) 30/11/11 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar1:2 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13
+—derivados financieros (forwards, futuros y opciones) 3,662.05
+—Posiciones cortas 3,662.05
+—Posiciones largas
+—otros instrumentos
+(c) Activos dados en prendas14
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -150.21
+—Prestados o recomprados e incluídos en Sección I -150.21
+—Prestados o recomprados y no incluídos en Sección I
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado1)6 0.00
+—contratos a término 0.00
+—futuros
+—swaps
+—opciones 0.00
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un año,
+que están sujetos a requisitos de cobertura suplementaria
+—Posiciones agrega
+
+== 2013-12 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp1213.pdf HTTP 200 56753
+
+FECHA: ocia 1l )2 3 / Datos Corrientes en millones de USD (final del período) 31/12/13 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar1:2 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13
+—derivados financieros (forwards, futuros y opciones) -8,751.00
+—Posiciones cortas -8,793.40
+—Posiciones largas 42.40
+—otros instrumentos
+(c) Activos dados en prendas14
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -149.70
+—Prestados o recomprados e incluídos en Sección I -149.70
+—Prestados o recomprados y no incluídos en Sección I
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado1)6 33.78
+—contratos a término
+—futuros
+—swaps
+—opciones 33.78
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un año,
+que están sujetos a requisitos de cobertura suplementaria
+—Posiciones a
+
+== 2015-11 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp1115.pdf HTTP 200 58772
+
+FECHA: ocia 1l )2 3 / Datos Corrientes en millones de USD (final del período) 30/11/15 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar1:2 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13
+—derivados financieros (forwards, futuros y opciones) -17,486.91
+—Posiciones cortas -17,578.02
+—Posiciones largas 91.11
+—otros instrumentos
+(c) Activos dados en prendas14
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 258.21
+—Prestados o recomprados e incluídos en Sección I 258.21
+—Prestados o recomprados y no incluídos en Sección I
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado1)6
+—contratos a término
+—futuros
+—swaps
+—opciones
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un año,
+que están sujetos a requisitos de cobertura suplementaria
+—Posiciones agregadas cor
+
+== 2016-07 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp0716.pdf HTTP 200 58759
+
+FECHA: ocia 1l )2 3 / Datos Corrientes en millones de USD (final del período) 31/07/16 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar1:2 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio 0.00
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13 0.00
+—derivados financieros (forwards, futuros y opciones) 0.00
+—Posiciones cortas 0.00
+—Posiciones largas 0.00
+—otros instrumentos
+(c) Activos dados en prendas14 0.00
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -540.98
+—Prestados o recomprados e incluídos en Sección I -540.98
+—Prestados o recomprados y no incluídos en Sección I
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado1)6 -51.55
+—contratos a término -51.55
+—futuros
+—swaps
+—opciones
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un año,
+que están sujetos a requisitos de cobertura suplementaria
+0.00
+—Posici
+
+== 2019-06 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp0619.pdf HTTP 200 228782
+
+FECHA: ocial) 1 2 3 / Datos Corrientes en millones de USD (final del período) 30/06/19 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar:12 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios
+(por ejemplo, en moneda nacional)13 3,064.47
+—derivados financieros (forwards, futuros y opciones) 3,064.47
+—Posiciones cortas -1,822.55
+—Posiciones largas 4,887.02
+—otros instrumentos
+(c) Activos dados en prendas14 0.00
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -1,481.16
+—Prestados o recomprados e incluídos en Sección I -1,481.16
+—Prestados o recomprados y no incluídos en Sección I
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado)16 -232.68
+—contratos a término -232.68
+—futuros
+—swaps
+—opciones
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un
+año, que están sujetos a requisitos de cobertura sup
+
+== 2022-07 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp0722.pdf HTTP 200 228953
+
+FECHA: ocial) 1 2 3 / Datos Corrientes en millones de USD (final del período) 31/07/22 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar:12 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13 -7.071,65
+—derivados financieros (forwards, futuros y opciones) -7.071,65
+—Posiciones cortas -7.071,65
+—Posiciones largas 0,00
+—otros instrumentos
+(c) Activos dados en prendas14 0,00
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -95,33
+—Prestados o recomprados e incluídos en Sección I -95,33
+—Prestados o recomprados y no incluídos en Sección I
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado)16 4,87
+—contratos a término 3,16
+—futuros
+—swaps
+—opciones 1,71
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un
+año, que están sujetos a requisitos de cobertura suplementari
+
+== 2025-09 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp0925.pdf HTTP 200 233809
+
+FECHA: ocial) 1 2 3 / Datos Corrientes en millones de USD (final del período) 30/09/25 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar:12 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13 -6.843,78
+—derivados financieros (forwards, futuros y opciones) -6.843,78
+—Posiciones cortas -6.874,79
+—Posiciones largas 31,01
+—otros instrumentos 0,00
+(c) Activos dados en prendas14 0,00
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -114,10
+—Prestados o recomprados e incluídos en Sección I -114,10
+—Prestados o recomprados y no incluídos en Sección I 0,00
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado)16 -414,58
+—contratos a término 1,71
+—futuros
+—swaps 12,83
+—opciones -429,12
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un
+año, que están sujetos a requisitos 
+
+== 2026-09 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp0926.pdf HTTP 200 223939
+
+FECHA: ocial) 1 2 3 / Datos Corrientes en millones de USD (final del período) 30/09/26 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar:12 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13 -42,40
+—derivados financieros (forwards, futuros y opciones) -42,40
+—Posiciones cortas -42,40
+—Posiciones largas 0,00
+—otros instrumentos 0,00
+(c) Activos dados en prendas14 0,00
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -30,40
+—Prestados o recomprados e incluídos en Sección I -30,40
+—Prestados o recomprados y no incluídos en Sección I 0,00
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado)16 80,18
+—contratos a término -5,82
+—futuros
+—swaps -34,12
+—opciones 120,11
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un
+año, que están sujetos a requisitos de cobertura 
+
+== 2026-10 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp1026.pdf HTTP 200 175002
+
+FECHA: ocial) 1 2 3 / Datos Corrientes en millones de USD (final del período) 31/10/26 / I. Activos de reservas oficiales y otros activos en moneda extranjera (valor aproximado de m
+
+ del 10%)
+(a) Posiciones cortas
+(b) Posiciones largas
+(6) Otros (especificar)
+(a) Posiciones cortas
+(b) Posiciones largas
+IV. Partidas informativas
+Autoridades Gobierno
+(1) Deberán declararse con perioricidad y puntualidad estándar:12 Monetarias Central
+(a) Deuda en moneda nacional a corto plazo indexada en función del tipo de cambio
+(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por
+ejemplo, en moneda nacional)13 0,00
+—derivados financieros (forwards, futuros y opciones) 0,00
+—Posiciones cortas 0,00
+—Posiciones largas 0,00
+—otros instrumentos 0,00
+(c) Activos dados en prendas14 0,00
+—incluídos en activos de reserva
+—incluídos en otros activos en moneda extranjera
+(d) Valores prestados y en recompras15 -92,60
+—Prestados o recomprados e incluídos en Sección I -92,60
+—Prestados o recomprados y no incluídos en Sección I 0,00
+—En préstamo o adquiridos e incluídos en Sección I
+—En préstamo o adquiridos pero no incluídos en Sección I
+(e) Derivados financieros activos (netos, a precio de mercado)16 223,96
+—contratos a término 1,09
+—futuros
+—swaps -22,54
+—opciones 245,41
+—otros instrumentos
+(f) derivados (forward, futuros, o contratos de opciones) con un vencimiento residual de más de un
+año, que están sujetos a requisitos de cobertura suplem
+
+== 2026-11 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp1126.pdf HTTP 404 76189
+
+== 2026-11 https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/temp112026.pdf HTTP 404 76195
