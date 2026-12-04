@@ -311,6 +311,293 @@ function dibujar(contenedor, cfg) {
   contenedor.append(svg);
 }
 
+/* ---------- Gráficos de varias series: áreas apiladas o dos ejes ---------- */
+
+// Promedio de cada gobierno de una serie mensual [[fecha, valor], ...]; solo gobiernos con al menos 6 meses
+// de datos. Con `comunes`, solo los meses en que todas las series tienen dato (para que las barras apiladas sumen).
+function promedioPorGestion(lista, comunes = null) {
+  return GESTIONES.map((g) => {
+    const a = +fecha(g.desde), b = g.hasta ? +fecha(g.hasta) : Infinity;
+    const v = lista.filter(([f, y]) => +fecha(f) >= a && +fecha(f) < b && (!comunes || comunes.has(f)) && y != null && isFinite(y)).map(([, y]) => y);
+    return v.length >= 6 ? v.reduce((x, y) => x + y, 0) / v.length : null;
+  });
+}
+function mesesPorGestion(fechas) {
+  return GESTIONES.map((g) => { const a = +fecha(g.desde), b = g.hasta ? +fecha(g.hasta) : Infinity; return fechas.filter((f) => +fecha(f) >= a && +fecha(f) < b).length; });
+}
+
+function describirCompuesto(c, vista) {
+  if (c.forma === "apilado") {
+    return { interanual: "Diferencia contra el mismo mes del año anterior, en millones de US$ de hoy.",
+      gestion_actual: "Stock a fin de cada mes desde diciembre de 2023.",
+      desde_2003: "Stock a fin de cada mes desde el primer dato (noviembre de 2011).",
+      comparativa: "Promedio mensual de cada gobierno, en los meses con dato de los dos vendedores (desde noviembre de 2011; sin agosto de 2022 a octubre de 2024)." }[vista];
+  }
+  return { interanual: "Riesgo país: diferencia en puntos básicos contra un año antes (eje izquierdo). Tipo de cambio real: variación % interanual (eje derecho).",
+    gestion_actual: "Promedios mensuales desde diciembre de 2023.",
+    desde_2003: "Promedios mensuales desde 2013, el primer año con cotización diaria del CCL.",
+    comparativa: "Promedio mensual de cada gobierno." }[vista];
+}
+
+function prepararCompuesto(c, vista) {
+  const m = Object.fromEntries(c.miembros.map((x) => [x.id, x]));
+  const pts = (lista) => (lista || []).map(([x, y]) => [fecha(x), y]);
+  const colores = [css("--s1"), css("--s2"), css("--tinta")];
+  if (c.forma === "apilado") {
+    const unidad = m[c.total].unidad;
+    const dif = vista === "interanual";
+    const fmtY = (y) => { const mg = magnitud(unidad, Math.abs(y)); return (dif ? signo(y / mg.div, 1) : fmt(y / mg.div, 1)) + (mg.div === 1e3 ? " mil M" : " M"); };
+    if (vista === "comparativa") {
+      const listas = c.apilar.map((id) => m[id].vistas.desde_2003 || []);
+      const comunes = new Set(listas[0].map(([f]) => f).filter((f) => listas.every((l) => l.some(([g]) => g === f))));
+      const capas = c.apilar.map((id, i) => ({ nombre: m[id].nombre, color: colores[i], valores: promedioPorGestion(listas[i], comunes) }));
+      return { tipoX: "categorias", categorias: GESTIONES.map((g) => g.corto), barras: capas, apilar: true, meses: mesesPorGestion([...comunes]),
+        ejeIzq: { fmt: fmtY, unidad: "millones de US$ de hoy" } };
+    }
+    const capas = c.apilar.map((id, i) => ({ nombre: m[id].nombre, color: colores[i], puntos: pts(m[id].vistas[vista]), tipo: dif ? "linea" : "area" }));
+    capas.push({ nombre: m[c.total].nombre, color: colores[2], puntos: pts(m[c.total].vistas[vista]), tipo: "linea", grueso: true, dash: dif ? null : "5 3" });
+    return { tipoX: "fecha", capas, apilar: !dif, referencia: 0, bandas: vista !== "gestion_actual", ejeIzq: { fmt: fmtY, unidad: dif ? "" : "millones de US$ de hoy" } };
+  }
+  // dos ejes
+  const L = m[c.izquierda], R = m[c.derecha];
+  const ejeDe = (f, enPct) => ({
+    fmt: (y) => enPct ? signo(y, 0) + "%" : (esDiferencia(f) && vista === "interanual" ? signo(y, 0) + sufijoDiferencia(f) : fmt(y, decimales(Math.abs(y)) > 1 ? 1 : 0)),
+    tip: (y) => enPct ? signo(y, 1) + "%" : (esDiferencia(f) && vista === "interanual" ? signo(y, 0) + sufijoDiferencia(f) : fmt(y, decimales(Math.abs(y)))),
+    unidad: vista === "interanual" ? "" : f.unidad,
+  });
+  const izq = ejeDe(L, vista === "interanual" && !esDiferencia(L)), der = ejeDe(R, vista === "interanual" && !esDiferencia(R));
+  if (vista === "comparativa") {
+    return { tipoX: "categorias", categorias: GESTIONES.map((g) => g.corto),
+      barras: [{ nombre: L.nombre, color: colores[0], valores: promedioPorGestion(L.vistas.desde_2003 || []), eje: "izq" },
+               { nombre: R.nombre, color: colores[1], valores: promedioPorGestion(R.vistas.desde_2003 || []), eje: "der" }],
+      apilar: false, ejeIzq: { ...izq, unidad: L.unidad }, ejeDer: { ...der, unidad: R.unidad } };
+  }
+  // la serie de la izquierda arranca donde arranca la de la derecha (el riesgo país tiene datos desde 1999)
+  const pR = pts(R.vistas[vista]), desde = pR.length ? +pR[0][0] : -Infinity;
+  return { tipoX: "fecha", bandas: vista !== "gestion_actual", referencia: vista === "interanual" ? 0 : null, ejeIzq: izq, ejeDer: der,
+    capas: [{ nombre: L.nombre, color: colores[0], puntos: pts(L.vistas[vista]).filter(([x]) => +x >= desde), tipo: "linea", grueso: true, eje: "izq" },
+            { nombre: R.nombre, color: colores[1], puntos: pR, tipo: "linea", grueso: true, eje: "der", dash: "6 4" }] };
+}
+
+function dibujarCompuesto(contenedor, cfg) {
+  contenedor.innerHTML = "";
+  const W = contenedor.clientWidth || 400, H = contenedor.clientHeight || 240;
+  const m = { t: 26, r: cfg.ejeDer ? 46 : 10, b: 24, l: 50 };
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": cfg.titulo });
+  const tip = document.getElementById("tooltip");
+  const escala = (vals, ref) => { if (ref != null) vals.push(ref); const t = ticksLindos(Math.min(...vals), Math.max(...vals)); return { t, y0: t[0], y1: t[t.length - 1] }; };
+  const Yde = (e) => (y) => m.t + (1 - (y - e.y0) / (e.y1 - e.y0 || 1)) * (H - m.t - m.b);
+  const ejeTexto = (txt, x, y, anchor, color) => { const t = svgEl("text", { x, y, "text-anchor": anchor }); if (color) t.setAttribute("fill", color); t.textContent = txt; svg.append(t); };
+  const unidades = () => {
+    if (cfg.ejeIzq.unidad) ejeTexto(cfg.ejeIzq.unidad, m.l - 44, 12, "start");
+    if (cfg.ejeDer && cfg.ejeDer.unidad) ejeTexto(cfg.ejeDer.unidad, W - 2, 12, "end");
+  };
+
+  if (cfg.tipoX === "categorias") {
+    // barras por gobierno (solo los que tienen datos)
+    const idx = cfg.categorias.map((_, i) => i).filter((i) => cfg.barras.some((b) => b.valores[i] != null));
+    const n = idx.length || 1, ancho = (W - m.l - m.r) / n;
+    const ejes = {};
+    const valoresDe = (eje) => cfg.barras.filter((b) => (b.eje || "izq") === eje);
+    for (const eje of ["izq", "der"]) {
+      const bs = valoresDe(eje);
+      if (!bs.length) continue;
+      const vals = cfg.apilar ? idx.flatMap((i) => [bs.reduce((s, b) => s + Math.max(b.valores[i] || 0, 0), 0), bs.reduce((s, b) => s + Math.min(b.valores[i] || 0, 0), 0)])
+        : idx.flatMap((i) => bs.map((b) => b.valores[i] ?? 0));
+      ejes[eje] = escala(vals, 0);
+    }
+    const Yi = Yde(ejes.izq);
+    for (const t of ejes.izq.t) {
+      svg.append(svgEl("line", { class: "grilla-h", x1: m.l, x2: W - m.r, y1: Yi(t), y2: Yi(t) }));
+      ejeTexto(cfg.ejeIzq.fmt(t), m.l - 6, Yi(t) + 4, "end", cfg.ejeDer ? cfg.barras[0].color : null);
+    }
+    if (ejes.der) { const Yd = Yde(ejes.der); for (const t of ejes.der.t) ejeTexto(cfg.ejeDer.fmt(t), W - m.r + 6, Yd(t) + 4, "start", cfg.barras[1].color); }
+    unidades();
+    svg.append(svgEl("line", { class: "ref", x1: m.l, x2: W - m.r, y1: Yi(0), y2: Yi(0) }));
+    idx.forEach((i, k) => {
+      const x0 = m.l + k * ancho;
+      ejeTexto(cfg.categorias[i], x0 + ancho / 2, H - 6, "middle");
+      if (cfg.apilar) {
+        let pos = 0, neg = 0;
+        const bw = Math.min(28, ancho * 0.5);
+        cfg.barras.forEach((b) => {
+          const v = b.valores[i] || 0, base = v >= 0 ? pos : neg;
+          const ya = Yi(base), yb = Yi(base + v);
+          svg.append(svgEl("rect", { x: x0 + (ancho - bw) / 2, y: Math.min(ya, yb), width: bw, height: Math.max(Math.abs(yb - ya), v ? 1 : 0), fill: b.color }));
+          if (v >= 0) pos += v; else neg += v;
+        });
+      } else {
+        const bw = Math.min(20, ancho * 0.3);
+        cfg.barras.forEach((b, j) => {
+          const v = b.valores[i]; if (v == null) return;
+          const Y = Yde(ejes[b.eje || "izq"]);
+          const x = x0 + ancho / 2 + (j - cfg.barras.length / 2) * (bw + 3);
+          svg.append(svgEl("rect", { x, y: Math.min(Y(0), Y(v)), width: bw, height: Math.abs(Y(v) - Y(0)), fill: b.color }));
+        });
+      }
+      const capa = svgEl("rect", { x: x0, y: m.t, width: ancho, height: H - m.t - m.b, fill: "transparent" });
+      const mostrar = (ev) => {
+        tip.innerHTML = "";
+        tip.append(el("div", { class: "t-fecha", text: GESTIONES[i].nombre + (cfg.meses ? ` (promedio de ${cfg.meses[i]} meses con datos)` : "") }));
+        cfg.barras.forEach((b) => { if (b.valores[i] == null) return; const f = (b.eje === "der" ? cfg.ejeDer : cfg.ejeIzq); tip.append(el("div", { class: "t-fila" }, el("span", {}, el("i", { style: `background:${b.color}` }), b.nombre), el("span", { text: (f.tip || f.fmt)(b.valores[i]) }))); });
+        if (cfg.apilar) tip.append(el("div", { class: "t-fila" }, el("span", { text: "Total" }), el("span", { text: cfg.ejeIzq.fmt(cfg.barras.reduce((s, b) => s + (b.valores[i] || 0), 0)) })));
+        tip.hidden = false;
+        const cx = ev.touches ? ev.touches[0].clientX : ev.clientX, cy = ev.touches ? ev.touches[0].clientY : ev.clientY;
+        tip.style.left = Math.min(window.innerWidth - tip.offsetWidth - 8, cx + 14) + "px";
+        tip.style.top = Math.max(8, cy - tip.offsetHeight - 12) + "px";
+      };
+      capa.addEventListener("mousemove", mostrar); capa.addEventListener("touchmove", mostrar, { passive: true });
+      capa.addEventListener("mouseleave", () => { tip.hidden = true; }); capa.addEventListener("touchend", () => { tip.hidden = true; });
+      svg.append(capa);
+    });
+    contenedor.append(svg);
+    return;
+  }
+
+  // ---- eje de fechas ----
+  const fechas = [...new Set(cfg.capas.flatMap((c) => c.puntos.map((p) => +p[0])))].sort((a, b) => a - b);
+  if (!fechas.length) { contenedor.append(svg); return; }
+  const x0 = fechas[0], x1 = fechas[fechas.length - 1];
+  const X = (x) => m.l + ((+x - x0) / (x1 - x0 || 1)) * (W - m.l - m.r);
+  // apilado: base acumulada por fecha (positivos y negativos por separado)
+  const apiladas = cfg.capas.filter((c) => cfg.apilar && c.tipo === "area");
+  const tramos = new Map(); // capa -> [[fecha, desde, hasta], ...]
+  if (apiladas.length) {
+    const pos = new Map(), neg = new Map();
+    for (const c of apiladas) {
+      const mapa = new Map(c.puntos.map((p) => [+p[0], p[1]]));
+      tramos.set(c, fechas.filter((f) => mapa.has(f)).map((f) => {
+        const v = mapa.get(f) || 0, b = v >= 0 ? (pos.get(f) || 0) : (neg.get(f) || 0);
+        if (v >= 0) pos.set(f, b + v); else neg.set(f, b + v);
+        return [f, b, b + v];
+      }));
+    }
+  }
+  const valsIzq = cfg.capas.filter((c) => (c.eje || "izq") === "izq").flatMap((c) => tramos.has(c) ? tramos.get(c).flatMap((t) => [t[1], t[2]]) : c.puntos.map((p) => p[1]));
+  const eI = escala(valsIzq, cfg.referencia), Yi = Yde(eI);
+  const derecha = cfg.capas.filter((c) => c.eje === "der");
+  const eD = derecha.length ? escala(derecha.flatMap((c) => c.puntos.map((p) => p[1])), cfg.referencia) : null, Yd = eD ? Yde(eD) : null;
+  const Ycapa = (c) => (c.eje === "der" ? Yd : Yi);
+  if (cfg.bandas) {
+    GESTIONES.forEach((g, i) => {
+      const a = Math.max(+fecha(g.desde), x0), b = Math.min(g.hasta ? +fecha(g.hasta) : x1, x1);
+      if (b <= a) return;
+      if (i % 2 === 0) svg.append(svgEl("rect", { class: "banda", x: X(a), y: m.t, width: X(b) - X(a), height: H - m.t - m.b }));
+      if (X(b) - X(a) > 34) ejeTexto(g.corto, X(a) + 4, m.t + 11, "start");
+    });
+  }
+  for (const t of eI.t) {
+    svg.append(svgEl("line", { class: "grilla-h", x1: m.l, x2: W - m.r, y1: Yi(t), y2: Yi(t) }));
+    ejeTexto(cfg.ejeIzq.fmt(t), m.l - 6, Yi(t) + 4, "end", eD ? cfg.capas[0].color : null);
+  }
+  if (eD) for (const t of eD.t) ejeTexto(cfg.ejeDer.fmt(t), W - m.r + 6, Yd(t) + 4, "start", derecha[0].color);
+  unidades();
+  if (cfg.referencia != null && cfg.referencia >= eI.y0 && cfg.referencia <= eI.y1) svg.append(svgEl("line", { class: "ref", x1: m.l, x2: W - m.r, y1: Yi(cfg.referencia), y2: Yi(cfg.referencia) }));
+  // eje X
+  const a0 = new Date(x0).getFullYear(), a1 = new Date(x1).getFullYear(), span = a1 - a0;
+  if (span < 3) {
+    for (let d = new Date(new Date(x0).getFullYear(), new Date(x0).getMonth(), 1); +d <= x1; d.setMonth(d.getMonth() + 1))
+      if (d.getMonth() % 6 === 0) ejeTexto(`${MESES[d.getMonth()]} ${String(d.getFullYear()).slice(2)}`, X(+d), H - 6, "middle");
+  } else {
+    const paso = span > 16 ? 4 : span > 8 ? 2 : 1;
+    for (let a = Math.ceil(a0 / paso) * paso; a <= a1; a += paso) { const d = +new Date(a, 0, 1); if (d >= x0) ejeTexto(String(a), X(d), H - 6, "middle"); }
+  }
+  // donde falta un tramo de datos (más de dos meses) la línea o el área se corta en vez de unir los puntos
+  const cortes = (lista) => {
+    const out = [];
+    lista.forEach((p, i) => { if (!i || +p[0] - +lista[i - 1][0] > 1000 * 3600 * 24 * 70) out.push([]); out[out.length - 1].push(p); });
+    return out;
+  };
+  // áreas apiladas
+  for (const c of apiladas) {
+    for (const t of cortes(tramos.get(c))) {
+      const arriba = t.map(([f, , h]) => `${X(f).toFixed(1)},${Yi(h).toFixed(1)}`);
+      const abajo = t.slice().reverse().map(([f, b]) => `${X(f).toFixed(1)},${Yi(b).toFixed(1)}`);
+      svg.append(svgEl("path", { d: `M${arriba.join("L")}L${abajo.join("L")}Z`, fill: c.color, "fill-opacity": 0.55, stroke: c.color, "stroke-width": 1 }));
+    }
+  }
+  // líneas
+  for (const c of cfg.capas.filter((x) => !tramos.has(x))) {
+    const Y = Ycapa(c);
+    const d = cortes(c.puntos).map((tr) => tr.map((p, i) => `${i ? "L" : "M"}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join("")).join("");
+    svg.append(svgEl("path", { d, fill: "none", stroke: c.color, "stroke-width": c.grueso ? 2 : 1.5, "stroke-linejoin": "round", "stroke-linecap": "round", ...(c.dash ? { "stroke-dasharray": c.dash } : {}) }));
+  }
+  // interacción
+  const cruz = svgEl("line", { class: "cruz", y1: m.t, y2: H - m.b, visibility: "hidden" });
+  svg.append(cruz);
+  const capa = svgEl("rect", { x: m.l, y: 0, width: W - m.l - m.r, height: H, fill: "transparent" });
+  svg.append(capa);
+  const mover = (ev) => {
+    const r = svg.getBoundingClientRect();
+    const px = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) * (W / r.width);
+    const xv = x0 + ((px - m.l) / (W - m.l - m.r)) * (x1 - x0);
+    const f = fechas.reduce((a, b) => (Math.abs(b - xv) < Math.abs(a - xv) ? b : a), fechas[0]);
+    cruz.setAttribute("x1", X(f)); cruz.setAttribute("x2", X(f)); cruz.setAttribute("visibility", "visible");
+    tip.innerHTML = "";
+    const d = new Date(f);
+    tip.append(el("div", { class: "t-fecha", text: periodo(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-01`, "M") }));
+    cfg.capas.forEach((c) => {
+      const p = c.puntos.find((q) => +q[0] === f);
+      if (!p) return;
+      const e = c.eje === "der" ? cfg.ejeDer : cfg.ejeIzq;
+      tip.append(el("div", { class: "t-fila" }, el("span", {}, el("i", { style: `background:${c.color}` }), c.nombre), el("span", { text: (e.tip || e.fmt)(p[1]) })));
+    });
+    tip.hidden = false;
+    const cx = ev.touches ? ev.touches[0].clientX : ev.clientX, cy = ev.touches ? ev.touches[0].clientY : ev.clientY;
+    tip.style.left = Math.min(window.innerWidth - tip.offsetWidth - 8, cx + 14) + "px";
+    tip.style.top = Math.max(8, cy - tip.offsetHeight - 12) + "px";
+  };
+  const salir = () => { tip.hidden = true; cruz.setAttribute("visibility", "hidden"); };
+  capa.addEventListener("mousemove", mover); capa.addEventListener("touchmove", mover, { passive: true });
+  capa.addEventListener("mouseleave", salir); capa.addEventListener("touchend", salir);
+  contenedor.append(svg);
+}
+
+function fichaCompuesta(c) {
+  const m = Object.fromEntries(c.miembros.map((x) => [x.id, x]));
+  const grafico = el("div", { class: "grafico" });
+  const leyendaVista = el("p", { class: "leyenda-vista" });
+  const leyenda = el("ul", { class: "leyenda" });
+  const disponibles = VISTAS.filter((v) => v.id === "comparativa" || c.miembros.every((x) => (x.vistas[v.id] || []).length));
+  let actual = disponibles.find((v) => v.id === "desde_2003") ? "desde_2003" : disponibles[0]?.id;
+  const botones = disponibles.map((v) => el("button", { type: "button", "aria-pressed": String(v.id === actual), text: v.texto, onclick: () => { actual = v.id; render(); } }));
+  function render() {
+    botones.forEach((b, i) => b.setAttribute("aria-pressed", String(disponibles[i].id === actual)));
+    leyendaVista.textContent = describirCompuesto(c, actual);
+    const cfg = { ...prepararCompuesto(c, actual), titulo: `${c.nombre}: ${describirCompuesto(c, actual)}` };
+    leyenda.innerHTML = "";
+    (cfg.capas || cfg.barras).forEach((s) => leyenda.append(el("li", {}, el("i", { style: `background:${s.color}` }),
+      s.nombre + (cfg.ejeDer ? (s.eje === "der" ? " (eje derecho)" : " (eje izquierdo)") : ""))));
+    dibujarCompuesto(grafico, cfg);
+  }
+  let grande, etiqueta, chica, ultimo;
+  if (c.forma === "apilado") {
+    const t = m[c.total], vu = valorConUnidad(t.ultimo.valor, t.unidad);
+    grande = vu.num; etiqueta = `${vu.resto}, compran los privados`;
+    // lo que vende cada uno en el mismo mes del total
+    const en = (id) => ((m[id].vistas.desde_2003 || []).find(([f]) => f === t.ultimo.fecha) || [null, 0])[1];
+    chica = "Venden: " + c.apilar.map((id) => { const v = en(id), mg = magnitud(m[id].unidad, Math.abs(v)); return `${m[id].nombre.replace(/^Vende: /, "").replace(/ \(.*\)$/, "")} ${fmt(v / mg.div, mg.div > 1 ? 1 : 0)} ${mg.div > 1 ? "mil M" : "M"}`; }).join(" · ");
+    ultimo = `Último dato: ${periodo(t.ultimo.fecha, "M")}`;
+  } else {
+    const L = m[c.izquierda], R = m[c.derecha];
+    grande = fmt(L.ultimo.valor, 0); etiqueta = "puntos básicos de riesgo país";
+    chica = `${R.nombre}: ${fmt(R.ultimo.valor, 1)}`;
+    ultimo = c.ultimo_dia ? `Datos hasta el ${fechaCorta(c.ultimo_dia)} (el último mes es un promedio parcial)` : `Último dato: ${periodo(L.ultimo.fecha, "M")}`;
+  }
+  const art = el("article", { class: "ficha ancha", id: c.id },
+    el("div", { class: "ficha-cab" },
+      el("div", {}, el("h3", { text: c.nombre }), el("p", { class: "unidad", text: ultimo })),
+      el("div", { class: "cifra" }, el("span", { class: "grande" }, grande), el("span", { class: "chica", text: etiqueta }), el("span", { class: "chica", text: chica }))),
+    el("div", { class: "vistas", role: "group", "aria-label": "Vista del gráfico" }, ...botones),
+    leyendaVista, grafico, leyenda,
+    c.nota ? el("p", { class: "nota", text: c.nota }) : null,
+    el("div", { class: "ficha-pie" },
+      el("span", { text: `Fuente: ${c.fuente || ""}` }),
+      el("span", {}, ...c.miembros.flatMap((x, i) => [i ? " · " : "", el("a", { href: `${DATOS}${x.id}.csv`, download: `${x.id}.csv`, text: `CSV ${x.nombre.replace(/^(Vende|Compran): /, "")}` })]))));
+  new ResizeObserver(() => render()).observe(grafico);
+  return art;
+}
+
 /* ---------- Fichas de indicadores ---------- */
 
 function ficha(f, { anidada = false } = {}) {
@@ -1308,7 +1595,7 @@ async function iniciar() {
   // un archivo con problemas no tumba la página: ese indicador simplemente no se muestra
   const leer = async (id) => { try { return await (await fetch(`${DATOS}${id}.json`, { cache: "no-cache" })).json(); } catch { return null; } };
   const fichas = (await Promise.all(indice.map(async (i) => {
-    if (i.tipo !== "grupo") return leer(i.id);
+    if (i.tipo !== "grupo" && i.tipo !== "compuesto") return leer(i.id);
     const miembros = (await Promise.all(i.miembros.map(leer))).filter(Boolean);
     return miembros.length ? { ...i, miembros, actualizado: miembros[0].actualizado } : null;
   }))).filter(Boolean);
@@ -1358,7 +1645,7 @@ async function iniciar() {
       const id = slug(s);
       navDinamico.append(el("a", { href: `#${id}`, text: s }));
       const grilla = el("div", { class: "grilla" });
-      fichas.filter((f) => f.seccion === s).forEach((f) => grilla.append(f.tipo === "grupo" ? fichaGrupo(f) : ficha(f)));
+      fichas.filter((f) => f.seccion === s).forEach((f) => grilla.append(f.tipo === "grupo" ? fichaGrupo(f) : f.tipo === "compuesto" ? fichaCompuesta(f) : ficha(f)));
       especiales(s).forEach((a) => grilla.append(a));
       secciones.append(el("section", { class: "seccion", id, "aria-labelledby": `t-${id}` }, el("h2", { id: `t-${id}`, text: s }), grilla));
     }

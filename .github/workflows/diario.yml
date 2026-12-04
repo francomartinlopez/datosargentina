@@ -1,0 +1,74 @@
+name: Actualización diaria del dólar y el riesgo país
+
+# Cada día hábil, después del cierre del mercado: baja solo las series del BCRA y de ArgentinaDatos
+# (cotizaciones, riesgo país, reservas, tasas) y las marcadas "diaria" en indicadores.yaml
+# (posición del BCRA en futuros, stock dólar linked del Tesoro, inflación esperada del REM).
+# El resto de los indicadores se rearma con los datos guardados. Los cambios van directo a main
+# (solo datos) y se publica el sitio. Si está abierto el PR de la actualización mensual, no corre
+# ese día para no generarle conflictos.
+
+on:
+  schedule:
+    - cron: "17 22 * * 1-5"   # 19:17 de Argentina, de lunes a viernes
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+  pull-requests: read
+
+concurrency:
+  group: datos-diarios
+  cancel-in-progress: false
+
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ¿Está abierto el PR de la actualización mensual?
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/pulls?state=open&head=${{ github.repository_owner }}:actualizacion-mensual" --jq length)
+          echo "abierto=$n" >> "$GITHUB_OUTPUT"
+          [ "$n" = "0" ] || echo "Hay un PR de la actualización mensual abierto: hoy no se actualiza."
+
+      - uses: actions/setup-python@v5
+        if: steps.pr.outputs.abierto == '0'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        if: steps.pr.outputs.abierto == '0'
+        run: pip install -r requirements.txt
+
+      - name: Pruebas
+        if: steps.pr.outputs.abierto == '0'
+        run: python -m pytest -q
+
+      - name: Bajar las series diarias y rearmar el sitio
+        if: steps.pr.outputs.abierto == '0'
+        run: python -m pipeline.construir --diario
+
+      - name: Guardar en main
+        id: guardar
+        if: steps.pr.outputs.abierto == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitio/public/datos data/crudos data/derivados data/procesados
+          if git diff --cached --quiet; then echo "cambios=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Datos diarios $(date -u +%Y-%m-%d): dólar, riesgo país y cobertura cambiaria"
+          git push origin HEAD:main
+          echo "cambios=1" >> "$GITHUB_OUTPUT"
+
+      - name: Publicar el sitio
+        # un push hecho con el token del workflow no dispara otros workflows: se lanza a mano
+        if: steps.guardar.outputs.cambios == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run sitio.yml --ref main

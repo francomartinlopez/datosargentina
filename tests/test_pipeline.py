@@ -379,3 +379,96 @@ def test_datos_informe(tmp_path):
     assert dr["frecuencia"] == "trimestral" and dr["comparar"] == ["interanual"]
     assert [x["fecha"] for x in dr["serie"]][-2:] == ["2026-03-31", "2026-06-30"] and dr["serie"][-1]["valor"] == 11.5
     assert all("grupo" not in i for i in doc["indicadores"])  # ningún grupo llega a 3 miembros en esta prueba
+
+
+def test_bcra_futuros_planilla():
+    """Ítem IV.1.b de la planilla de reservas: formato viejo (punto decimal) y nuevo (coma)."""
+    from pipeline.fuentes.bcra_futuros import leer_texto
+    viejo = ("Datos Corrientes en millones de USD (final del período) 30/11/15\n"
+             "(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios (por\n"
+             "ejemplo, en moneda nacional)13\n—derivados financieros (forwards, futuros y opciones) -17,486.91\n"
+             "—Posiciones cortas -17,578.02\n—Posiciones largas 91.11\n—otros instrumentos\n")
+    nuevo = ("Datos Corrientes en millones de USD (final del período) 30/06/19\n"
+             "(b) Instrumentos financieros denominados en moneda extranjera y liquidados por otros medios\n"
+             "—derivados financieros (forwards, futuros y opciones) 3.064,47\n—Posiciones cortas -1.822,55\n—Posiciones largas 4.887,02\n")
+    a, b = leer_texto(viejo), leer_texto(nuevo)
+    assert a == {"fecha": "2015-11", "cortas": 17578.02, "largas": 91.11, "vendida_neta": 17486.91}
+    assert b["fecha"] == "2019-06" and b["vendida_neta"] == -3064.47  # el BCRA quedó comprado
+
+
+def test_finanzas_dl_comunicados():
+    """Licitación con VNO en circulación, conversión de una LELINK y stock por instrumento."""
+    from pipeline.fuentes import finanzas_dl as f
+    lic = ["Resultado de la licitación por efectivo", "26 de noviembre de 2026",
+           "e) Instrumentos licitados Dólar Linked:", "TITULOS", "VNO Ofertado (*)", "VNO Adjudicado (*)",
+           "Valor Efectivo Adjudicado (*)", "Precio de corte por cada VNO USD 1.000", "TIREA", "VNO Total en Circulación (*)",
+           "LETRA DEL TESORO NACIONAL VINCULADA AL DÓLAR ESTADOUNIDENSE CERO CUPÓN CON VENCIMIENTO 10 DE MAYO DE 2027 (D10Y7 - reapertura)",
+           "USD 684", "USD 636", "$ 998.818", "USD 975,00", "5,8%", "USD 1.239",
+           "BONO DEL TESORO NACIONAL EN MONEDA DUAL TAMAR / DÓLAR LINKED CON VENCIMIENTO 31 DE ENERO DE 2028 (TMVE8 – reapertura)",
+           "USD 1.307", "USD 1.047", "$ 1.546.715", "USD 918,00", "7,61%", "USD 5.241",
+           "BONO DEL TESORO NACIONAL EN PESOS DUAL TASA FIJA / TAMAR CON VENCIMIENTO 15 DE MARZO DE 2027 (TTM27 - nueva)",
+           "$ 100", "$ 90", "$ 90", "$ 1.000", "30%", "$ 90", "(*) Montos expresados en millones."]
+    ev = f.leer_licitacion(lic, "2026-11-26", "u1")
+    assert [(e["clave"], e["ticker"], e["operacion"], e["valor"]) for e in ev] == [
+        ("dl:2027-05-10", "D10Y7", "fijar", 1239.0), ("dual:2028-01-31", "TMVE8", "fijar", 5241.0)]
+    conv = ["Resultado de la licitación para la conversión de la LELINK D30N6 en el marco del artículo 2°", "17 de noviembre de 2026",
+            "El total adjudicado representa el 60,19% del VNO en circulación de la LELINK D30N6.",
+            "LETRA DEL TESORO NACIONAL VINCULADA AL DÓLAR ESTADOUNIDENSE CERO CUPÓN CON VENCIMIENTO 29 DE ENERO DE 2027 (D29E7 - nueva)",
+            "USD 3.328", "USD 2.875", "USD 992,33", "USD 2.854", "(*) Montos expresados en millones."]
+    ec = f.leer_conversion(conv, "2026-11-17", "u2")
+    assert ("dl:2027-01-29", "sumar", 2875.0) in [(e["clave"], e["operacion"], e["valor"]) for e in ec]
+    assert ("ticker:D30N6", "sumar", -2854.0) in [(e["clave"], e["operacion"], e["valor"]) for e in ec]
+    # stock: dos bonos con el mismo vencimiento se cuentan por separado; la conversión saca lo rescatado
+    eventos = pd.DataFrame([
+        {"fecha": "2026-10-01", "evento": "licitacion", "clave": "dl:2026-11-30", "ticker": "D30N6", "vencimiento": "2026-11-30", "operacion": "fijar", "valor": 4741.651, "url": ""},
+        {"fecha": "2026-10-01", "evento": "licitacion", "clave": "dl:2026-11-30", "ticker": "TV26", "vencimiento": "2026-11-30", "operacion": "fijar", "valor": 100.0, "url": ""},
+        *ec]).astype(str)
+    s = f.stock_diario(eventos, hasta=pd.Timestamp("2026-12-05"))
+    assert round(s.loc["2026-10-15", "dl"], 1) == 4841.7
+    assert round(s.loc["2026-11-20", "dl"], 1) == round(4741.651 - 2854 + 100 + 2875, 1)
+    assert round(s.loc["2026-12-01", "dl"], 1) == 2875.0  # vencieron D30N6 y TV26
+
+
+def test_rem_y_tcr_bilateral():
+    """REM: inflación mensual esperada; el tipo de cambio real usa el REM en los meses sin IPC."""
+    import io
+    from openpyxl import Workbook
+    from pipeline import transformar
+    from pipeline.fuentes import bcra_rem
+    wb = Workbook()
+    h = wb.active
+    h.append([None, "Relevamiento de Expectativas de Mercado (REM)"])
+    h.append([None, "Precios minoristas (IPC nivel general-Nacional; INDEC)"])
+    h.append([None, "Período", "Referencia", "Mediana", "Promedio"])
+    h.append([None, pd.Timestamp("2026-11-30").to_pydatetime(), "var. % mensual", 2.0, 2.1])
+    h.append([None, pd.Timestamp("2026-12-31").to_pydatetime(), "var. % mensual", 1.0, 1.1])
+    h.append([None, "próx. 12 meses", "var. % i.a.; oct-27", 21.8, 22.0])
+    h.append([None, "Precios minoristas (IPC núcleo-Nacional; INDEC)"])
+    h.append([None, pd.Timestamp("2026-11-30").to_pydatetime(), "var. % mensual", 9.9, 9.9])
+    buf = io.BytesIO(); wb.save(buf)
+    rem = bcra_rem.leer(buf.getvalue())
+    assert rem.to_dict() == {pd.Timestamp("2026-11-01"): 2.0, pd.Timestamp("2026-12-01"): 1.0}
+    meses = pd.date_range("2015-12-01", "2026-12-01", freq="MS")
+    tc = pd.Series(100.0, index=meses)
+    ipc = pd.Series(100.0, index=meses[:-2])
+    cpi = pd.Series(1.0, index=meses[:-1])
+    tcr, aviso = transformar.tcr_bilateral(tc, ipc, cpi, rem, "2015-12-01")
+    assert tcr.iloc[0] == 100 and round(tcr["2026-11-01"], 2) == round(100 / 1.02, 2)
+    assert round(tcr["2026-12-01"], 2) == round(100 / (1.02 * 1.01), 2) and "REM" in aviso
+
+
+def test_compuestos_config():
+    """Cada gráfico compuesto nombra indicadores que existen; los marcados como miembros no se muestran solos."""
+    import yaml
+    c = yaml.safe_load(open(Path(__file__).resolve().parents[1] / "indicadores.yaml", encoding="utf-8"))
+    ids = {i["id"]: i for i in c["indicadores"]}
+    for k in c.get("compuestos", []):
+        assert all(m in ids for m in k["miembros"]), k["id"]
+        assert k["forma"] in ("apilado", "doble_eje")
+        if k["forma"] == "apilado":
+            assert set(k["apilar"]) | {k["total"]} <= set(k["miembros"])
+        else:
+            assert {k["izquierda"], k["derecha"]} <= set(k["miembros"])
+    for i in ids.values():
+        if i.get("compuesto"):
+            assert any(i["id"] in k["miembros"] for k in c["compuestos"] if k["id"] == i["compuesto"])

@@ -42,8 +42,9 @@ jobs:
           grupos = {
               "Minería": ["metaliferos", "oro_plata", "litio", "litio_toneladas", "expo_mineras"],
               "Santa Fe, Córdoba y AMBA": ["desoc_regional", "empleo_regional", "asal_regional", "inflacion_caba", "ipc_santa_fe", "ipc_cordoba", "expo_cordoba", "pgb_cordoba"],
+              "Cobertura cambiaria y tipo de cambio real": ["cobertura_bcra_futuros", "cobertura_tesoro_dl", "cobertura_privados", "tcr_ccl", "riesgo_pais"],
           }
-          lineas = ["", "## Indicadores de minería y regionales", ""]
+          lineas = ["", "## Indicadores de minería, regionales y cobertura cambiaria", ""]
           for g, ids in grupos.items():
               for i in ids:
                   f = d / f"{i}.json"

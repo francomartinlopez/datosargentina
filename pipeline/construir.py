@@ -54,11 +54,13 @@ def combinar_con_anterior(nombre: str, nueva: pd.Series, anterior: pd.Series | N
                        f"se conservó la historia anterior ({len(anterior)} datos)")
 
 
-def descargar(config: dict, offline: bool) -> tuple[dict, list[str]]:
+def descargar(config: dict, offline: bool, solo_fuentes: set | None = None) -> tuple[dict, list[str]]:
+    """solo_fuentes: en la actualización diaria se bajan solo esas fuentes (cotizaciones y riesgo país);
+    el resto se toma de los datos crudos guardados."""
     crudas, alertas = {}, []
     for nombre, definicion in config["series"].items():
         anterior = leer_crudo(nombre)
-        if offline:
+        if offline or (solo_fuentes is not None and definicion.get("fuente") not in solo_fuentes and not definicion.get("diaria")):
             if anterior is None:
                 alertas.append(f"{nombre}: sin datos guardados")
                 continue
@@ -97,6 +99,8 @@ def procesar(config: dict, crudas: dict) -> tuple[dict[str, pd.Series], list[str
     # en crudos pero no se publican hasta que llega su mes (tampoco habría IPC para deflactarlos).
     mes_actual = pd.Timestamp.today().to_period("M").to_timestamp()
     for n, s in list(mensuales.items()):
+        if config["series"][n].get("admite_futuros"):  # p. ej. expectativas de inflación del REM
+            continue
         futuros = s[s.index > mes_actual]
         if len(futuros):
             mensuales[n] = s[s.index <= mes_actual]
@@ -108,6 +112,27 @@ def procesar(config: dict, crudas: dict) -> tuple[dict[str, pd.Series], list[str
             continue
         mensuales[nombre] = transformar.empalmar([(mensuales[t["serie"]], t.get("hasta")) for t in tramos])
     for nombre, c in config.get("calculos", {}).items():
+        if c["operacion"] == "suma_desde_inicio":  # suma; antes del primer dato de una serie, esa serie vale 0
+            faltan = [x for x in c["series"] if x not in mensuales]
+            if faltan:
+                alertas.append(f"{nombre}: falta {', '.join(faltan)}, no se calcula")
+                continue
+            partes = pd.concat([mensuales[x] for x in c["series"]], axis=1)
+            hasta = min(mensuales[x].index.max() for x in c["series"])  # hasta el último mes con todas las partes
+            for col in partes.columns:  # antes del primer dato la serie vale 0; un hueco en el medio queda sin dato
+                partes.loc[partes.index < partes[col].first_valid_index(), col] = 0.0
+            mensuales[nombre] = partes.dropna().sum(axis=1)[lambda x: x.index <= hasta]
+            continue
+        if c["operacion"] == "tcr_bilateral":
+            faltan = [c[k] for k in ("tc", "ipc", "cpi") if c[k] not in mensuales]
+            if faltan:
+                alertas.append(f"{nombre}: falta {', '.join(faltan)}, no se calcula")
+                continue
+            mensuales[nombre], aviso = transformar.tcr_bilateral(mensuales[c["tc"]], mensuales[c["ipc"]], mensuales[c["cpi"]],
+                                                                 mensuales.get(c.get("esperada")), c["base"])
+            if aviso:
+                alertas.append(f"{nombre}: {aviso}")
+            continue
         if c["operacion"] == "combinacion":  # suma ponderada: {serie: coeficiente, ...}
             faltan = [x for x in c["terminos"] if x not in mensuales]
             if faltan:
@@ -244,6 +269,7 @@ def construir_indicadores(config: dict, mensuales: dict) -> tuple[list[dict], li
             "tipo_valor": ind["tipo_valor"], "frecuencia": ind.get("frecuencia", "M"),
             "fuente": ind.get("fuente") or nombre_fuente(config["series"].get(ind["serie"], {})),
             "nota": ind.get("nota", ""), "portada": bool(ind.get("portada")), "grupo": ind.get("grupo"),
+            **({"compuesto": ind["compuesto"]} if ind.get("compuesto") else {}),
             **({"vista_inicial": ind["vista_inicial"]} if ind.get("vista_inicial") else {}),
             "ultimo": {"fecha": s.index[-1].strftime("%Y-%m-%d"), "valor": round(float(s.iloc[-1]), 4)},
             **calc,
@@ -287,6 +313,12 @@ def construir_indicadores(config: dict, mensuales: dict) -> tuple[list[dict], li
     return fichas, alertas
 
 
+def ultimo_dia(series: list[str]) -> str | None:
+    """Último día con dato de las series diarias que alimentan un gráfico (el mes en curso es un promedio parcial)."""
+    dias = [s.index.max() for s in (leer_crudo(n) for n in series) if s is not None and not s.empty]
+    return min(dias).strftime("%Y-%m-%d") if dias else None
+
+
 def escribir(fichas: list[dict], mensuales: dict, alertas: list[str], config: dict | None = None) -> None:
     SALIDA.mkdir(parents=True, exist_ok=True)
     PROCESADOS.mkdir(parents=True, exist_ok=True)
@@ -302,10 +334,22 @@ def escribir(fichas: list[dict], mensuales: dict, alertas: list[str], config: di
     # Los indicadores que forman parte de un grupo (p. ej. el EMAE por sector) se muestran
     # dentro de una sola ficha: el índice lleva la entrada del grupo en el lugar del primero.
     grupos = {g["id"]: g for g in (config or {}).get("grupos", [])}
+    compuestos = {c["id"]: c for c in (config or {}).get("compuestos", [])}
+    publicadas = {f["id"] for f in fichas}
     indice, vistos = [], set()
     for f in fichas:
         g = f.get("grupo")
         if f.get("variante_de"):
+            continue
+        k = f.get("compuesto")
+        if k:  # gráfico de varias series (áreas apiladas o dos ejes): va en el lugar de su primer miembro
+            if k not in vistos and k in compuestos:
+                vistos.add(k)
+                c = compuestos[k]
+                miembros = [m for m in c["miembros"] if m in publicadas]
+                if len(miembros) == len(c["miembros"]):
+                    indice.append({"id": k, "tipo": "compuesto", **{x: c[x] for x in c if x != "id"},
+                                   "ultimo_dia": ultimo_dia(c.get("dias", []))})
             continue
         if not g:
             indice.append({k: f[k] for k in ("id", "nombre", "seccion")})
@@ -329,9 +373,12 @@ def escribir(fichas: list[dict], mensuales: dict, alertas: list[str], config: di
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--offline", action="store_true", help="usar datos crudos guardados")
+    parser.add_argument("--diario", action="store_true",
+                        help="actualización diaria: baja solo las series del BCRA y ArgentinaDatos (cotizaciones, riesgo país) y las marcadas 'diaria'; el resto, de los datos guardados")
     args = parser.parse_args()
     config = cargar_config()
-    crudas, alertas = descargar(config, args.offline)
+    crudas, alertas = descargar(config, args.offline, {"bcra", "argentinadatos"} if args.diario else None)
+    args.offline = args.offline or args.diario  # mapas y calendario no se rehacen en la corrida diaria
     mensuales, alertas_proc = procesar(config, crudas)
     alertas += alertas_proc
     fichas, alertas_ind = construir_indicadores(config, mensuales)
