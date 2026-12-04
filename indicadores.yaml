@@ -201,6 +201,11 @@ series:
   dolar_ccl:           {fuente: argentinadatos, id: "cotizaciones/dolares/contadoconliqui", campo: venta, agregacion: promedio}
   dolar_mep:           {fuente: argentinadatos, id: "cotizaciones/dolares/bolsa", campo: venta, agregacion: promedio}
   riesgo_pais:         {fuente: argentinadatos, id: "finanzas/indices/riesgo-pais", campo: valor, agregacion: promedio}
+  # cobertura cambiaria: quién la vende (BCRA con futuros, Tesoro con dólar linked y duales)
+  futuros_bcra:        {fuente: archivo, lector: bcra_futuros, campo: vendida_neta, agregacion: cierre, diaria: true}
+  dl_tesoro:           {fuente: archivo, lector: finanzas_dl, campo: total, agregacion: cierre, diaria: true}
+  # inflación mensual esperada (REM del BCRA): solo completa los meses que el INDEC no publicó todavía
+  rem_inflacion:       {fuente: archivo, lector: bcra_rem, agregacion: cierre, admite_futuros: true, diaria: true}
   # --- Ampliación fase 1 (IDs verificados con pipeline.sondear, oct-2026) ---
   ipim:                {fuente: indec_api, conjunto: sipm, campo: "IPIM|NG"}  # la serie de datos.gob.ar quedó cortada en 2019
   autoservicios_desest: {fuente: datosgobar, id: "456.1_VENTAS_PREADA_0_M_44_40"}
@@ -508,6 +513,8 @@ empalmes:
     - {serie: consumo_leche_ocla}
 
 calculos:
+  cobertura_privados: {operacion: suma_desde_inicio, series: [futuros_bcra, dl_tesoro]}
+  tcr_ccl:         {operacion: tcr_bilateral, tc: dolar_ccl, ipc: ipc, cpi: cpi_eeuu, esperada: rem_inflacion, base: "2015-12-01"}
   saldo_comercial: {operacion: resta, a: exportaciones, b: importaciones}
   brecha_ccl:      {operacion: brecha, a: dolar_ccl, b: dolar_mayorista}
   # Deciles 1 y 2 vienen vacíos en la API: como cada decil tiene el 10% de las personas, el promedio
@@ -676,6 +683,15 @@ indicadores:
   - {id: tasa_plazo_fijo, nombre: "Tasa de plazo fijo a 30 días", seccion: "Dólar y finanzas", serie: tasa_plazo_fijo, tipo_valor: tasa, vista_inicial: desde_2003, unidad: "% TNA",
      nota: "Promedio de las tasas pagadas por los bancos por depósitos a 30 días (BCRA)."}
   - {id: riesgo_pais, nombre: "Riesgo país", seccion: "Dólar y finanzas", serie: riesgo_pais, tipo_valor: tasa, unidad: "puntos básicos", portada: true}
+  # miembros de gráficos compuestos (ver "compuestos"): no se muestran solos
+  - {id: tcr_ccl, nombre: "Tipo de cambio real CCL", seccion: "Dólar y finanzas", serie: tcr_ccl, tipo_valor: indice, unidad: "índice dic-2015 = 100",
+     fuente: "Cálculo propio con ArgentinaDatos (CCL), INDEC (IPC), BCRA (REM) y FRED (CPI de EE.UU.)", compuesto: riesgo_tcr_ccl}
+  - {id: cobertura_bcra_futuros, nombre: "Vende: BCRA (futuros de dólar)", seccion: "Dólar y finanzas", serie: futuros_bcra, tipo_valor: saldo, moneda: USD,
+     unidad: "millones de US$ de hoy", fuente: "BCRA (planilla de Reservas Internacionales y Liquidez en Moneda Extranjera)", compuesto: cobertura_cambiaria}
+  - {id: cobertura_tesoro_dl, nombre: "Vende: Tesoro (dólar linked y duales)", seccion: "Dólar y finanzas", serie: dl_tesoro, tipo_valor: saldo, moneda: USD,
+     unidad: "millones de US$ de hoy", fuente: "Secretaría de Finanzas (comunicados de licitaciones y conversiones)", compuesto: cobertura_cambiaria}
+  - {id: cobertura_privados, nombre: "Compran: privados (total)", seccion: "Dólar y finanzas", serie: cobertura_privados, tipo_valor: saldo, moneda: USD,
+     unidad: "millones de US$ de hoy", fuente: "BCRA y Secretaría de Finanzas", compuesto: cobertura_cambiaria}
   # --- Ampliación fase 1 ---
   - {id: ipim, nombre: "Precios mayoristas (IPIM)", seccion: Precios, serie: ipim, tipo_valor: indice, vista_historica: mensual, unidad: "índice"}
   - {id: autoservicios, nombre: "Ventas en autoservicios mayoristas", seccion: Actividad, serie: autoservicios_original, desestacionalizada: autoservicios_desest, tipo_valor: indice, unidad: "índice"}
@@ -1098,3 +1114,16 @@ rubros:
     nombre: Comercio y servicios
     intro: "Ventas minoristas y mayoristas, autos, turismo, transporte, servicios financieros e inmobiliarios."
     items: [supermercados, autoservicios, shoppings, came_ventas, ventas_autos, emae_comercio, emae_hoteles, emae_transporte, emae_financiero, emae_inmobiliario, empleo_comercio, empleo_hoteles, empleo_transporte, empleo_inmobiliarias, empleo_servicios, bdp_servicios, bdp_viajes, inflacion_servicios, "mapa:supermercados_provincias"]
+
+# Gráficos de varias series. forma "apilado": áreas apiladas de "apilar" y línea de "total";
+# forma "doble_eje": "izquierda" y "derecha" con escalas propias. "dias": series diarias de las que
+# sale el último día con dato (el mes en curso es un promedio parcial).
+compuestos:
+  - {id: cobertura_cambiaria, nombre: "Cobertura cambiaria: quién la vende y cuánto compran los privados", seccion: "Dólar y finanzas", forma: apilado,
+     miembros: [cobertura_bcra_futuros, cobertura_tesoro_dl, cobertura_privados], apilar: [cobertura_bcra_futuros, cobertura_tesoro_dl], total: cobertura_privados,
+     fuente: "BCRA y Secretaría de Finanzas",
+     nota: "Cobertura cambiaria: instrumentos que pagan en pesos según el dólar oficial. La vende el BCRA con futuros de dólar (posición vendida neta del ítem IV.1.b de la planilla de Reservas Internacionales y Liquidez en Moneda Extranjera, que el BCRA informa desde noviembre de 2011 y publica unas tres semanas después de cada mes; un valor negativo indica que quedó comprado) y el Tesoro con letras y bonos dólar linked y duales (valor nominal en circulación según los comunicados de licitaciones y conversiones de la Secretaría de Finanzas; la primera emisión es de octubre de 2020. De agosto de 2022 a octubre de 2024 no se muestra: en esos meses hubo canjes por bonos duales en dólares con comunicados que no permiten reconstruir el stock con certeza, y no se estima). Lo que venden el BCRA y el Tesoro lo compran privados: el total es la suma, hasta el último mes con dato del BCRA. El stock en circulación incluye lo que tenga en cartera el propio sector público, porque no hay dato oficial de esa apertura. Valores a fin de mes, en dólares de hoy."}
+  - {id: riesgo_tcr_ccl, nombre: "Riesgo país y tipo de cambio real CCL", seccion: "Dólar y finanzas", forma: doble_eje,
+     miembros: [riesgo_pais, tcr_ccl], izquierda: riesgo_pais, derecha: tcr_ccl, dias: [riesgo_pais, dolar_ccl],
+     fuente: "ArgentinaDatos, INDEC, BCRA (REM) y FRED; cálculo propio",
+     nota: "Riesgo país (eje izquierdo, puntos básicos) y tipo de cambio real con el dólar contado con liquidación (eje derecho): CCL × inflación de EE.UU. (CPI) ÷ inflación de Argentina (IPC del INDEC), índice diciembre de 2015 = 100; más alto quiere decir un dólar financiero más caro en términos reales. Los meses que el INDEC todavía no publicó se completan con la inflación esperada del Relevamiento de Expectativas de Mercado del BCRA, como hace el BCRA con su tipo de cambio real, y se reemplazan cuando sale el dato oficial. Promedios mensuales; el último mes es el promedio hasta el último día con cotización."}

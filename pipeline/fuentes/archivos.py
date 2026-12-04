@@ -938,7 +938,28 @@ def mineria_exportaciones(campo: str) -> pd.Series:
     return siacam.serie(campo)
 
 
+def bcra_futuros(campo: str) -> pd.Series:
+    """Posición del BCRA en futuros de dólar, planilla de reservas (ver fuentes/bcra_futuros.py)."""
+    from . import bcra_futuros as m
+    return m.serie(campo or "vendida_neta")
+
+
+def finanzas_dl(campo: str) -> pd.Series:
+    """Stock de instrumentos del Tesoro atados al dólar oficial (ver fuentes/finanzas_dl.py)."""
+    from . import finanzas_dl as m
+    return m.serie(campo or "total")
+
+
+def bcra_rem(campo: str) -> pd.Series:
+    """Inflación mensual esperada, mediana del REM del BCRA (ver fuentes/bcra_rem.py)."""
+    from . import bcra_rem as m
+    return m.serie(campo)
+
+
 LECTORES = {
+    "bcra_futuros": bcra_futuros,
+    "finanzas_dl": finanzas_dl,
+    "bcra_rem": bcra_rem,
     "mineria_exportaciones": mineria_exportaciones,
     "indec_eph_panel": indec_eph_panel,
     "indec_eph_regional": indec_eph_regional,

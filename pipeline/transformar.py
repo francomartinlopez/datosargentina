@@ -251,3 +251,32 @@ def indice_equiponderado(series: list[pd.Series], base: str = "2003-12-01") -> p
     b = pd.Timestamp(base)
     ref = nivel[b] if b in nivel.index else nivel.iloc[0]
     return (nivel / ref * 100).astype(float)
+
+
+def tcr_bilateral(tc: pd.Series, ipc: pd.Series, cpi: pd.Series, esperada: pd.Series | None, base: str) -> tuple[pd.Series, str | None]:
+    """Tipo de cambio real bilateral con EE.UU.: tc × CPI ÷ IPC, índice con base 100 en el mes `base`.
+
+    Meses que el INDEC todavía no publicó: el IPC se extiende con la inflación mensual esperada
+    (`esperada`, en %, mediana del REM del BCRA), como hace el BCRA con su tipo de cambio real; sin
+    expectativa para un mes, se mantiene el último nivel. El CPI de EE.UU.: los meses faltantes en el
+    medio se interpolan (octubre de 2025 no se publicó) y los posteriores al último dato lo repiten.
+    """
+    tc, ipc, cpi = tc.dropna(), ipc.dropna().sort_index(), cpi.dropna().sort_index()
+    meses = pd.date_range(min(tc.index.min(), ipc.index.min()), tc.index.max(), freq="MS")
+    ipc_ext = ipc.reindex(meses)
+    aviso = None
+    extra = [m for m in meses if m > ipc.index.max()]
+    if extra:
+        nivel, usados = ipc.iloc[-1], []
+        for m in extra:
+            if esperada is not None and m in esperada.index and pd.notna(esperada[m]):
+                nivel *= 1 + esperada[m] / 100
+                usados.append(f"{m:%Y-%m} {esperada[m]:.1f}%")
+            ipc_ext[m] = nivel
+        aviso = ("inflación esperada (REM) para " + ", ".join(usados)) if usados else "sin REM: se usa el último IPC para " + ", ".join(f"{m:%Y-%m}" for m in extra)
+    cpi_m = cpi.asfreq("MS").interpolate().reindex(meses).ffill()
+    real = (tc.reindex(meses) * cpi_m / ipc_ext).dropna()
+    b = pd.Timestamp(base)
+    if b not in real.index:
+        return pd.Series(dtype=float), f"sin dato en el mes base {base}"
+    return (real / real[b] * 100).astype(float), aviso
