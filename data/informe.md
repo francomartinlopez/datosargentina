@@ -1,6 +1,6 @@
-# Informe de actualización 2026-11-25
+# Informe de actualización 2026-12-04
 
-Indicadores publicados: 382
+Indicadores publicados: 386
 
 ## Alertas
 
@@ -74,6 +74,11 @@ Indicadores publicados: 382
 - expo_mineria_santa_cruz: sin dato nuevo (último 2026-10)
 - expo_mineria_san_juan: sin dato nuevo (último 2026-10)
 - expo_mineria_noa: sin dato nuevo (último 2026-10)
+- expo_mineria_oro: sin dato nuevo (último 2026-10)
+- expo_mineria_plata: sin dato nuevo (último 2026-10)
+- expo_mineria_litio: sin dato nuevo (último 2026-10)
+- expo_mineria_otros_metales: sin dato nuevo (último 2026-10)
+- expo_mineria_resto: sin dato nuevo (último 2026-10)
 - eph_desoc_gran_rosario: sin dato nuevo (último II trim. 2026)
 - eph_desoc_gran_santa_fe: sin dato nuevo (último II trim. 2026)
 - eph_desoc_gran_cordoba: sin dato nuevo (último II trim. 2026)
@@ -109,36 +114,21 @@ Indicadores publicados: 382
 - impo_uso_consumo: sin dato nuevo (último 2026-10)
 - impo_uso_vehiculos: sin dato nuevo (último 2026-10)
 - impo_uso_resto: sin dato nuevo (último 2026-10)
-- rec_iva: sin dato nuevo (último 2026-10)
-- rec_ganancias: sin dato nuevo (último 2026-10)
-- rec_cheque: sin dato nuevo (último 2026-10)
-- rec_combustibles: sin dato nuevo (último 2026-10)
-- rec_seguridad_social: sin dato nuevo (último 2026-10)
-- rec_derechos_exportacion: sin dato nuevo (último 2026-10)
-- rec_derechos_importacion: sin dato nuevo (último 2026-10)
 - iibb_total: sin dato nuevo (último 2026-09)
-- iibb_buenos_aires: sin dato nuevo (último 2026-09)
-- iibb_catamarca: sin dato nuevo (último 2026-10)
 - iibb_chaco: sin dato nuevo (último 2026-10)
-- iibb_chubut: sin dato nuevo (último 2026-10)
 - iibb_caba: sin dato nuevo (último 2026-09)
 - iibb_cordoba: sin dato nuevo (último 2026-10)
 - iibb_corrientes: sin dato nuevo (último 2026-10)
 - iibb_entre_rios: sin dato nuevo (último 2026-10)
-- iibb_formosa: sin dato nuevo (último 2026-10)
 - iibb_jujuy: sin dato nuevo (último 2026-10)
 - iibb_la_pampa: sin dato nuevo (último 2026-10)
 - iibb_la_rioja: sin dato nuevo (último 2026-10)
 - iibb_mendoza: sin dato nuevo (último 2026-10)
-- iibb_misiones: sin dato nuevo (último 2026-10)
 - iibb_neuquen: sin dato nuevo (último 2026-10)
-- iibb_rio_negro: sin dato nuevo (último 2026-10)
 - iibb_salta: sin dato nuevo (último 2026-09)
-- iibb_san_juan: sin dato nuevo (último 2026-10)
-- iibb_san_luis: sin dato nuevo (último 2026-10)
+- iibb_san_luis: la fuente revisó 1 datos anteriores
 - iibb_santa_cruz: sin dato nuevo (último 2026-10)
 - iibb_santa_fe: sin dato nuevo (último 2026-10)
-- iibb_santiago_del_estero: sin dato nuevo (último 2026-10)
 - iibb_tierra_del_fuego: sin dato nuevo (último 2026-10)
 - iibb_tucuman: sin dato nuevo (último 2026-10)
 - icg: sin dato nuevo (último 2026-10)
@@ -150,13 +140,16 @@ Indicadores publicados: 382
 - aprobacion_zuban: sin dato nuevo (último 2026-10)
 - aprobacion_dalessio: sin dato nuevo (último 2026-10)
 - reservas: sin dato nuevo (último 2026-11)
-- dolar_mayorista: sin dato nuevo (último 2026-11)
+- reservas: la fuente revisó 1 datos anteriores
+- dolar_mayorista: la fuente revisó 1 datos anteriores
 - base_monetaria: sin dato nuevo (último 2026-11)
-- tasa_plazo_fijo: sin dato nuevo (último 2026-11)
+- base_monetaria: la fuente revisó 1 datos anteriores
+- tasa_plazo_fijo: la fuente revisó 1 datos anteriores
 - prestamos_privados: sin dato nuevo (último 2026-11)
-- dolar_ccl: sin dato nuevo (último 2026-11)
-- dolar_mep: sin dato nuevo (último 2026-11)
-- riesgo_pais: sin dato nuevo (último 2026-11)
+- prestamos_privados: la fuente revisó 3 datos anteriores
+- dolar_ccl: la fuente revisó 1 datos anteriores
+- dolar_mep: la fuente revisó 1 datos anteriores
+- riesgo_pais: la fuente revisó 1 datos anteriores
 - ipim: sin dato nuevo (último 2026-10)
 - autoservicios_desest: sin dato nuevo (último 2026-08)
 - shoppings_desest: sin dato nuevo (último 2026-08)
@@ -181,17 +174,24 @@ Indicadores publicados: 382
 - subsidios_energia: sin dato nuevo (último III trim. 2026)
 - transf_capital_provincias: sin dato nuevo (último 2026-09)
 - icc: sin dato nuevo (último 2026-10)
-- dolar_tarjeta: sin dato nuevo (último 2026-11)
+- dolar_tarjeta: la fuente revisó 1 datos anteriores
 - depositos_privados_ars: sin dato nuevo (último 2026-11)
+- depositos_privados_ars: la fuente revisó 2 datos anteriores
 - depositos_privados_usd: sin dato nuevo (último 2026-11)
-- compras_divisas_bcra: sin dato nuevo (último 2026-10)
+- depositos_privados_usd: la fuente revisó 2 datos anteriores
+- compras_divisas_bcra: sin dato nuevo (último 2026-11)
+- compras_divisas_bcra: la fuente revisó 1 datos anteriores
 - prestamos_hipotecarios: sin dato nuevo (último 2026-11)
+- prestamos_hipotecarios: la fuente revisó 2 datos anteriores
 - prestamos_prendarios: sin dato nuevo (último 2026-11)
+- prestamos_prendarios: la fuente revisó 2 datos anteriores
 - prestamos_personales: sin dato nuevo (último 2026-11)
+- prestamos_personales: la fuente revisó 2 datos anteriores
 - prestamos_tarjetas: sin dato nuevo (último 2026-11)
-- tasa_personales: sin dato nuevo (último 2026-11)
+- prestamos_tarjetas: la fuente revisó 3 datos anteriores
+- tasa_personales: la fuente revisó 1 datos anteriores
 - tasa_tarjetas: sin dato nuevo (último 2026-10)
-- icl: sin dato nuevo (último 2026-11)
+- icl: la fuente revisó 1 datos anteriores
 - pobreza_personas: sin dato nuevo (último I trim. 2026)
 - indigencia_personas: sin dato nuevo (último I trim. 2026)
 - pib_real: sin dato nuevo (último II trim. 2026)
@@ -314,7 +314,6 @@ Indicadores publicados: 382
 - pnfc_personales: sin dato nuevo (último 2026-02)
 - pnfc_resto: sin dato nuevo (último 2026-02)
 - ucii: sin dato nuevo (último 2026-08)
-- escrituras_caba: sin dato nuevo (último 2026-09)
 - construya: sin dato nuevo (último 2026-10)
 - construya_desest: sin dato nuevo (último 2026-10)
 - came_ventas: sin dato nuevo (último 2026-09)
@@ -333,16 +332,16 @@ Indicadores publicados: 382
 - prod_maiz: sin dato nuevo (último 2024)
 - prod_trigo: sin dato nuevo (último 2025)
 - prod_girasol: sin dato nuevo (último 2024)
-- escrituras_monto: sin dato nuevo (último 2026-09)
 - cemento: sin dato nuevo (último 2026-09)
 - subocupacion: sin dato nuevo (último II trim. 2026)
 - monotributistas: sin dato nuevo (último 2026-07)
 - monotributistas_desest: sin dato nuevo (último 2026-07)
 - autonomos: sin dato nuevo (último 2026-07)
-- soja_precio: sin dato nuevo (último 2026-09)
 - retenciones: sin dato nuevo (último 2026-09)
 - m2: sin dato nuevo (último 2026-11)
+- m2: la fuente revisó 3 datos anteriores
 - prestamos_usd: sin dato nuevo (último 2026-11)
+- prestamos_usd: la fuente revisó 3 datos anteriores
 - fbcf_corriente: sin dato nuevo (último IV trim. 2025)
 - ventas_autos: sin dato nuevo (último 2026-10)
 - produccion_autos: sin dato nuevo (último 2026-10)
@@ -355,19 +354,19 @@ Indicadores publicados: 382
 - ipc_educacion: sin dato nuevo (último 2026-10)
 - merval: la fuente devolvió solo 4 datos (desde 2026-07); se conservó la historia anterior (360 datos)
 - merval: sin dato nuevo (último 2026-10)
-- adr_ggal: sin dato nuevo (último 2026-11)
-- adr_ypf: sin dato nuevo (último 2026-11)
-- adr_pam: sin dato nuevo (último 2026-11)
-- adr_bma: sin dato nuevo (último 2026-11)
-- adr_bbar: sin dato nuevo (último 2026-11)
-- adr_supv: sin dato nuevo (último 2026-11)
-- adr_cepu: sin dato nuevo (último 2026-11)
-- adr_tgs: sin dato nuevo (último 2026-11)
-- adr_teo: sin dato nuevo (último 2026-11)
-- adr_edn: sin dato nuevo (último 2026-11)
-- adr_cresy: sin dato nuevo (último 2026-11)
-- adr_irs: sin dato nuevo (último 2026-11)
-- adr_loma: sin dato nuevo (último 2026-11)
+- adr_ggal: la fuente revisó 1 datos anteriores
+- adr_ypf: la fuente revisó 1 datos anteriores
+- adr_pam: la fuente revisó 1 datos anteriores
+- adr_bma: la fuente revisó 1 datos anteriores
+- adr_bbar: la fuente revisó 1 datos anteriores
+- adr_supv: la fuente revisó 1 datos anteriores
+- adr_cepu: la fuente revisó 1 datos anteriores
+- adr_tgs: la fuente revisó 1 datos anteriores
+- adr_teo: la fuente revisó 1 datos anteriores
+- adr_edn: la fuente revisó 1 datos anteriores
+- adr_cresy: la fuente revisó 1 datos anteriores
+- adr_irs: la fuente revisó 1 datos anteriores
+- adr_loma: la fuente revisó 1 datos anteriores
 - imig_jubilaciones: sin dato nuevo (último III trim. 2026)
 - imig_pensiones_nc: sin dato nuevo (último III trim. 2026)
 - imig_asignaciones: sin dato nuevo (último III trim. 2026)
@@ -393,11 +392,10 @@ Indicadores publicados: 382
 - gpn_ciencia: sin dato nuevo (último 2023)
 - gpn_vivienda: sin dato nuevo (último 2023)
 - gpn_empleo: sin dato nuevo (último 2023)
-- calificacion_sp: sin dato nuevo (último 2026-11)
-- fao_vacuna: sin dato nuevo (último 2023)
-- fao_aviar: sin dato nuevo (último 2023)
-- fao_porcina: sin dato nuevo (último 2023)
-- fao_leche: sin dato nuevo (último 2023)
+- fao_vacuna: la fuente revisó 1 datos anteriores
+- fao_aviar: la fuente revisó 1 datos anteriores
+- fao_porcina: la fuente revisó 1 datos anteriores
+- fao_leche: la fuente revisó 1 datos anteriores
 - consumo_vacuna_sagyp_2024: sin dato nuevo (último 2024)
 - consumo_vacuna_sagyp: sin dato nuevo (último 2025)
 - consumo_aviar_sagyp_2024: sin dato nuevo (último 2024)
@@ -415,20 +413,20 @@ Indicadores publicados: 382
 - bcra_tc_balance: sin dato nuevo (último 2025-10)
 - bcra_pase_2016: sin dato nuevo (último 2026-11)
 - cny_por_usd: sin dato nuevo (último 2026-11)
-- swap_china_yuan: sin dato nuevo (último 2026-11)
-- swap_eeuu_activado: sin dato nuevo (último 2026-11)
-- fmi_desembolsos_2025: sin dato nuevo (último 2026-11)
+- cny_por_usd: la fuente revisó 1 datos anteriores
 - cpi_eeuu: sin dato nuevo (último 2026-10)
-- smvm: 5 datos con fecha futura (hasta 2027-04) quedan guardados y se publican al llegar su mes
+- smvm: 4 datos con fecha futura (hasta 2027-04) quedan guardados y se publican al llegar su mes
+- tcr_ccl: inflación esperada (REM) para 2026-11 1.7%, 2026-12 1.8%
+- datos-informe.json: grupo inflacion-mensual-por-provincia: menos de 3 miembros con la misma fecha, no se arma
+- datos-informe.json: grupo inflacion-interanual-por-provincia: menos de 3 miembros con la misma fecha, no se arma
 
-## Indicadores de minería y regionales
+## Indicadores de minería, regionales y cobertura cambiaria
 
 - Minería: Producción de minerales metalíferos (último dato 2026-09-01)
 - Minería: Producción de oro y plata: concentrados (último dato 2026-09-01)
 - Minería: Producción de litio (último dato 2026-09-01)
 - Minería: Producción de carbonato de litio (toneladas) (último dato 2026-09-01)
 - Minería: Exportaciones mineras: total del país (último dato 2026-10-01)
-- Minería: Proyectos aprobados en el RIGI (último dato 2026-11-25)
 - Santa Fe, Córdoba y AMBA: Desocupación: Gran Rosario (último dato 2026-04-01)
 - Santa Fe, Córdoba y AMBA: Tasa de empleo: Gran Rosario (último dato 2026-04-01)
 - Santa Fe, Córdoba y AMBA: Asalariados privados registrados: Santa Fe (último dato 2026-07-01)
@@ -437,4 +435,9 @@ Indicadores publicados: 382
 - Santa Fe, Córdoba y AMBA: Inflación: Córdoba (DGEyC) (último dato 2026-07-01)
 - Santa Fe, Córdoba y AMBA: Exportaciones de Córdoba: total (último dato 2026-06-01)
 - Santa Fe, Córdoba y AMBA: Producto bruto de Córdoba (PGB) (último dato 2024-01-01)
-- Vista por rubro: Industria (10), Agro (12), Minería (10), Energía (13), Construcción (10), Comercio y servicios (19)
+- Cobertura cambiaria y tipo de cambio real: Vende: BCRA (futuros de dólar) (último dato 2026-10-01)
+- Cobertura cambiaria y tipo de cambio real: Vende: Tesoro (dólar linked y duales) (último dato 2026-12-01)
+- Cobertura cambiaria y tipo de cambio real: Compran: privados (total) (último dato 2026-10-01)
+- Cobertura cambiaria y tipo de cambio real: Tipo de cambio real CCL (último dato 2026-12-01)
+- Cobertura cambiaria y tipo de cambio real: Riesgo país (último dato 2026-12-01)
+- Vista por rubro: Industria (10), Agro (12), Minería (9), Energía (12), Construcción (10), Comercio y servicios (19)
