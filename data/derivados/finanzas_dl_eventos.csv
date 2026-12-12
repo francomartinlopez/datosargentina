@@ -206,3 +206,5 @@ fecha,evento,clave,ticker,vencimiento,operacion,valor,url
 2026-11-26,licitacion,dl:2027-03-12,D12M7,2027-03-12,fijar,317.0,/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-18
 2026-11-26,licitacion,dl:2027-05-10,D10Y7,2027-05-10,fijar,1239.0,/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-18
 2026-11-26,licitacion,dual:2028-01-31,TMVE8,2028-01-31,fijar,5241.0,/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-18
+2026-12-11,licitacion,dl:2027-03-31,D31M7,2027-03-31,fijar,1197.0,/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-19
+2026-12-11,licitacion,dl:2027-11-30,D30N7,2027-11-30,fijar,208.0,/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-19
