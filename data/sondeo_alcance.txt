@@ -1,0 +1,133 @@
+== https://www.mecon.gob.ar/dataset/Comercio/expominerales-siacam.csv
+  ERROR en 61s: HTTPSConnectionPool(host='www.mecon.gob.ar', port=443): Max retries exceeded with url: /dataset/Comercio/expominerales-siacam.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mecon.gob.ar
+== http://www.mecon.gob.ar/dataset/Comercio/expominerales-siacam.csv
+  ERROR en 60s: HTTPConnectionPool(host='www.mecon.gob.ar', port=80): Max retries exceeded with url: /dataset/Comercio/expominerales-siacam.csv (Caused by ConnectTimeoutError(<HTTPConnection(host='www.mecon.gob.ar', 
+== https://www.estadisticasantafe.gob.ar/
+  ERROR en 60s: HTTPSConnectionPool(host='www.estadisticasantafe.gob.ar', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.estadisticasantafe.gob.ar', port=443) at
+== https://www.santafe.gob.ar/index.php/web/content/view/full/111738
+  ERROR en 60s: HTTPSConnectionPool(host='www.santafe.gob.ar', port=443): Max retries exceeded with url: /index.php/web/content/view/full/111738 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.santafe.gob.a
+== https://estadistica.cba.gov.ar/wp-json/wp/v2/media?search=IPC&per_page=20&_fields=source_url,date
+  HTTP 200 1485 bytes en 1s
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DGZC86RKZM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DGZC86RKZM');
+</script>
+
+<title>"EstadÃ­stica"</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="ExplorÃ¡ el portal oficial de estadÃ­sticas de CÃ³rdoba: indicadores econÃ³micos, sociales y territoriales.">
+<meta name="author" content="EstadÃ­stica">
+<meta property="og:title" content="EstadÃ­stica">
+<meta property="og:description" content="ExplorÃ¡ el portal oficial de estadÃ­sticas de CÃ³rdoba: indicadores econÃ³micos, sociales y territoriales.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta name="theme-color" content="#0b6e4f">
+
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #fff;
+}
+</style>
+
+<script>
+(function() {
+  const path = window.location.pathname.replace(/^\/+|\/+$/g, '');
+  const base = "/portal/apps/sites/";
+  let hash = "/estadistica";
+  if (path) {
+    hash += "/pages/" + path;
+  }
+  window.location.replace(base + "#" + hash);
+})();
+</script>
+
+</head>
+<body>
+</body>
+</html>
+== https://estadistica.cba.gov.ar/
+  HTTP 200 1485 bytes en 0s
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DGZC86RKZM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DGZC86RKZM');
+</script>
+
+<title>"EstadÃ­stica"</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="ExplorÃ¡ el portal oficial de estadÃ­sticas de CÃ³rdoba: indicadores econÃ³micos, sociales y territoriales.">
+<meta name="author" content="EstadÃ­stica">
+<meta property="og:title" content="EstadÃ­stica">
+<meta property="og:description" content="ExplorÃ¡ el portal oficial de estadÃ­sticas de CÃ³rdoba: indicadores econÃ³micos, sociales y territoriales.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta name="theme-color" content="#0b6e4f">
+
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #fff;
+}
+</style>
+
+<script>
+(function() {
+  const path = window.location.pathname.replace(/^\/+|\/+$/g, '');
+  const base = "/portal/apps/sites/";
+  let hash = "/estadistica";
+  if (path) {
+    hash += "/pages/" + path;
+  }
+  window.location.replace(base + "#" + hash);
+})();
+</script>
+
+</head>
+<body>
+</body>
+</html>
+== https://www.estadistica.ec.gba.gov.ar/dpe/
+  HTTP 404 196 bytes en 1s
+  <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+</body></html>
+
+== https://www.estadisticaciudad.gob.ar/eyc/wp-json/wp/v2/media?search=IPCBA&per_page=50&_fields=source_url,date
+  HTTP 200 2 bytes en 1s
+  []
+== https://www.estadisticaciudad.gob.ar/eyc/wp-json/wp/v2/media?search=ETOI&per_page=50&_fields=source_url,date
+  HTTP 200 2 bytes en 1s
+  []
+== https://www.estadisticaciudad.gob.ar/eyc/wp-json/wp/v2/media?search=xlsx&per_page=100&_fields=source_url,date
+  HTTP 200 2 bytes en 1s
+  []
