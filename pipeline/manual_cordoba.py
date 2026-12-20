@@ -65,6 +65,11 @@ def fila_mensual(rec: dict) -> pd.Series:
 
 
 def nivel_general(recs: list[dict]) -> pd.Series:
+    # formato largo (desde diciembre de 2026): una fila por período y apertura (periodo, descripcion, indice)
+    largo = {pd.Timestamp(str(r["periodo"]).strip()[:7] + "-01"): numero(r.get("indice"))
+             for r in recs if "periodo" in r and str(r.get("descripcion", "")).strip().upper() == "NIVEL GENERAL"}
+    if largo:
+        return pd.Series(largo, dtype=float).dropna().sort_index()
     for r in recs:
         if str(r.get("Descripcion", "")).strip().upper() == "NIVEL GENERAL" or str(r.get("NIVEL", "")).strip() == "0":
             return fila_mensual(r)
@@ -92,6 +97,12 @@ def exportaciones() -> pd.DataFrame:
 
 def pgb() -> pd.Series:
     recs = registros(recurso("pgb", lambda r: "2004" in r["url"] and "2015" not in r["url"])["id"])
+    # formato largo (desde diciembre de 2026): cuadro, concepto, anio, valor
+    largo = {pd.Timestamp(int(r["anio"]), 1, 1): numero(r.get("valor")) for r in recs
+             if "anio" in r and str(r.get("cuadro", "")).strip() == "Cuadro 1"
+             and str(r.get("concepto", "")).strip().upper().startswith("PRODUCTO GEOGR")}
+    if largo:
+        return pd.Series(largo, dtype=float).dropna().sort_index()
     anios = {k: re.match(r"(\d{4})", str(v)).group(1) for k, v in recs[0].items() if v and re.match(r"\d{4}", str(v))}
     fila = next(r for r in recs if any(str(v).strip().upper().startswith("PRODUCTO GEOGR") for v in r.values())
                 and any(numero(r[k]) for k in anios))
