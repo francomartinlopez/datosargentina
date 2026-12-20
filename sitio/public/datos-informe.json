@@ -1,7 +1,7 @@
 {
  "web": "Datos Argentina",
  "version": "1.3",
- "generado": "2026-12-04T14:03:59-03:00",
+ "generado": "2026-12-20T10:21:33-03:00",
  "indicadores": [
   {
    "id": "inflacion-mensual",
@@ -274,12 +274,12 @@
    "nombre": "Dólar oficial mayorista",
    "unidad": "pesos por dólar",
    "variacion": {
-    "valor": 3.2,
+    "valor": 3.6,
     "unidad": "%",
     "contra": "promedio del mes anterior"
    },
-   "valor": 1617.59,
-   "fecha_dato": "2026-12-02",
+   "valor": 1622.94,
+   "fecha_dato": "2026-12-18",
    "tipo_valor": "nivel",
    "frecuencia": "diaria",
    "comparar": [
@@ -384,8 +384,8 @@
      "valor": 1608.47
     },
     {
-     "fecha": "2026-12-02",
-     "valor": 1617.59
+     "fecha": "2026-12-18",
+     "valor": 1622.94
     }
    ],
    "periodo": "2026-12",
@@ -411,12 +411,12 @@
    "nombre": "Dólar contado con liquidación (paralelo financiero)",
    "unidad": "pesos por dólar",
    "variacion": {
-    "valor": 2.3,
+    "valor": 2.0,
     "unidad": "%",
     "contra": "promedio del mes anterior"
    },
-   "valor": 1750.6,
-   "fecha_dato": "2026-12-04",
+   "valor": 1748.2,
+   "fecha_dato": "2026-12-19",
    "tipo_valor": "nivel",
    "frecuencia": "diaria",
    "comparar": [
@@ -510,7 +510,7 @@
     },
     {
      "fecha": "2026-09-30",
-     "valor": 1617.4
+     "valor": 1614.2
     },
     {
      "fecha": "2026-10-31",
@@ -518,11 +518,11 @@
     },
     {
      "fecha": "2026-11-30",
-     "valor": 1751.3
+     "valor": 1752.6
     },
     {
-     "fecha": "2026-12-04",
-     "valor": 1750.6
+     "fecha": "2026-12-19",
+     "valor": 1748.2
     }
    ],
    "periodo": "2026-12",
@@ -1661,12 +1661,12 @@
    "nombre": "Producción de petróleo crudo (IPI minero), variación interanual",
    "unidad": "% interanual",
    "variacion": {
-    "valor": 1.2,
+    "valor": -1.8,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": 15.6,
-   "fecha_dato": "2026-09-30",
+   "valor": 13.8,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -1674,10 +1674,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-09-30",
-     "valor": 15.1
-    },
     {
      "fecha": "2024-10-31",
      "valor": 12.5
@@ -1768,14 +1764,18 @@
     },
     {
      "fecha": "2026-08-31",
-     "valor": 14.4
+     "valor": 14.3
     },
     {
      "fecha": "2026-09-30",
-     "valor": 15.6
+     "valor": 15.5
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 13.8
     }
    ],
-   "periodo": "2026-09",
+   "periodo": "2026-10",
    "fuente_original": "INDEC",
    "eje": "Economía nacional",
    "alcance": {
@@ -1939,22 +1939,18 @@
    "nombre": "Producción de gas no convencional (últimos 12 meses)",
    "unidad": "millones de m³, últimos 12 meses",
    "variacion": {
-    "valor": 6.1,
+    "valor": 8.0,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 34770.08,
-   "fecha_dato": "2026-09-30",
+   "valor": 35239.11,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-09-30",
-     "valor": 31418.78
-    },
     {
      "fecha": "2024-10-31",
      "valor": 31673.02
@@ -2050,9 +2046,13 @@
     {
      "fecha": "2026-09-30",
      "valor": 34770.08
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 35239.11
     }
    ],
-   "periodo": "2026-09",
+   "periodo": "2026-10",
    "fuente_original": "INDEC",
    "eje": "Economía nacional",
    "alcance": {
@@ -2077,12 +2077,12 @@
    "nombre": "Producción minera e hidrocarburos (IPI minero), variación interanual",
    "unidad": "% interanual",
    "variacion": {
-    "valor": -1.2,
+    "valor": 1.9,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": 7.1,
-   "fecha_dato": "2026-09-30",
+   "valor": 8.8,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -2090,10 +2090,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-09-30",
-     "valor": 4.7
-    },
     {
      "fecha": "2024-10-31",
      "valor": 4.7
@@ -2180,18 +2176,22 @@
     },
     {
      "fecha": "2026-07-31",
-     "valor": 4.0
+     "valor": 3.7
     },
     {
      "fecha": "2026-08-31",
-     "valor": 8.4
+     "valor": 8.2
     },
     {
      "fecha": "2026-09-30",
-     "valor": 7.1
+     "valor": 6.9
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 8.8
     }
    ],
-   "periodo": "2026-09",
+   "periodo": "2026-10",
    "fuente_original": "INDEC",
    "eje": "Economía nacional",
    "alcance": {
@@ -2215,12 +2215,12 @@
    "nombre": "Producción de minerales metalíferos, variación interanual",
    "unidad": "% interanual",
    "variacion": {
-    "valor": -0.1,
+    "valor": 8.1,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": -18.1,
-   "fecha_dato": "2026-09-30",
+   "valor": -10.0,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -2228,10 +2228,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-09-30",
-     "valor": -8.2
-    },
     {
      "fecha": "2024-10-31",
      "valor": 1.2
@@ -2327,9 +2323,13 @@
     {
      "fecha": "2026-09-30",
      "valor": -18.1
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": -10.0
     }
    ],
-   "periodo": "2026-09",
+   "periodo": "2026-10",
    "fuente_original": "INDEC",
    "eje": "Economía nacional",
    "alcance": {
@@ -2354,12 +2354,12 @@
    "nombre": "Producción de oro y plata (concentrados), variación interanual",
    "unidad": "% interanual",
    "variacion": {
-    "valor": 1.5,
+    "valor": 7.3,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": -23.7,
-   "fecha_dato": "2026-09-30",
+   "valor": -16.4,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -2367,10 +2367,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-09-30",
-     "valor": -0.4
-    },
     {
      "fecha": "2024-10-31",
      "valor": 3.2
@@ -2466,9 +2462,13 @@
     {
      "fecha": "2026-09-30",
      "valor": -23.7
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": -16.4
     }
    ],
-   "periodo": "2026-09",
+   "periodo": "2026-10",
    "fuente_original": "INDEC",
    "eje": "Economía nacional",
    "alcance": {
@@ -2493,22 +2493,18 @@
    "nombre": "Producción de carbonato de litio (últimos 12 meses)",
    "unidad": "toneladas, últimos 12 meses",
    "variacion": {
-    "valor": 42.3,
+    "valor": 38.0,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 130400.9,
-   "fecha_dato": "2026-09-30",
+   "valor": 131750.36,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-09-30",
-     "valor": 56751.19
-    },
     {
      "fecha": "2024-10-31",
      "valor": 59276.89
@@ -2604,9 +2600,13 @@
     {
      "fecha": "2026-09-30",
      "valor": 130400.9
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 131750.36
     }
    ],
-   "periodo": "2026-09",
+   "periodo": "2026-10",
    "fuente_original": "INDEC",
    "eje": "Economía nacional",
    "alcance": {
@@ -2631,12 +2631,12 @@
    "nombre": "Exportaciones mineras (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": 41.9,
+    "valor": 42.7,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 8706.1,
-   "fecha_dato": "2026-10-31",
+   "valor": 8776.87,
+   "fecha_dato": "2026-11-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -2644,107 +2644,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-10-31",
-     "valor": 4735.75
-    },
-    {
      "fecha": "2024-11-30",
-     "valor": 4868.0
+     "valor": 4863.96
     },
     {
      "fecha": "2024-12-31",
-     "valor": 4889.18
+     "valor": 4885.12
     },
     {
      "fecha": "2025-01-31",
-     "valor": 5110.33
+     "valor": 5106.09
     },
     {
      "fecha": "2025-02-28",
-     "valor": 5135.09
+     "valor": 5130.83
     },
     {
      "fecha": "2025-03-31",
-     "valor": 5298.67
+     "valor": 5294.28
     },
     {
      "fecha": "2025-04-30",
-     "valor": 5463.73
+     "valor": 5459.19
     },
     {
      "fecha": "2025-05-31",
-     "valor": 5501.46
+     "valor": 5496.9
     },
     {
      "fecha": "2025-06-30",
-     "valor": 5657.79
+     "valor": 5653.1
     },
     {
      "fecha": "2025-07-31",
-     "valor": 5882.57
+     "valor": 5877.69
     },
     {
      "fecha": "2025-08-31",
-     "valor": 5758.64
+     "valor": 5753.86
     },
     {
      "fecha": "2025-09-30",
-     "valor": 5927.0
+     "valor": 5922.08
     },
     {
      "fecha": "2025-10-31",
-     "valor": 6137.36
+     "valor": 6132.27
     },
     {
      "fecha": "2025-11-30",
-     "valor": 6156.47
+     "valor": 6151.36
     },
     {
      "fecha": "2025-12-31",
-     "valor": 6221.98
+     "valor": 6216.81
     },
     {
      "fecha": "2026-01-31",
-     "valor": 6589.26
+     "valor": 6583.8
     },
     {
      "fecha": "2026-02-28",
-     "valor": 6917.81
+     "valor": 6912.07
     },
     {
      "fecha": "2026-03-31",
-     "valor": 7320.73
+     "valor": 7314.65
     },
     {
      "fecha": "2026-04-30",
-     "valor": 7719.24
+     "valor": 7712.83
     },
     {
      "fecha": "2026-05-31",
-     "valor": 7935.86
+     "valor": 7929.27
     },
     {
      "fecha": "2026-06-30",
-     "valor": 8313.77
+     "valor": 8306.87
     },
     {
      "fecha": "2026-07-31",
-     "valor": 8385.25
+     "valor": 8378.29
     },
     {
      "fecha": "2026-08-31",
-     "valor": 8603.75
+     "valor": 8596.62
     },
     {
      "fecha": "2026-09-30",
-     "valor": 8657.05
+     "valor": 8649.86
     },
     {
      "fecha": "2026-10-31",
-     "valor": 8706.1
+     "valor": 8698.88
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 8776.87
     }
    ],
-   "periodo": "2026-10",
+   "periodo": "2026-11",
    "fuente_original": "Secretaría de Minería",
    "eje": "Economía nacional",
    "alcance": {
@@ -4297,12 +4297,12 @@
    "nombre": "Inflación mensual de Santa Fe (IPEC)",
    "unidad": "%",
    "variacion": {
-    "valor": 0.6,
+    "valor": -0.7,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": 2.2,
-   "fecha_dato": "2026-10-31",
+   "valor": 1.5,
+   "fecha_dato": "2026-11-30",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -4310,10 +4310,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-10-31",
-     "valor": 2.6
-    },
     {
      "fecha": "2024-11-30",
      "valor": 2.1
@@ -4409,9 +4405,13 @@
     {
      "fecha": "2026-10-31",
      "valor": 2.2
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1.5
     }
    ],
-   "periodo": "2026-10",
+   "periodo": "2026-11",
    "fuente_original": "IPEC Santa Fe",
    "eje": "Economía nacional",
    "alcance": {
@@ -4430,12 +4430,12 @@
    "nombre": "Inflación interanual de Santa Fe (IPEC)",
    "unidad": "% interanual",
    "variacion": {
-    "valor": -0.7,
+    "valor": -1.1,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": 32.6,
-   "fecha_dato": "2026-10-31",
+   "valor": 31.5,
+   "fecha_dato": "2026-11-30",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -4443,10 +4443,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-10-31",
-     "valor": 195.3
-    },
     {
      "fecha": "2024-11-30",
      "valor": 168.0
@@ -4542,9 +4538,13 @@
     {
      "fecha": "2026-10-31",
      "valor": 32.6
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 31.5
     }
    ],
-   "periodo": "2026-10",
+   "periodo": "2026-11",
    "fuente_original": "IPEC Santa Fe",
    "eje": "Economía nacional",
    "alcance": {
@@ -4563,12 +4563,12 @@
    "nombre": "Inflación mensual de Córdoba (DGEyC)",
    "unidad": "%",
    "variacion": {
-    "valor": -0.1,
+    "valor": -1.2,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": 1.8,
-   "fecha_dato": "2026-07-31",
+   "valor": 1.5,
+   "fecha_dato": "2026-11-30",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -4576,22 +4576,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-07-31",
-     "valor": 4.4
-    },
-    {
-     "fecha": "2024-08-31",
-     "valor": 4.7
-    },
-    {
-     "fecha": "2024-09-30",
-     "valor": 3.7
-    },
-    {
-     "fecha": "2024-10-31",
-     "valor": 2.2
-    },
     {
      "fecha": "2024-11-30",
      "valor": 3.4
@@ -4675,9 +4659,25 @@
     {
      "fecha": "2026-07-31",
      "valor": 1.8
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 1.8
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1.4
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 2.7
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1.5
     }
    ],
-   "periodo": "2026-07",
+   "periodo": "2026-11",
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
    "eje": "Economía nacional",
    "alcance": {
@@ -4696,12 +4696,12 @@
    "nombre": "Inflación interanual de Córdoba (DGEyC)",
    "unidad": "% interanual",
    "variacion": {
-    "valor": -0.1,
+    "valor": -1.5,
     "unidad": "p. p.",
     "contra": "mes anterior"
    },
-   "valor": 32.3,
-   "fecha_dato": "2026-07-31",
+   "valor": 30.7,
+   "fecha_dato": "2026-11-30",
    "tipo_valor": "tasa",
    "frecuencia": "mensual",
    "comparar": [
@@ -4709,22 +4709,6 @@
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2024-07-31",
-     "valor": 260.6
-    },
-    {
-     "fecha": "2024-08-31",
-     "valor": 236.7
-    },
-    {
-     "fecha": "2024-09-30",
-     "valor": 206.6
-    },
-    {
-     "fecha": "2024-10-31",
-     "valor": 189.6
-    },
     {
      "fecha": "2024-11-30",
      "valor": 165.3
@@ -4808,9 +4792,25 @@
     {
      "fecha": "2026-07-31",
      "valor": 32.3
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 32.2
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 31.6
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 32.1
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 30.7
     }
    ],
-   "periodo": "2026-07",
+   "periodo": "2026-11",
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
    "eje": "Economía nacional",
    "alcance": {
@@ -5569,12 +5569,12 @@
    "nombre": "Exportaciones de Córdoba (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": 11.5,
+    "valor": 9.6,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 12180.07,
-   "fecha_dato": "2026-06-30",
+   "valor": 12234.87,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -5582,107 +5582,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-06-30",
-     "valor": 9958.61
-    },
-    {
-     "fecha": "2024-07-31",
-     "valor": 10185.87
-    },
-    {
-     "fecha": "2024-08-31",
-     "valor": 10206.53
-    },
-    {
-     "fecha": "2024-09-30",
-     "valor": 10309.37
-    },
-    {
      "fecha": "2024-10-31",
-     "valor": 10516.28
+     "valor": 10507.55
     },
     {
      "fecha": "2024-11-30",
-     "valor": 10796.03
+     "valor": 10787.08
     },
     {
      "fecha": "2024-12-31",
-     "valor": 11004.49
+     "valor": 10995.36
     },
     {
      "fecha": "2025-01-31",
-     "valor": 11085.49
+     "valor": 11076.29
     },
     {
      "fecha": "2025-02-28",
-     "valor": 11118.41
+     "valor": 11109.18
     },
     {
      "fecha": "2025-03-31",
-     "valor": 11102.3
+     "valor": 11093.09
     },
     {
      "fecha": "2025-04-30",
-     "valor": 11032.18
+     "valor": 11023.02
     },
     {
      "fecha": "2025-05-31",
-     "valor": 10986.61
+     "valor": 10977.5
     },
     {
      "fecha": "2025-06-30",
-     "valor": 10919.41
+     "valor": 10910.35
     },
     {
      "fecha": "2025-07-31",
-     "valor": 10867.13
+     "valor": 10858.11
     },
     {
      "fecha": "2025-08-31",
-     "valor": 11062.81
+     "valor": 11053.64
     },
     {
      "fecha": "2025-09-30",
-     "valor": 11139.83
+     "valor": 11130.59
     },
     {
      "fecha": "2025-10-31",
-     "valor": 11175.21
+     "valor": 11165.94
     },
     {
      "fecha": "2025-11-30",
-     "valor": 11411.25
+     "valor": 11401.78
     },
     {
      "fecha": "2025-12-31",
-     "valor": 11426.88
+     "valor": 11417.4
     },
     {
      "fecha": "2026-01-31",
-     "valor": 11395.56
+     "valor": 11354.72
     },
     {
      "fecha": "2026-02-28",
-     "valor": 11304.12
+     "valor": 11202.19
     },
     {
      "fecha": "2026-03-31",
-     "valor": 11656.74
+     "valor": 11438.54
     },
     {
      "fecha": "2026-04-30",
-     "valor": 11809.27
+     "valor": 11500.36
     },
     {
      "fecha": "2026-05-31",
-     "valor": 11988.24
+     "valor": 11599.82
     },
     {
      "fecha": "2026-06-30",
-     "valor": 12180.07
+     "valor": 11740.9
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 11798.07
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 11787.62
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 11950.63
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 12234.87
     }
    ],
-   "periodo": "2026-06",
+   "periodo": "2026-10",
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
    "eje": "Economía nacional",
    "alcance": {
@@ -5703,12 +5703,12 @@
    "nombre": "Exportaciones de Córdoba: productos primarios (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": 18.8,
+    "valor": 9.3,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 5442.19,
-   "fecha_dato": "2026-06-30",
+   "valor": 5468.77,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -5716,107 +5716,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-06-30",
-     "valor": 4320.82
-    },
-    {
-     "fecha": "2024-07-31",
-     "valor": 4387.35
-    },
-    {
-     "fecha": "2024-08-31",
-     "valor": 4338.73
-    },
-    {
-     "fecha": "2024-09-30",
-     "valor": 4339.22
-    },
-    {
      "fecha": "2024-10-31",
-     "valor": 4359.91
+     "valor": 4356.29
     },
     {
      "fecha": "2024-11-30",
-     "valor": 4467.38
+     "valor": 4463.67
     },
     {
      "fecha": "2024-12-31",
-     "valor": 4553.85
+     "valor": 4550.07
     },
     {
      "fecha": "2025-01-31",
-     "valor": 4577.11
+     "valor": 4573.32
     },
     {
      "fecha": "2025-02-28",
-     "valor": 4657.52
+     "valor": 4653.66
     },
     {
      "fecha": "2025-03-31",
-     "valor": 4617.16
+     "valor": 4613.33
     },
     {
      "fecha": "2025-04-30",
-     "valor": 4620.47
+     "valor": 4616.63
     },
     {
      "fecha": "2025-05-31",
-     "valor": 4586.29
+     "valor": 4582.49
     },
     {
      "fecha": "2025-06-30",
-     "valor": 4580.36
+     "valor": 4576.56
     },
     {
      "fecha": "2025-07-31",
-     "valor": 4678.13
+     "valor": 4674.25
     },
     {
      "fecha": "2025-08-31",
-     "valor": 4790.42
+     "valor": 4786.45
     },
     {
      "fecha": "2025-09-30",
-     "valor": 4892.82
+     "valor": 4888.76
     },
     {
      "fecha": "2025-10-31",
-     "valor": 5009.35
+     "valor": 5005.19
     },
     {
      "fecha": "2025-11-30",
-     "valor": 5202.35
+     "valor": 5198.03
     },
     {
      "fecha": "2025-12-31",
-     "valor": 5253.1
+     "valor": 5248.74
     },
     {
      "fecha": "2026-01-31",
-     "valor": 5236.63
+     "valor": 5232.28
     },
     {
      "fecha": "2026-02-28",
-     "valor": 5154.12
+     "valor": 5149.85
     },
     {
      "fecha": "2026-03-31",
-     "valor": 5298.81
+     "valor": 5294.41
     },
     {
      "fecha": "2026-04-30",
-     "valor": 5378.92
+     "valor": 5374.45
     },
     {
      "fecha": "2026-05-31",
-     "valor": 5484.32
+     "valor": 5485.73
     },
     {
      "fecha": "2026-06-30",
-     "valor": 5442.19
+     "valor": 5445.86
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 5408.05
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 5305.42
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 5335.01
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 5468.77
     }
    ],
-   "periodo": "2026-06",
+   "periodo": "2026-10",
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
    "eje": "Economía nacional",
    "alcance": {
@@ -5845,12 +5845,12 @@
    "nombre": "Exportaciones de Córdoba: manufacturas de origen agropecuario (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": 10.6,
+    "valor": 11.0,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 4986.06,
-   "fecha_dato": "2026-06-30",
+   "valor": 4948.82,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -5858,107 +5858,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-06-30",
-     "valor": 3818.48
-    },
-    {
-     "fecha": "2024-07-31",
-     "valor": 3994.55
-    },
-    {
-     "fecha": "2024-08-31",
-     "valor": 4021.93
-    },
-    {
-     "fecha": "2024-09-30",
-     "valor": 4079.31
-    },
-    {
      "fecha": "2024-10-31",
-     "valor": 4278.3
+     "valor": 4274.75
     },
     {
      "fecha": "2024-11-30",
-     "valor": 4440.78
+     "valor": 4437.1
     },
     {
      "fecha": "2024-12-31",
-     "valor": 4568.49
+     "valor": 4564.7
     },
     {
      "fecha": "2025-01-31",
-     "valor": 4656.34
+     "valor": 4652.47
     },
     {
      "fecha": "2025-02-28",
-     "valor": 4631.46
+     "valor": 4627.62
     },
     {
      "fecha": "2025-03-31",
-     "valor": 4647.66
+     "valor": 4643.8
     },
     {
      "fecha": "2025-04-30",
-     "valor": 4562.67
+     "valor": 4558.89
     },
     {
      "fecha": "2025-05-31",
-     "valor": 4536.82
+     "valor": 4533.06
     },
     {
      "fecha": "2025-06-30",
-     "valor": 4506.98
+     "valor": 4503.24
     },
     {
      "fecha": "2025-07-31",
-     "valor": 4412.19
+     "valor": 4408.53
     },
     {
      "fecha": "2025-08-31",
-     "valor": 4525.09
+     "valor": 4521.34
     },
     {
      "fecha": "2025-09-30",
-     "valor": 4560.3
+     "valor": 4556.52
     },
     {
      "fecha": "2025-10-31",
-     "valor": 4463.32
+     "valor": 4459.62
     },
     {
      "fecha": "2025-11-30",
-     "valor": 4462.48
+     "valor": 4458.78
     },
     {
      "fecha": "2025-12-31",
-     "valor": 4483.07
+     "valor": 4479.35
     },
     {
      "fecha": "2026-01-31",
-     "valor": 4453.46
+     "valor": 4418.38
     },
     {
      "fecha": "2026-02-28",
-     "valor": 4451.51
+     "valor": 4355.05
     },
     {
      "fecha": "2026-03-31",
-     "valor": 4622.35
+     "valor": 4409.38
     },
     {
      "fecha": "2026-04-30",
-     "valor": 4736.76
+     "valor": 4432.9
     },
     {
      "fecha": "2026-05-31",
-     "valor": 4787.69
+     "valor": 4395.64
     },
     {
      "fecha": "2026-06-30",
-     "valor": 4986.06
+     "valor": 4539.4
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 4567.97
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 4628.83
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 4781.04
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 4948.82
     }
    ],
-   "periodo": "2026-06",
+   "periodo": "2026-10",
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
    "eje": "Economía nacional",
    "alcance": {
@@ -5990,12 +5990,12 @@
    "nombre": "Exportaciones de Córdoba: manufacturas de origen industrial (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": -4.6,
+    "valor": 6.3,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 1725.28,
-   "fecha_dato": "2026-06-30",
+   "valor": 1784.25,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -6003,107 +6003,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-06-30",
-     "valor": 1793.91
-    },
-    {
-     "fecha": "2024-07-31",
-     "valor": 1778.53
-    },
-    {
-     "fecha": "2024-08-31",
-     "valor": 1820.58
-    },
-    {
-     "fecha": "2024-09-30",
-     "valor": 1865.49
-    },
-    {
      "fecha": "2024-10-31",
-     "valor": 1853.09
+     "valor": 1851.55
     },
     {
      "fecha": "2024-11-30",
-     "valor": 1863.16
+     "valor": 1861.61
     },
     {
      "fecha": "2024-12-31",
-     "valor": 1857.07
+     "valor": 1855.53
     },
     {
      "fecha": "2025-01-31",
-     "valor": 1827.47
+     "valor": 1825.95
     },
     {
      "fecha": "2025-02-28",
-     "valor": 1805.12
+     "valor": 1803.62
     },
     {
      "fecha": "2025-03-31",
-     "valor": 1813.55
+     "valor": 1812.04
     },
     {
      "fecha": "2025-04-30",
-     "valor": 1826.11
+     "valor": 1824.6
     },
     {
      "fecha": "2025-05-31",
-     "valor": 1840.52
+     "valor": 1838.99
     },
     {
      "fecha": "2025-06-30",
-     "valor": 1809.02
+     "valor": 1807.52
     },
     {
      "fecha": "2025-07-31",
-     "valor": 1753.81
+     "valor": 1752.35
     },
     {
      "fecha": "2025-08-31",
-     "valor": 1724.35
+     "valor": 1722.92
     },
     {
      "fecha": "2025-09-30",
-     "valor": 1664.13
+     "valor": 1662.75
     },
     {
      "fecha": "2025-10-31",
-     "valor": 1680.11
+     "valor": 1678.72
     },
     {
      "fecha": "2025-11-30",
-     "valor": 1723.84
+     "valor": 1722.41
     },
     {
      "fecha": "2025-12-31",
-     "valor": 1668.5
+     "valor": 1667.12
     },
     {
      "fecha": "2026-01-31",
-     "valor": 1683.1
+     "valor": 1681.81
     },
     {
      "fecha": "2026-02-28",
-     "valor": 1675.86
+     "valor": 1674.78
     },
     {
      "fecha": "2026-03-31",
-     "valor": 1712.09
+     "valor": 1711.39
     },
     {
      "fecha": "2026-04-30",
-     "valor": 1668.64
+     "valor": 1668.28
     },
     {
      "fecha": "2026-05-31",
-     "valor": 1690.55
+     "valor": 1692.69
     },
     {
      "fecha": "2026-06-30",
-     "valor": 1725.28
+     "valor": 1728.92
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 1793.87
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 1823.03
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 1802.89
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 1784.25
     }
    ],
-   "periodo": "2026-06",
+   "periodo": "2026-10",
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
    "eje": "Economía nacional",
    "alcance": {
@@ -6132,12 +6132,12 @@
    "nombre": "Exportaciones de Córdoba: combustibles y energía (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": 14.1,
+    "valor": 44.5,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 26.54,
-   "fecha_dato": "2026-06-30",
+   "valor": 33.13,
+   "fecha_dato": "2026-10-31",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -6145,107 +6145,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-06-30",
-     "valor": 25.28
-    },
-    {
-     "fecha": "2024-07-31",
-     "valor": 25.45
-    },
-    {
-     "fecha": "2024-08-31",
-     "valor": 25.18
-    },
-    {
-     "fecha": "2024-09-30",
-     "valor": 25.14
-    },
-    {
      "fecha": "2024-10-31",
-     "valor": 24.77
-    },
-    {
-     "fecha": "2024-11-30",
-     "valor": 24.5
-    },
-    {
-     "fecha": "2024-12-31",
      "valor": 24.75
     },
     {
+     "fecha": "2024-11-30",
+     "valor": 24.48
+    },
+    {
+     "fecha": "2024-12-31",
+     "valor": 24.73
+    },
+    {
      "fecha": "2025-01-31",
-     "valor": 24.36
+     "valor": 24.34
     },
     {
      "fecha": "2025-02-28",
-     "valor": 24.19
+     "valor": 24.17
     },
     {
      "fecha": "2025-03-31",
-     "valor": 23.93
+     "valor": 23.91
     },
     {
      "fecha": "2025-04-30",
-     "valor": 23.03
-    },
-    {
-     "fecha": "2025-05-31",
-     "valor": 22.98
-    },
-    {
-     "fecha": "2025-06-30",
-     "valor": 23.25
-    },
-    {
-     "fecha": "2025-07-31",
-     "valor": 23.2
-    },
-    {
-     "fecha": "2025-08-31",
-     "valor": 23.26
-    },
-    {
-     "fecha": "2025-09-30",
-     "valor": 23.0
-    },
-    {
-     "fecha": "2025-10-31",
-     "valor": 22.95
-    },
-    {
-     "fecha": "2025-11-30",
      "valor": 23.01
     },
     {
+     "fecha": "2025-05-31",
+     "valor": 22.96
+    },
+    {
+     "fecha": "2025-06-30",
+     "valor": 23.23
+    },
+    {
+     "fecha": "2025-07-31",
+     "valor": 23.18
+    },
+    {
+     "fecha": "2025-08-31",
+     "valor": 23.24
+    },
+    {
+     "fecha": "2025-09-30",
+     "valor": 22.98
+    },
+    {
+     "fecha": "2025-10-31",
+     "valor": 22.93
+    },
+    {
+     "fecha": "2025-11-30",
+     "valor": 22.99
+    },
+    {
      "fecha": "2025-12-31",
-     "valor": 22.74
+     "valor": 22.72
     },
     {
      "fecha": "2026-01-31",
-     "valor": 22.89
+     "valor": 22.87
     },
     {
      "fecha": "2026-02-28",
-     "valor": 23.15
+     "valor": 23.13
     },
     {
      "fecha": "2026-03-31",
-     "valor": 23.9
+     "valor": 23.88
     },
     {
      "fecha": "2026-04-30",
-     "valor": 25.16
+     "valor": 25.14
     },
     {
      "fecha": "2026-05-31",
-     "valor": 25.89
+     "valor": 26.27
     },
     {
      "fecha": "2026-06-30",
-     "valor": 26.54
+     "valor": 27.22
+    },
+    {
+     "fecha": "2026-07-31",
+     "valor": 28.59
+    },
+    {
+     "fecha": "2026-08-31",
+     "valor": 30.65
+    },
+    {
+     "fecha": "2026-09-30",
+     "valor": 31.89
+    },
+    {
+     "fecha": "2026-10-31",
+     "valor": 33.13
     }
    ],
-   "periodo": "2026-06",
+   "periodo": "2026-10",
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
    "eje": "Economía nacional",
    "alcance": {
@@ -6274,22 +6274,18 @@
    "nombre": "Producto geográfico bruto de Córdoba",
    "unidad": "millones de pesos de 2004",
    "variacion": {
-    "valor": 6.2,
+    "valor": 4.6,
     "unidad": "%",
     "contra": "año anterior"
    },
-   "valor": 59880.0,
-   "fecha_dato": "2024-12-31",
+   "valor": 62002.0,
+   "fecha_dato": "2025-12-31",
    "tipo_valor": "nivel",
    "frecuencia": "anual",
    "comparar": [
     "interanual"
    ],
    "serie": [
-    {
-     "fecha": "2015-12-31",
-     "valor": 60473.0
-    },
     {
      "fecha": "2016-12-31",
      "valor": 59122.0
@@ -6312,19 +6308,23 @@
     },
     {
      "fecha": "2021-12-31",
-     "valor": 59037.0
+     "valor": 59031.0
     },
     {
      "fecha": "2022-12-31",
-     "valor": 60635.0
+     "valor": 60631.0
     },
     {
      "fecha": "2023-12-31",
-     "valor": 56369.0
+     "valor": 55852.0
     },
     {
      "fecha": "2024-12-31",
-     "valor": 59880.0
+     "valor": 59262.0
+    },
+    {
+     "fecha": "2025-12-31",
+     "valor": 62002.0
     }
    ],
    "fuente_original": "Dirección General de Estadística y Censos de Córdoba",
@@ -6345,12 +6345,12 @@
    "nombre": "Exportaciones mineras de Santa Cruz (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": 45.4,
+    "valor": 44.7,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 3406.15,
-   "fecha_dato": "2026-10-31",
+   "valor": 3428.7,
+   "fecha_dato": "2026-11-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -6358,107 +6358,107 @@
    ],
    "serie": [
     {
-     "fecha": "2024-10-31",
-     "valor": 1842.68
-    },
-    {
      "fecha": "2024-11-30",
-     "valor": 1886.22
+     "valor": 1884.66
     },
     {
      "fecha": "2024-12-31",
-     "valor": 1883.61
+     "valor": 1882.04
     },
     {
      "fecha": "2025-01-31",
-     "valor": 1913.79
+     "valor": 1912.21
     },
     {
      "fecha": "2025-02-28",
-     "valor": 1932.44
+     "valor": 1930.84
     },
     {
      "fecha": "2025-03-31",
-     "valor": 1898.27
+     "valor": 1896.69
     },
     {
      "fecha": "2025-04-30",
-     "valor": 1975.11
+     "valor": 1973.47
     },
     {
      "fecha": "2025-05-31",
-     "valor": 2033.58
+     "valor": 2031.89
     },
     {
      "fecha": "2025-06-30",
-     "valor": 2004.53
+     "valor": 2002.87
     },
     {
      "fecha": "2025-07-31",
-     "valor": 2073.22
+     "valor": 2071.5
     },
     {
      "fecha": "2025-08-31",
-     "valor": 2133.83
+     "valor": 2132.06
     },
     {
      "fecha": "2025-09-30",
-     "valor": 2163.17
+     "valor": 2161.38
     },
     {
      "fecha": "2025-10-31",
-     "valor": 2343.39
+     "valor": 2341.45
     },
     {
      "fecha": "2025-11-30",
-     "valor": 2372.11
+     "valor": 2370.14
     },
     {
      "fecha": "2025-12-31",
-     "valor": 2417.57
+     "valor": 2415.57
     },
     {
      "fecha": "2026-01-31",
-     "valor": 2674.32
+     "valor": 2672.1
     },
     {
      "fecha": "2026-02-28",
-     "valor": 2803.75
+     "valor": 2801.42
     },
     {
      "fecha": "2026-03-31",
-     "valor": 2969.15
+     "valor": 2966.68
     },
     {
      "fecha": "2026-04-30",
-     "valor": 3086.71
+     "valor": 3084.15
     },
     {
      "fecha": "2026-05-31",
-     "valor": 3167.85
+     "valor": 3165.22
     },
     {
      "fecha": "2026-06-30",
-     "valor": 3362.77
+     "valor": 3359.98
     },
     {
      "fecha": "2026-07-31",
-     "valor": 3388.72
+     "valor": 3385.9
     },
     {
      "fecha": "2026-08-31",
-     "valor": 3418.44
+     "valor": 3415.6
     },
     {
      "fecha": "2026-09-30",
-     "valor": 3451.15
+     "valor": 3448.29
     },
     {
      "fecha": "2026-10-31",
-     "valor": 3406.15
+     "valor": 3403.32
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 3428.7
     }
    ],
-   "periodo": "2026-10",
+   "periodo": "2026-11",
    "fuente_original": "Secretaría de Minería",
    "eje": "Economía nacional",
    "alcance": {
@@ -6481,12 +6481,12 @@
    "nombre": "Exportaciones mineras de San Juan (últimos 12 meses)",
    "unidad": "millones de US$ de hoy, últimos 12 meses",
    "variacion": {
-    "valor": -3.0,
+    "valor": -5.3,
     "unidad": "%",
     "contra": "mismo mes del año anterior"
    },
-   "valor": 1795.66,
-   "fecha_dato": "2026-10-31",
+   "valor": 1733.2,
+   "fecha_dato": "2026-11-30",
    "tipo_valor": "nivel",
    "frecuencia": "mensual",
    "comparar": [
@@ -6494,107 +6494,107 @@
    ],
    "serie": [
     {
-     "fecha": "2023-10-31",
-     "valor": 932.5
-    },
-    {
      "fecha": "2023-11-30",
-     "valor": 967.43
+     "valor": 966.63
     },
     {
      "fecha": "2024-12-31",
-     "valor": 1523.25
+     "valor": 1521.98
     },
     {
      "fecha": "2025-01-31",
-     "valor": 1657.03
+     "valor": 1655.66
     },
     {
      "fecha": "2025-02-28",
-     "valor": 1655.93
+     "valor": 1654.56
     },
     {
      "fecha": "2025-03-31",
-     "valor": 1809.98
+     "valor": 1808.48
     },
     {
      "fecha": "2025-04-30",
-     "valor": 1858.55
+     "valor": 1857.0
     },
     {
      "fecha": "2025-05-31",
-     "valor": 1816.5
+     "valor": 1814.99
     },
     {
      "fecha": "2025-06-30",
-     "valor": 1973.09
+     "valor": 1971.45
     },
     {
      "fecha": "2025-07-31",
-     "valor": 2048.58
+     "valor": 2046.88
     },
     {
      "fecha": "2025-08-31",
-     "valor": 1834.62
+     "valor": 1833.1
     },
     {
      "fecha": "2025-09-30",
-     "valor": 1884.84
+     "valor": 1883.28
     },
     {
      "fecha": "2025-10-31",
-     "valor": 1851.42
+     "valor": 1849.89
     },
     {
      "fecha": "2025-11-30",
-     "valor": 1831.71
+     "valor": 1830.19
     },
     {
      "fecha": "2025-12-31",
-     "valor": 1795.96
+     "valor": 1794.47
     },
     {
      "fecha": "2026-01-31",
-     "valor": 1845.25
+     "valor": 1843.71
     },
     {
      "fecha": "2026-02-28",
-     "valor": 1944.39
+     "valor": 1942.77
     },
     {
      "fecha": "2026-03-31",
-     "valor": 1956.4
+     "valor": 1954.78
     },
     {
      "fecha": "2026-04-30",
-     "valor": 2055.98
+     "valor": 2054.28
     },
     {
      "fecha": "2026-05-31",
-     "valor": 1989.08
+     "valor": 1987.43
     },
     {
      "fecha": "2026-06-30",
-     "valor": 1914.69
+     "valor": 1913.11
     },
     {
      "fecha": "2026-07-31",
-     "valor": 1856.35
+     "valor": 1854.81
     },
     {
      "fecha": "2026-08-31",
-     "valor": 1895.08
+     "valor": 1893.51
     },
     {
      "fecha": "2026-09-30",
-     "valor": 1864.7
+     "valor": 1863.15
     },
     {
      "fecha": "2026-10-31",
-     "valor": 1795.66
+     "valor": 1794.17
+    },
+    {
+     "fecha": "2026-11-30",
+     "valor": 1733.2
     }
    ],
-   "periodo": "2026-10",
+   "periodo": "2026-11",
    "fuente_original": "Secretaría de Minería",
    "eje": "Economía nacional",
    "alcance": {
@@ -13384,173 +13384,6 @@
  "novedades": [],
  "agenda": [
   {
-   "fecha": "2026-12-09",
-   "evento": "Actividad de la construcción (ISAC): dato de octubre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Construcción"
-   ],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-09",
-   "evento": "Producción industrial (IPI manufacturero): dato de octubre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Industria"
-   ],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-09",
-   "evento": "Producción minera e hidrocarburos (IPI minero): dato de octubre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Minería",
-    "Energía"
-   ],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-15",
-   "evento": "Canasta básica alimentaria y total: dato de noviembre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-15",
-   "evento": "Inflación (IPC): dato de noviembre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-16",
-   "evento": "PIB trimestral: dato del tercer trimestre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-16",
-   "evento": "Utilización de la capacidad industrial (UCII): dato de octubre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Industria"
-   ],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-16",
-   "evento": "Índice de salarios: dato de octubre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-17",
-   "evento": "Precios mayoristas (SIPM): dato de noviembre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-17",
-   "evento": "Costo de la construcción (ICC): dato de noviembre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [
-    "Construcción"
-   ],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-18",
-   "evento": "Comercio exterior (ICA): dato de noviembre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
-   "fecha": "2026-12-18",
-   "evento": "Mercado de trabajo (EPH): dato del tercer trimestre de 2026 (INDEC)",
-   "eje": "Economía nacional",
-   "alcance": {
-    "nivel": "nacional",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
-  },
-  {
    "fecha": "2026-12-21",
    "evento": "Actividad económica (EMAE): dato de octubre de 2026 (INDEC)",
    "eje": "Economía nacional",
@@ -13757,6 +13590,134 @@
    },
    "rubros": [
     "Comercio y servicios"
+   ],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-05",
+   "evento": "Actividad de la construcción (ISAC): dato de diciembre de 2026 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
+   ],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-05",
+   "evento": "Producción industrial (IPI manufacturero): dato de diciembre de 2026 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-10",
+   "evento": "Producción minera e hidrocarburos (IPI minero): dato de diciembre de 2026 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Minería",
+    "Energía"
+   ],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-12",
+   "evento": "Canasta básica alimentaria y total: dato de enero de 2027 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-12",
+   "evento": "Inflación (IPC): dato de enero de 2027 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-16",
+   "evento": "Utilización de la capacidad industrial (UCII): dato de diciembre de 2026 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-17",
+   "evento": "Índice de salarios: dato de diciembre de 2026 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-18",
+   "evento": "Precios mayoristas (SIPM): dato de enero de 2027 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+  },
+  {
+   "fecha": "2027-02-18",
+   "evento": "Costo de la construcción (ICC): dato de enero de 2027 (INDEC)",
+   "eje": "Economía nacional",
+   "alcance": {
+    "nivel": "nacional",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [
+    "Construcción"
    ],
    "url": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
   }
